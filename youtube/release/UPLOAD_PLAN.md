@@ -3224,5 +3224,69 @@ Bonne nouvelle : pour la plupart des gens, une mauvaise nuit n'est pas grave à 
 ```
 - Tags: `徹夜, 寝ないとどうなる, 睡眠不足, マイクロスリープ, 居眠り運転, 睡眠時間, 睡眠と記憶, 体の雑学, 健康, sketch clinic`
 
+### ep50-nail-spots — English
+- File: `ep50-nail-spots/ep50-nail-spots-en.mp4`
+- Video language: English
+- Subtitles file: `ep50-nail-spots/ep50-nail-spots-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `Why Do You Get White Spots on Your Nails? (It Has a Name) #Shorts`
+- Description:
+```
+Those tiny white spots on your nails have a name: leukonychia, Greek for "white nail".
+Many people blame a lack of calcium, but that's usually a myth. The usual cause is a small knock to the base of the nail, often one you don't even remember. The bump disturbs the nail root, so a few new nail cells form unevenly and look white.
+They're harmless and grow out with the nail; a fingernail takes around 6 months to fully regrow. See a doctor if a whole nail turns white, white bands cross several nails, or nails get thick or crumbly.
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#leukonychia #nails #bodyfacts #health #Shorts
+```
+- Tags: `leukonychia, white spots on nails, white spots on fingernails, calcium deficiency myth, nail health, nails, body facts, why does my body do that, health, sketch clinic`
+
+### ep50-nail-spots — Spanish  *(Phase 2 — only if the user asks)*
+- File: `ep50-nail-spots/ep50-nail-spots-es.mp4`
+- Video language: Spanish
+- Subtitles file: `ep50-nail-spots/ep50-nail-spots-es.srt` (Subtitles → Add language: Spanish → Upload file → With timing)
+- Title: `¿Por qué salen manchas blancas en las uñas? (Tienen nombre) #Shorts`
+- Description:
+```
+Esas manchitas blancas en las uñas tienen nombre: leuconiquia, que en griego significa "uña blanca".
+Mucha gente culpa a la falta de calcio, pero casi siempre es un mito. La causa habitual es un pequeño golpe en la base de la uña, muchas veces uno que ni recuerdas. El golpe altera la raíz de la uña: algunas células nuevas se forman irregulares y se ven blancas.
+Son inofensivas y se van al crecer la uña; una uña de la mano tarda unos 6 meses en renovarse. Consulta al médico si toda la uña se pone blanca, salen franjas blancas en varias uñas, o se vuelven gruesas o quebradizas.
+Solo con fines educativos: no es consejo médico. Si tienes síntomas, consulta a un profesional de la salud.
+
+#leuconiquia #uñas #cuerpohumano #salud #Shorts
+```
+- Tags: `leuconiquia, manchas blancas en las uñas, puntos blancos en las uñas, falta de calcio mito, salud de las uñas, uñas, curiosidades del cuerpo, cuerpo humano, salud, sketch clinic`
+
+### ep50-nail-spots — French  *(Phase 2 — only if the user asks)*
+- File: `ep50-nail-spots/ep50-nail-spots-fr.mp4`
+- Video language: French
+- Subtitles file: `ep50-nail-spots/ep50-nail-spots-fr.srt` (Subtitles → Add language: French → Upload file → With timing)
+- Title: `Pourquoi des taches blanches sur les ongles ? (Ça a un nom) #Shorts`
+- Description:
+```
+Ces petites taches blanches sur les ongles ont un nom : la leuconychie, qui veut dire « ongle blanc » en grec.
+Beaucoup accusent un manque de calcium, mais c'est le plus souvent un mythe. La cause habituelle : un petit choc à la base de l'ongle, souvent un choc dont tu ne te souviens même pas. Le choc perturbe la racine de l'ongle : quelques nouvelles cellules se forment de travers et paraissent blanches.
+Elles sont sans danger et partent avec la pousse de l'ongle ; un ongle de main met environ 6 mois à se renouveler. Consulte un médecin si tout l'ongle blanchit, si des bandes blanches traversent plusieurs ongles, ou s'ils deviennent épais ou friables.
+À but éducatif uniquement, ce n'est pas un avis médical. En cas de symptômes, consulte un professionnel de santé.
+
+#leuconychie #ongles #corpshumain #santé #Shorts
+```
+- Tags: `leuconychie, taches blanches ongles, points blancs sur les ongles, manque de calcium mythe, santé des ongles, ongles, curiosités du corps, corps humain, santé, sketch clinic`
+
+### ep50-nail-spots — Japanese  *(Phase 2 — only if the user asks)*
+- File: `ep50-nail-spots/ep50-nail-spots-ja.mp4`
+- Video language: Japanese
+- Subtitles file: `ep50-nail-spots/ep50-nail-spots-ja.srt` (Subtitles → Add language: Japanese → Upload file → With timing)
+- Title: `爪にできる白い点の正体は？（名前があります） #Shorts`
+- Description:
+```
+爪にできる小さな白い点には名前があります。「爪甲白斑」、英語名ロイコニキアは、ギリシャ語で「白い爪」という意味です。
+カルシウム不足のせいとよく言われますが、たいていは誤解。よくある原因は、爪の根もとへの小さなぶつけで、覚えていないほど軽いものがほとんどです。衝撃で爪の根もとが乱れ、新しい爪の細胞の一部が不ぞろいにでき、白く見えるのです。
+害はなく、爪がのびると消えていきます。手の爪が生えかわるのは約6か月。爪全体が白くなる、何本もの爪に白い帯が出る、爪が厚くもろくなるときは受診を。
+教育目的の情報であり、医療アドバイスではありません。症状がある場合は医療機関を受診してください。
+
+#爪甲白斑 #爪 #体の雑学 #健康 #Shorts
+```
+- Tags: `爪甲白斑, 爪 白い点, 爪 白い斑点, カルシウム不足 誤解, 爪の健康, 爪, 体の雑学, 人体の不思議, 健康, sketch clinic`
+
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).

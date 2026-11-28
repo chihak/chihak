@@ -62,7 +62,7 @@ Covered by ep01-ep20: stroke, heart attack, leg cramps, knuckle cracking, hiccup
 - todo: Why do you get a dry mouth when nervous?
 - todo: Why do you get a "charley horse" vs. a cramp? (muscle knot myths)
 - todo: Why does asparagus make your pee smell?
-- in progress: ep50-nail-spots - Why do you get a white spot on your nails? (leukonychia - it has a name)
+- done: ep50-nail-spots - Why do you get a white spot on your nails? (leukonychia - it has a name)
 - todo: What really happens when you burp?
 - todo: Why does your heart skip a beat? (ectopic beats; red flags)
 - todo: Why do you get a runny nose when you cry?
