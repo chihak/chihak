@@ -3424,5 +3424,77 @@ Consulte si tu as des bleus facilement sans raison, si un bleu est très doulour
 ```
 - Tags: `あざ, 青あざ, 内出血, あざの色が変わる理由, 毛細血管, ヘモグロビン, ビリルビン, あざの治し方, 体の雑学, sketch clinic`
 
+### ep53-ear-ringing — English
+- File: `ep53-ear-ringing/ep53-ear-ringing-en.mp4`
+- Video language: English
+- Subtitles file: `ep53-ear-ringing/ep53-ear-ringing-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `Why Do Your Ears Ring After a Concert? (It Has a Name) #Shorts`
+- Description:
+```
+After a loud concert your ears ring, even in a quiet room. It has a name: tinnitus.
+Deep in your inner ear, the cochlea is lined with thousands of tiny hair cells that turn sound into nerve signals. Very loud sound overworks them: their tips can get bent or damaged and they misfire for a while. Scientists think the brain then turns up its own 'volume' to make up for the missing signals, and you hear that as ringing.
+Usually the ringing and muffled hearing fade within a day or two, but the damage can add up. Hair cells don't grow back, so repeated loud noise can cause permanent hearing loss and tinnitus that stays.
+Protect your ears: wear earplugs at gigs, stay away from the speakers, take quiet breaks, and keep headphones below 60% volume.
+See a doctor if ringing lasts more than a few days, is in one ear only, or beats in time with your pulse. If you suddenly lose hearing in one or both ears, get medical help the same day.
+Educational only - not medical advice. If you have symptoms, see a healthcare professional.
+
+#tinnitus #hearing #bodyfacts #health #Shorts
+```
+- Tags: `tinnitus, ringing in ears, why do my ears ring after a concert, ear ringing, hearing loss, noise induced hearing loss, hair cells, cochlea, body facts, sketch clinic`
+
+### ep53-ear-ringing — Spanish  *(Phase 2 — only if the user asks)*
+- File: `ep53-ear-ringing/ep53-ear-ringing-es.mp4`
+- Video language: Spanish
+- Subtitles file: `ep53-ear-ringing/ep53-ear-ringing-es.srt` (Subtitles → Add language: Spanish → Upload file → With timing)
+- Title: `¿Por qué te pitan los oídos tras un concierto? (Tiene nombre) #Shorts`
+- Description:
+```
+Después de un concierto ruidoso te pitan los oídos, incluso en silencio. Tiene nombre: acúfeno o tinnitus.
+En el oído interno, la cóclea tiene miles de diminutas células ciliadas que convierten el sonido en señales nerviosas. Un sonido muy fuerte las sobrecarga: sus puntas pueden doblarse o dañarse y fallan durante un tiempo. Los científicos creen que el cerebro sube su propio 'volumen' para compensar las señales que faltan, y eso lo oyes como un pitido.
+Normalmente el pitido y la audición apagada desaparecen en uno o dos días, pero el daño puede acumularse. Las células ciliadas no vuelven a crecer, así que el ruido fuerte repetido puede causar pérdida auditiva permanente y un acúfeno que no se va.
+Protege tus oídos: usa tapones en los conciertos, aléjate de los altavoces, haz pausas en silencio y pon los auriculares por debajo del 60 % del volumen.
+Ve al médico si el pitido dura más de unos días, es en un solo oído o late al ritmo del pulso. Si pierdes la audición de repente en uno o ambos oídos, busca ayuda médica ese mismo día.
+Solo con fines educativos: no es consejo médico. Si tienes síntomas, consulta a un profesional de la salud.
+
+#acufeno #tinnitus #oido #salud #Shorts
+```
+- Tags: `acúfeno, tinnitus, pitido en los oídos, por qué pitan los oídos después de un concierto, zumbido de oídos, pérdida auditiva, células ciliadas, cóclea, cuerpo humano, sketch clinic`
+
+### ep53-ear-ringing — French  *(Phase 2 — only if the user asks)*
+- File: `ep53-ear-ringing/ep53-ear-ringing-fr.mp4`
+- Video language: French
+- Subtitles file: `ep53-ear-ringing/ep53-ear-ringing-fr.srt` (Subtitles → Add language: French → Upload file → With timing)
+- Title: `Pourquoi tes oreilles sifflent après un concert ? (Ça a un nom) #Shorts`
+- Description:
+```
+Après un concert bruyant, tes oreilles sifflent, même au calme. Ça a un nom : les acouphènes.
+Au fond de l'oreille interne, la cochlée est tapissée de milliers de minuscules cellules ciliées qui changent le son en signaux nerveux. Un son très fort les surmène : leurs pointes peuvent se tordre ou s'abîmer, et elles dysfonctionnent un moment. Les scientifiques pensent que le cerveau monte alors son propre « volume » pour compenser les signaux manquants, et tu l'entends comme un sifflement.
+En général, le sifflement et l'audition étouffée passent en un ou deux jours, mais les dégâts peuvent s'additionner. Les cellules ciliées ne repoussent pas : le bruit fort répété peut causer une perte auditive permanente et des acouphènes qui restent.
+Protège tes oreilles : porte des bouchons en concert, éloigne-toi des enceintes, fais des pauses au calme et garde le casque sous 60 % du volume.
+Consulte si le sifflement dure plus de quelques jours, touche une seule oreille ou bat au rythme du pouls. En cas de perte d'audition soudaine d'une ou des deux oreilles, consulte le jour même.
+À but éducatif uniquement, ce n'est pas un avis médical. En cas de symptômes, consulte un professionnel de santé.
+
+#acouphenes #audition #corpshumain #santé #Shorts
+```
+- Tags: `acouphènes, oreilles qui sifflent, sifflement après un concert, pourquoi mes oreilles sifflent, perte auditive, traumatisme sonore, cellules ciliées, cochlée, corps humain, sketch clinic`
+
+### ep53-ear-ringing — Japanese  *(Phase 2 — only if the user asks)*
+- File: `ep53-ear-ringing/ep53-ear-ringing-ja.mp4`
+- Video language: Japanese
+- Subtitles file: `ep53-ear-ringing/ep53-ear-ringing-ja.srt` (Subtitles → Add language: Japanese → Upload file → With timing)
+- Title: `ライブのあと耳がキーンとなるのはなぜ？（名前があります） #Shorts`
+- Description:
+```
+大音量のライブのあと、静かな部屋でも耳がキーン。これには名前があります：耳鳴り。
+耳の奥の蝸牛（かぎゅう）には、音を神経の信号に変える小さな有毛細胞が何千も並んでいます。大きすぎる音は細胞を酷使し、先端が曲がったり傷ついたりして、しばらく誤作動します。足りない信号を補おうと脳が「音量」を上げ、それが耳鳴りとして聞こえると考えられています。
+ふつう耳鳴りやこもった聞こえは1〜2日で消えますが、ダメージは積み重なることがあります。有毛細胞は再生しないため、大きな音をくり返し聞くと、治らない難聴や消えない耳鳴りの原因になります。
+耳を守るには：ライブでは耳栓をする、スピーカーから離れる、静かな休憩をとる、イヤホンは音量60%未満に。
+耳鳴りが数日以上続く、片耳だけ、脈に合わせてドクドク鳴るなら受診を。片耳または両耳が急に聞こえなくなったら、その日のうちに受診してください。
+教育目的の情報であり、医療アドバイスではありません。症状がある場合は医療機関を受診してください。
+
+#耳鳴り #難聴 #体の雑学 #健康 #Shorts
+```
+- Tags: `耳鳴り, ライブ 耳鳴り, 耳がキーンとする, 音響性難聴, ヘッドホン難聴, 難聴, 有毛細胞, 蝸牛, 体の雑学, sketch clinic`
+
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).

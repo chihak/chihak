@@ -1,0 +1,55 @@
+1
+00:00:00,250 --> 00:00:04,232
+Tras un concierto ruidoso, te pitan los oídos, incluso en silencio.
+
+2
+00:00:04,232 --> 00:00:05,242
+Se llama acúfeno.
+
+3
+00:00:05,940 --> 00:00:11,807
+En el oído interno, la cóclea tiene miles de células ciliadas que convierten el sonido en señales nerviosas.
+
+4
+00:00:12,510 --> 00:00:14,561
+Un sonido muy fuerte las sobrecarga.
+
+5
+00:00:14,561 --> 00:00:17,182
+Sus puntas pueden dañarse, y fallan un tiempo.
+
+6
+00:00:18,510 --> 00:00:23,502
+Los científicos creen que el cerebro sube el volumen para compensar, y lo oyes como un pitido.
+
+7
+00:00:25,010 --> 00:00:27,952
+Normalmente el pitido desaparece en uno o dos días.
+
+8
+00:00:27,952 --> 00:00:29,682
+Pero el daño puede acumularse.
+
+9
+00:00:31,010 --> 00:00:32,926
+Esas células no vuelven a crecer.
+
+10
+00:00:32,926 --> 00:00:37,282
+El ruido repetido puede causar sordera permanente y un pitido que no se va.
+
+11
+00:00:37,980 --> 00:00:44,252
+Protégete: usa tapones, aléjate de los altavoces, haz pausas y pon los auriculares bajo el 60 %.
+
+12
+00:00:44,950 --> 00:00:48,773
+Ve al médico si el pitido dura varios días o es en un solo oído.
+
+13
+00:00:48,773 --> 00:00:50,445
+¿Pérdida auditiva repentina?
+
+14
+00:00:50,445 --> 00:00:51,819
+Consulta ese mismo día.
