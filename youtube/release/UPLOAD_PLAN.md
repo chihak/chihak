@@ -3572,5 +3572,77 @@ Consulte si ça arrive souvent, si tu as peur de t'endormir, ou si tu es très s
 ```
 - Tags: `金縛り, 睡眠麻痺, 起きたら体が動かない, レム睡眠, 金縛り 原因, 睡眠, ナルコレプシー, 体の不思議, 体の雑学, sketch clinic`
 
+### ep55-deja-vu — English
+- File: `ep55-deja-vu/ep55-deja-vu-en.mp4`
+- Video language: English
+- Subtitles file: `ep55-deja-vu/ep55-deja-vu-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `What Really Happens in Your Brain During Déjà Vu? #Shorts`
+- Description:
+```
+You walk into a room and suddenly feel you've lived this exact moment before, even though you know you haven't. That's déjà vu, French for "already seen".
+About two in three people experience it, most often in their teens and twenties.
+Scientists aren't sure exactly why it happens. One idea is that the brain's "this is familiar" signal fires without a real memory behind it. Another is that the place resembles somewhere you've been but forgot, such as a room with a similar layout. Many scientists think déjà vu shows the brain checking its memory and catching the error, which is why you know the feeling isn't real.
+It's harmless, lasts only a few seconds, and may happen more when you're tired or stressed.
+See a doctor if it happens very often, or comes with blank spells, strange smells or tastes, confusion, or moments you can't remember afterwards. Déjà vu can sometimes be part of a focal (temporal lobe) seizure.
+Educational only - not medical advice. If you have symptoms, see a healthcare professional.
+
+#dejavu #brain #bodyfacts #health #Shorts
+```
+- Tags: `deja vu, what is deja vu, why do we get deja vu, deja vu explained, brain, memory, temporal lobe, why does my body do that, brain facts, sketch clinic`
+
+### ep55-deja-vu — Spanish  *(Phase 2 — only if the user asks)*
+- File: `ep55-deja-vu/ep55-deja-vu-es.mp4`
+- Video language: Spanish
+- Subtitles file: `ep55-deja-vu/ep55-deja-vu-es.srt` (Subtitles → Add language: Spanish → Upload file → With timing)
+- Title: `¿Qué pasa de verdad en tu cerebro con el déjà vu? #Shorts`
+- Description:
+```
+Entras en un cuarto y de repente sientes que ya viviste ese momento exacto, aunque sabes que no. Eso es el déjà vu, que en francés significa "ya visto".
+Lo experimentan dos de cada tres personas, sobre todo adolescentes y jóvenes.
+Los científicos no saben exactamente por qué ocurre. Una idea es que la señal de "esto me suena" del cerebro se activa sin un recuerdo real detrás. Otra es que el lugar se parece a uno que visitaste y olvidaste, como un cuarto con una distribución similar. Muchos científicos creen que el déjà vu muestra al cerebro revisando su memoria y detectando el error: por eso sabes que la sensación no es real.
+Es inofensivo, dura solo unos segundos y puede aparecer más cuando estás cansado o estresado.
+Ve al médico si ocurre muy a menudo o viene con ausencias, olores o sabores extraños, confusión o momentos que no recuerdas después. A veces el déjà vu forma parte de una crisis epiléptica focal (del lóbulo temporal).
+Solo con fines educativos: no es consejo médico. Si tienes síntomas, consulta a un profesional de la salud.
+
+#dejavu #cerebro #cuerpohumano #salud #Shorts
+```
+- Tags: `déjà vu, qué es el déjà vu, por qué ocurre el déjà vu, déjà vu explicado, cerebro, memoria, lóbulo temporal, cuerpo humano, curiosidades del cerebro, sketch clinic`
+
+### ep55-deja-vu — French  *(Phase 2 — only if the user asks)*
+- File: `ep55-deja-vu/ep55-deja-vu-fr.mp4`
+- Video language: French
+- Subtitles file: `ep55-deja-vu/ep55-deja-vu-fr.srt` (Subtitles → Add language: French → Upload file → With timing)
+- Title: `Déjà-vu : que se passe-t-il vraiment dans ton cerveau ? #Shorts`
+- Description:
+```
+Tu entres dans une pièce et tu as soudain l'impression d'avoir déjà vécu ce moment exact, alors que tu sais que non. C'est le déjà-vu.
+Environ deux personnes sur trois le vivent, surtout les ados et les jeunes adultes.
+Les scientifiques ne savent pas exactement pourquoi. Une idée : le signal « ça m'est familier » du cerveau s'allume sans vrai souvenir derrière. Une autre : l'endroit ressemble à un lieu que tu as oublié, comme une pièce agencée de la même façon. Beaucoup de scientifiques pensent que le déjà-vu montre le cerveau en train de vérifier sa mémoire et de repérer l'erreur : c'est pour ça que tu sais que la sensation est fausse.
+C'est sans danger, ça ne dure que quelques secondes, et ça arrive peut-être plus quand tu es fatigué ou stressé.
+Consulte si ça arrive très souvent, ou avec des absences, des odeurs ou goûts bizarres, de la confusion, ou des moments dont tu ne te souviens pas. Le déjà-vu peut parfois faire partie d'une crise d'épilepsie focale (du lobe temporal).
+À but éducatif uniquement, ce n'est pas un avis médical. En cas de symptômes, consulte un professionnel de santé.
+
+#dejavu #cerveau #corpshumain #santé #Shorts
+```
+- Tags: `déjà-vu, c'est quoi le déjà-vu, pourquoi on a des déjà-vu, déjà-vu explication, cerveau, mémoire, lobe temporal, corps humain, le saviez-vous, sketch clinic`
+
+### ep55-deja-vu — Japanese  *(Phase 2 — only if the user asks)*
+- File: `ep55-deja-vu/ep55-deja-vu-ja.mp4`
+- Video language: Japanese
+- Subtitles file: `ep55-deja-vu/ep55-deja-vu-ja.srt` (Subtitles → Add language: Japanese → Upload file → With timing)
+- Title: `デジャヴのとき脳で何が起きている？ #Shorts`
+- Description:
+```
+初めての場所なのに「前にもこれ、あった」と感じる。でもそんなはずはない。それがデジャヴ（既視感）です。フランス語で「すでに見た」という意味。
+3人に2人ほどが経験し、10〜20代に多いと言われます。
+原因ははっきりしていません。一説では、脳の「見覚えがある」という信号が、本当の記憶なしに働いてしまうのだとか。別の説では、今いる場所が、忘れてしまったどこかと配置が似ているのかもしれません。脳が記憶をチェックして間違いに気づいている、と考える研究者も多く、だから「本当じゃない」とわかるのです。
+害はなく、続くのは数秒だけ。疲れやストレスがあると起こりやすいとも言われます。
+とても頻繁に起こる、または意識がとぶ、変なにおいや味がする、混乱する、あとで覚えていない、といった症状をともなうなら受診を。デジャヴが焦点てんかん（側頭葉てんかん）の発作の一部であることもあります。
+教育目的の情報であり、医療アドバイスではありません。症状がある場合は医療機関を受診してください。
+
+#デジャヴ #既視感 #脳の不思議 #健康 #Shorts
+```
+- Tags: `デジャヴ, デジャブ, 既視感, デジャヴ 原因, 脳, 記憶, 側頭葉, 体の不思議, 脳の雑学, sketch clinic`
+
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).
