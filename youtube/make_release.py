@@ -38,6 +38,25 @@ for ep_file in sorted((ROOT / "episodes").glob("ep*.json")):
     else:
         pending.append(ep["id"])
 
+# cel-style episodes (youtube/cel/episodes/<id>.py + <id>.meta.json); languages come from meta["langs"]
+for meta_file in sorted((ROOT / "cel" / "episodes").glob("*.meta.json")):
+    meta = json.loads(meta_file.read_text())
+    ep_id = meta_file.name[: -len(".meta.json")]
+    langs = meta.get("langs", LANGS)
+    out = ROOT / "out" / ep_id
+    mp4s = {l: out / f"{ep_id}-{l}.mp4" for l in langs}
+    if all(p.exists() for p in mp4s.values()):
+        dst = REL / ep_id
+        dst.mkdir(exist_ok=True)
+        for l in langs:
+            for extra in (f"{ep_id}-{l}.mp4", f"{ep_id}-{l}-cover.png", f"{ep_id}-{l}.srt"):
+                if (out / extra).exists():
+                    shutil.copy2(out / extra, dst / extra)
+        shutil.copy2(meta_file, dst / meta_file.name)
+        ready.append((ep_id, meta))
+    else:
+        pending.append(ep_id)
+
 shutil.copy2(ROOT / "brand" / "logo-800.png", REL / "logo-800.png")
 shutil.copy2(ROOT / "brand" / "banner-2560x1440.png", REL / "banner-2560x1440.png")
 
@@ -85,7 +104,7 @@ w("Phase 1 uploads the **English** versions only. The Spanish, French and Japane
   "upload them only if the user says so (they may become separate channels later).")
 w("")
 for ep_id, meta in ready:
-    for l in LANGS:
+    for l in meta.get("langs", LANGS):
         m = meta[l]
         tag = "" if l == "en" else "  *(Phase 2 — only if the user asks)*"
         w(f"### {ep_id} — {LANG_NAMES[l]}{tag}")
@@ -99,6 +118,10 @@ for ep_id, meta in ready:
         w(m["description"])
         w("```")
         w(f"- Tags: `{', '.join(m['tags'])}`")
+        if meta.get("thumbnail") and (REL / ep_id / meta["thumbnail"]).exists():
+            w(f"- Custom thumbnail: `{ep_id}/{meta['thumbnail']}` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)")
+        if meta.get("series"):
+            w(f"- Playlist: **{meta['series']}** (create it if missing; also add to **All Sketch Clinic Shorts**)")
         w("")
 if pending:
     w("## Not ready yet")

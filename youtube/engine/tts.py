@@ -48,7 +48,8 @@ def main():
     durs = []
     for j in jobs:
         voice, lang = VOICES[j["lang"]]
-        speed = SPEED[j["lang"]]
+        voice = j.get("voice", voice)
+        speed = j.get("speed", SPEED[j["lang"]])
         text = clean(j["text"])
         out = Path(j["out"])
         key = f"{voice}|{speed}|{text}"
