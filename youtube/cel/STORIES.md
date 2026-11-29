@@ -4,7 +4,7 @@ Status: `done: hNNN-slug`, `in progress: hNNN-slug (claimed YYYY-MM-DD HH:MM UTC
 A claim older than 12 h with no episode file may be taken over. Never repeat a story.
 
 - Ignaz Semmelweis and hand-washing — done: h001-semmelweis
-- Werner Forssmann catheterises his own heart (1929) — in progress: h002-forssmann (claimed 2026-11-29 UTC)
+- Werner Forssmann catheterises his own heart (1929) — done: h002-forssmann
 - Robert Liston's "300% mortality" amputation (disputed — say so)
 - John Snow and the Broad Street pump (1854)
 - Edward Jenner, cowpox and James Phipps (1796)

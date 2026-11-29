@@ -3663,5 +3663,24 @@ Educational only — not medical advice. If you have symptoms, see a healthcare 
 - Custom thumbnail: `h001-semmelweis/h001-semmelweis-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
 - Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
 
+### h002-forssmann — English
+- File: `h002-forssmann/h002-forssmann-en.mp4`
+- Video language: English
+- Subtitles file: `h002-forssmann/h002-forssmann-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `He Pushed a Tube Into His Own Heart, and Got Pushed Out #Shorts`
+- Description:
+```
+In 1929 a 25-year-old trainee surgeon, Werner Forssmann, fed a catheter through a vein in his own arm into his heart and walked to the X-ray room to prove it. He was dismissed by the surgical elite, then shared the 1956 Nobel Prize. (Accounts of the nurse's role differ; we follow Forssmann's own later account.)
+
+Sources: Nobel Prize, "Werner Forssmann – Biographical" (https://www.nobelprize.org/prizes/medicine/1956/forssmann/biographical/) · Humboldt-Universität zu Berlin, Nobel laureates: Werner Forssmann (https://www.hu-berlin.de/en/about/history/nobel-laureates/forssmann) · Werner Forssmann and catheterization of the heart, 1929. Ann Thorac Surg 1990;49(3):497-9 (https://doi.org/10.1016/0003-4975(90)90272-8) · Encyclopaedia Britannica, "Werner Forssmann" (https://www.britannica.com/biography/Werner-Forssmann)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#medicalhistory #forssmann #cardiology #history #shorts
+```
+- Tags: `Werner Forssmann, cardiac catheterization, medical history, history of medicine, self-experiment, Nobel Prize 1956, heart catheter, 1929, animated history, sketch clinic`
+- Custom thumbnail: `h002-forssmann/h002-forssmann-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).
