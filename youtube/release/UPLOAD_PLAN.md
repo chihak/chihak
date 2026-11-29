@@ -3288,5 +3288,73 @@ Elles sont sans danger et partent avec la pousse de l'ongle ; un ongle de main m
 ```
 - Tags: `爪甲白斑, 爪 白い点, 爪 白い斑点, カルシウム不足 誤解, 爪の健康, 爪, 体の雑学, 人体の不思議, 健康, sketch clinic`
 
+### ep51-burp — English
+- File: `ep51-burp/ep51-burp-en.mp4`
+- Video language: English
+- Subtitles file: `ep51-burp/ep51-burp-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `What Really Happens When You Burp? #Shorts`
+- Description:
+```
+You gulp down a fizzy drink and then… BURP! What really happens inside you?
+Every time you eat, drink or talk, you swallow a little air, and fizzy drinks add carbon dioxide gas. The gas floats to the top of your stomach and stretches it. That stretch makes the valve between your food pipe (oesophagus) and stomach relax for a moment, so the gas rushes back up, and a ring of muscle in your throat vibrates: that's the sound.
+Burping after meals is normal. To burp less, eat slowly and cut down on fizzy drinks, chewing gum and straws. Some people can't burp at all and get bloating and gurgling instead: it's called retrograde cricopharyngeal dysfunction (R-CPD), and an ENT doctor can treat it.
+See a doctor if burping comes with heartburn, trouble swallowing, vomiting or weight loss you can't explain. Chest pain? Get urgent help.
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#burping #bodyfacts #digestion #health #Shorts
+```
+- Tags: `burping, why do we burp, what happens when you burp, belching, fizzy drinks, swallowed air, can't burp, R-CPD, digestion, sketch clinic`
+
+### ep51-burp — Spanish  *(Phase 2 — only if the user asks)*
+- File: `ep51-burp/ep51-burp-es.mp4`
+- Video language: Spanish
+- Subtitles file: `ep51-burp/ep51-burp-es.srt` (Subtitles → Add language: Spanish → Upload file → With timing)
+- Title: `¿Qué pasa realmente cuando eructas? #Shorts`
+- Description:
+```
+Te bebes un refresco con gas y luego… ¡BURP! ¿Qué pasa realmente dentro de ti?
+Cada vez que comes, bebes o hablas, tragas un poco de aire, y las bebidas con gas añaden dióxido de carbono. El gas sube a la parte de arriba del estómago y lo estira. Ese estiramiento hace que la válvula entre el esófago y el estómago se relaje un momento, así que el gas sube de golpe y un anillo de músculo en la garganta vibra: ese es el sonido.
+Eructar después de comer es normal. Para eructar menos, come despacio y reduce las bebidas con gas, el chicle y las pajitas. Algunas personas no pueden eructar y sienten hinchazón y gorgoteos: se llama disfunción cricofaríngea retrógrada (R-CPD) y un otorrinolaringólogo puede tratarla.
+Ve al médico si los eructos vienen con acidez, dificultad para tragar, vómitos o pérdida de peso sin explicación. ¿Dolor en el pecho? Pide ayuda urgente.
+Solo con fines educativos: no es consejo médico. Si tienes síntomas, consulta a un profesional de la salud.
+
+#eructar #cuerpohumano #digestion #salud #Shorts
+```
+- Tags: `eructar, por qué eructamos, qué pasa cuando eructas, eructos, bebidas con gas, aire tragado, no puedo eructar, R-CPD, digestión, sketch clinic`
+
+### ep51-burp — French  *(Phase 2 — only if the user asks)*
+- File: `ep51-burp/ep51-burp-fr.mp4`
+- Video language: French
+- Subtitles file: `ep51-burp/ep51-burp-fr.srt` (Subtitles → Add language: French → Upload file → With timing)
+- Title: `Que se passe-t-il vraiment quand tu rotes ? #Shorts`
+- Description:
+```
+Tu avales une boisson gazeuse et puis… BURP ! Que se passe-t-il vraiment en toi ?
+Chaque fois que tu manges, bois ou parles, tu avales un peu d'air, et les boissons gazeuses ajoutent du dioxyde de carbone. Le gaz monte en haut de l'estomac et l'étire. Cet étirement fait se relâcher un instant la valve entre l'œsophage et l'estomac : le gaz remonte vite, et un anneau de muscle dans la gorge vibre. C'est ça, le bruit.
+Roter après les repas, c'est normal. Pour roter moins, mange lentement et limite les boissons gazeuses, le chewing-gum et les pailles. Certaines personnes ne peuvent pas roter du tout et ont des ballonnements et des gargouillis : c'est le dysfonctionnement cricopharyngé rétrograde (R-CPD), qu'un médecin ORL peut traiter.
+Consulte si les rots s'accompagnent de brûlures d'estomac, de difficulté à avaler, de vomissements ou d'une perte de poids inexpliquée. Douleur à la poitrine ? Appelle les urgences.
+À but éducatif uniquement, ce n'est pas un avis médical. En cas de symptômes, consulte un professionnel de santé.
+
+#roter #corpshumain #digestion #santé #Shorts
+```
+- Tags: `roter, pourquoi on rote, que se passe-t-il quand on rote, éructation, boissons gazeuses, air avalé, impossible de roter, R-CPD, digestion, sketch clinic`
+
+### ep51-burp — Japanese  *(Phase 2 — only if the user asks)*
+- File: `ep51-burp/ep51-burp-ja.mp4`
+- Video language: Japanese
+- Subtitles file: `ep51-burp/ep51-burp-ja.srt` (Subtitles → Add language: Japanese → Upload file → With timing)
+- Title: `げっぷはなぜ出る？体で本当に起きていること #Shorts`
+- Description:
+```
+炭酸飲料をゴクゴク…ゲップ！そのとき体の中では何が起きているのでしょう？
+食べる・飲む・話すたびに少しずつ空気を飲み込み、炭酸飲料は二酸化炭素も加えます。ガスは胃の上の方にたまり、胃をふくらませます。その刺激で食道と胃の間の弁が一瞬ゆるみ、ガスが一気に上がってきて、のどの筋肉の輪が震えます。それがあの音です。
+食後のげっぷはふつうのこと。減らしたいなら、ゆっくり食べ、炭酸・ガム・ストローを控えめに。げっぷがまったく出せず、お腹の張りやゴロゴロ音に悩む人もいます。「逆行性輪状咽頭筋機能不全（R-CPD）」という名前があり、耳鼻咽喉科で治療できます。
+胸やけ、飲み込みにくさ、嘔吐、原因のわからない体重減少を伴うなら受診を。胸の痛みがあればすぐに救急へ。
+教育目的の情報であり、医療アドバイスではありません。症状がある場合は医療機関を受診してください。
+
+#げっぷ #体の雑学 #消化 #健康 #Shorts
+```
+- Tags: `げっぷ, げっぷはなぜ出る, げっぷの仕組み, 炭酸飲料, 空気嚥下, げっぷが出ない, R-CPD, 消化, 体の雑学, sketch clinic`
+
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).

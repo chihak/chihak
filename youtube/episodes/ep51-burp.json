@@ -1,0 +1,212 @@
+{
+  "id": "ep51-burp",
+  "title": {
+    "en": "What Really Happens When You *Burp*?",
+    "es": "¿Qué pasa realmente cuando *eructas*?",
+    "fr": "Que se passe-t-il vraiment quand tu *rotes* ?",
+    "ja": "*げっぷ*はなぜ出る？"
+  },
+  "coverTime": 4.5,
+  "scenes": [
+    {
+      "dur": 5,
+      "caption": {
+        "en": "You gulp down a fizzy drink and then… *BURP!* What really happens inside you?",
+        "es": "Te bebes un refresco con gas y luego… *¡BURP!* ¿Qué pasa realmente dentro de ti?",
+        "fr": "Tu avales une boisson gazeuse et puis… *BURP !* Que se passe-t-il vraiment en toi ?",
+        "ja": "炭酸飲料をゴクゴク…*ゲップ！* 体の中では何が起きている？"
+      },
+      "svg": "<circle class='p' data-s='0' data-d='0.4' cx='400' cy='720' r='160' fill='#ffd166' stroke='#1d1d1d' stroke-width='9'/><path class='d' data-s='0.4' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='9' d='M 330 660 L 330 690 M 450 660 L 450 690'/><ellipse class='p' data-s='0.6' data-d='0.3' cx='470' cy='790' rx='50' ry='38' fill='#7a1f1f' stroke='#1d1d1d' stroke-width='7'/><path class='p' data-s='0.9' data-d='0.4' fill='#3a86c8' stroke='#1d1d1d' stroke-width='9' d='M 760 560 L 900 560 L 880 960 L 780 960 Z'/><circle class='p' data-s='1.1' data-d='0.2' cx='810' cy='880' r='14' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='4'/><circle class='p' data-s='1.2' data-d='0.2' cx='850' cy='780' r='12' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='4'/><circle class='p' data-s='1.3' data-d='0.2' cx='815' cy='680' r='16' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='4'/><path class='d' data-s='1.5' data-d='0.4' fill='none' stroke='#e63946' stroke-width='10' stroke-linecap='round' d='M 540 790 L 640 760 M 540 830 L 650 850 M 530 870 L 610 930'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 120,
+          "color": "#e63946",
+          "s": 1.8,
+          "t": {
+            "en": "BURP!",
+            "es": "¡BURP!",
+            "fr": "BURP !",
+            "ja": "ゲップ！"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "Every time you eat, drink or talk, you *swallow* a little *air*. Fizzy drinks add *carbon dioxide* gas.",
+        "es": "Cada vez que comes, bebes o hablas, *tragas* un poco de *aire*. Las bebidas con gas añaden *dióxido de carbono*.",
+        "fr": "Chaque fois que tu manges, bois ou parles, tu *avales* un peu d'*air*. Les boissons gazeuses ajoutent du *dioxyde de carbone*.",
+        "ja": "食べる・飲む・話すたびに、少しずつ*空気を飲み込みます*。炭酸飲料は*二酸化炭素*も加えます。"
+      },
+      "svg": "<path class='d' data-s='0' data-d='0.6' fill='none' stroke='#1d1d1d' stroke-width='10' d='M 300 450 Q 240 560 300 640 L 330 700 M 430 450 Q 470 560 420 640 L 400 700'/><path class='p' data-s='0.5' data-d='0.4' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='9' d='M 330 700 L 400 700 L 410 980 L 320 980 Z'/><circle class='p' data-s='0.9' data-d='0.2' cx='365' cy='760' r='22' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='5'/><circle class='p' data-s='1.0' data-d='0.2' cx='365' cy='840' r='26' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='5'/><circle class='p' data-s='1.1' data-d='0.2' cx='365' cy='925' r='22' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='5'/><circle class='p' data-s='1.3' data-d='0.2' cx='680' cy='620' r='45' fill='#8d99ae' stroke='#1d1d1d' stroke-width='6'/><circle class='p' data-s='1.4' data-d='0.2' cx='800' cy='740' r='55' fill='#8d99ae' stroke='#1d1d1d' stroke-width='6'/><circle class='p' data-s='1.5' data-d='0.2' cx='670' cy='870' r='50' fill='#8d99ae' stroke='#1d1d1d' stroke-width='6'/><circle class='p' data-s='1.6' data-d='0.2' cx='840' cy='960' r='40' fill='#8d99ae' stroke='#1d1d1d' stroke-width='6'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#3a86c8",
+          "s": 1.8,
+          "t": {
+            "en": "AIR + GAS",
+            "es": "AIRE + GAS",
+            "fr": "AIR + GAZ",
+            "ja": "空気＋ガス"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "The gas floats to the *top of your stomach* and stretches it, like a little *balloon*.",
+        "es": "El gas sube a la *parte de arriba del estómago* y lo estira, como un pequeño *globo*.",
+        "fr": "Le gaz monte en *haut de l'estomac* et l'étire, comme un petit *ballon*.",
+        "ja": "ガスは*胃の上の方*にたまり、*風船*のように胃をふくらませます。"
+      },
+      "svg": "<path class='d' data-s='0' data-d='0.4' fill='none' stroke='#1d1d1d' stroke-width='10' d='M 470 380 L 470 560 M 540 380 L 540 560'/><path class='p' data-s='0.3' data-d='0.5' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='9' d='M 470 560 Q 300 560 290 760 Q 290 1000 560 1010 Q 780 1010 790 880 Q 780 800 700 800 Q 640 800 620 740 Q 600 600 540 560 Z'/><path class='f' data-s='0.8' data-d='0.4' data-o='0.85' fill='#fbfaf5' opacity='0' d='M 330 700 Q 360 590 470 580 Q 560 580 590 680 Q 600 740 470 760 Q 330 760 330 700 Z'/><path class='d' data-s='0.8' data-d='0.4' fill='none' stroke='#8d99ae' stroke-width='6' stroke-dasharray='14 10' d='M 330 700 Q 360 590 470 580 Q 560 580 590 680 Q 600 740 470 760 Q 330 760 330 700 Z'/><path class='d' data-s='1.3' data-d='0.5' fill='none' stroke='#e63946' stroke-width='10' stroke-linecap='round' d='M 260 680 L 180 640 M 250 760 L 160 760 M 830 840 L 920 800 M 840 920 L 930 940'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 1.8,
+          "t": {
+            "en": "STRETCH!",
+            "es": "¡SE ESTIRA!",
+            "fr": "ÇA S'ÉTIRE !",
+            "ja": "ふくらむ！"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "That stretch makes the *valve* between your food pipe and stomach *relax* for a moment.",
+        "es": "Ese estiramiento hace que la *válvula* entre el esófago y el estómago se *relaje* un momento.",
+        "fr": "Cet étirement fait se *relâcher* un instant la *valve* entre l'œsophage et l'estomac.",
+        "ja": "その刺激で、食道と胃の間の*弁*が一瞬*ゆるみます*。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='9' d='M 470 380 L 540 380 L 545 640 L 465 640 Z'/><path class='p' data-s='0.3' data-d='0.5' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='9' d='M 465 700 Q 300 700 290 860 Q 290 1060 560 1070 Q 780 1070 790 950 Q 780 880 700 880 Q 640 880 620 820 Q 600 720 545 700 Z'/><path class='d' data-s='0.7' data-d='0.4' fill='none' stroke='#2a9d8f' stroke-width='16' stroke-linecap='round' d='M 440 670 Q 505 640 570 670 M 440 690 Q 505 720 570 690'/><path class='d' data-s='1.3' data-d='0.5' fill='none' stroke='#e63946' stroke-width='10' stroke-linecap='round' d='M 650 660 Q 720 600 760 660 M 690 560 L 760 560 M 760 560 L 735 535 M 760 560 L 735 585'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#2a9d8f",
+          "s": 1.8,
+          "t": {
+            "en": "VALVE OPENS",
+            "es": "SE ABRE",
+            "fr": "ÇA S'OUVRE",
+            "ja": "弁が開く"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "The gas rushes *up your food pipe*, and a ring of muscle in your *throat vibrates*. That's the *sound*!",
+        "es": "El gas sube rápido *por el esófago* y un anillo de músculo en la *garganta vibra*. ¡Ese es el *sonido*!",
+        "fr": "Le gaz remonte vite *par l'œsophage*, et un anneau de muscle dans la *gorge vibre*. C'est ça, le *bruit* !",
+        "ja": "ガスが*食道を一気に上がり*、*のどの筋肉の輪が震えます*。それが*あの音*です！"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='9' d='M 470 540 L 540 540 L 545 1050 L 465 1050 Z'/><path class='p' data-s='0.3' data-d='0.3' fill='#e63946' stroke='#1d1d1d' stroke-width='7' d='M 445 520 L 565 520 L 565 560 L 445 560 Z'/><circle class='p' data-s='0.5' data-d='0.2' cx='505' cy='980' r='24' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='5'/><circle class='p' data-s='0.7' data-d='0.2' cx='505' cy='850' r='28' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='5'/><circle class='p' data-s='0.9' data-d='0.2' cx='505' cy='720' r='24' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='5'/><path class='d' data-s='1.0' data-d='0.4' fill='none' stroke='#e63946' stroke-width='12' d='M 505 640 L 505 420 M 460 470 L 505 415 L 550 470'/><path class='d' data-s='1.4' data-d='0.5' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' d='M 620 500 Q 650 540 620 580 M 670 470 Q 720 540 670 610 M 390 500 Q 360 540 390 580 M 340 470 Q 290 540 340 610'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 100,
+          "color": "#e63946",
+          "s": 1.8,
+          "t": {
+            "en": "VIBRATE!",
+            "es": "¡VIBRA!",
+            "fr": "ÇA VIBRE !",
+            "ja": "ブルブル！"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 7,
+      "caption": {
+        "en": "Burping after meals is *normal*. To burp less, eat *slowly* and cut down on *fizzy drinks*, *chewing gum* and *straws*.",
+        "es": "Eructar después de comer es *normal*. Para eructar menos, come *despacio* y reduce las *bebidas con gas*, el *chicle* y las *pajitas*.",
+        "fr": "Roter après les repas, c'est *normal*. Pour roter moins, mange *lentement* et limite les *boissons gazeuses*, le *chewing-gum* et les *pailles*.",
+        "ja": "食後のげっぷは*ふつう*のこと。減らしたいなら*ゆっくり食べ*、*炭酸*・*ガム*・*ストロー*を控えめに。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#3a86c8' stroke='#1d1d1d' stroke-width='8' d='M 190 600 L 290 600 L 275 880 L 205 880 Z'/><path class='p' data-s='0.2' data-d='0.4' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8' d='M 420 680 L 580 680 L 580 760 L 420 760 Z'/><path class='d' data-s='0.3' data-d='0.4' fill='none' stroke='#1d1d1d' stroke-width='8' d='M 740 880 L 740 520 L 800 520'/><path class='d' data-s='0.7' data-d='0.5' fill='none' stroke='#e63946' stroke-width='14' stroke-linecap='round' d='M 150 560 L 330 920 M 380 620 L 620 820 M 680 520 L 860 900'/><circle class='p' data-s='1.2' data-d='0.3' cx='540' cy='1010' r='60' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8'/><path class='d' data-s='1.4' data-d='0.4' fill='none' stroke='#2a9d8f' stroke-width='12' stroke-linecap='round' d='M 540 1010 L 540 970 M 540 1010 L 570 1030'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#2a9d8f",
+          "s": 1.8,
+          "t": {
+            "en": "EAT SLOWLY",
+            "es": "COME DESPACIO",
+            "fr": "MANGE LENTEMENT",
+            "ja": "ゆっくり食べる"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "Some people *can't burp* at all, and get bloating and gurgling instead. It has a name: *R-CPD*. Doctors can treat it.",
+        "es": "Algunas personas *no pueden eructar* y en su lugar sienten hinchazón y gorgoteos. Tiene nombre: *R-CPD*. Tiene tratamiento.",
+        "fr": "Certaines personnes *ne peuvent pas roter* : ballonnements et gargouillis à la place. Ça a un nom : *R-CPD*. Ça se soigne.",
+        "ja": "*げっぷが出せない*人もいて、お腹の張りやゴロゴロ音に悩みます。名前は*R-CPD*。治療できます。"
+      },
+      "svg": "<circle class='p' data-s='0' data-d='0.4' cx='420' cy='640' r='130' fill='#ffd166' stroke='#1d1d1d' stroke-width='9'/><path class='d' data-s='0.3' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='9' d='M 370 600 L 370 625 M 470 600 L 470 625 M 380 700 Q 420 680 460 700'/><path class='p' data-s='0.5' data-d='0.4' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='9' d='M 290 800 Q 260 1040 420 1060 Q 580 1040 550 800 Z'/><path class='d' data-s='0.9' data-d='0.4' fill='none' stroke='#e63946' stroke-width='14' stroke-linecap='round' d='M 380 780 L 460 780'/><path class='d' data-s='1.2' data-d='0.5' fill='none' stroke='#1d1d1d' stroke-width='7' d='M 620 900 q 20 -25 40 0 q 20 25 40 0 q 20 -25 40 0 M 640 980 q 20 -25 40 0 q 20 25 40 0'/><path class='d' data-s='1.5' data-d='0.4' fill='none' stroke='#1d1d1d' stroke-width='12' stroke-linecap='round' d='M 760 560 Q 760 500 810 500 Q 860 500 860 550 Q 860 590 815 610 L 815 660 M 815 710 L 815 715'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 110,
+          "color": "#e63946",
+          "s": 1.8,
+          "t": {
+            "en": "R-CPD",
+            "es": "R-CPD",
+            "fr": "R-CPD",
+            "ja": "R-CPD"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 7,
+      "caption": {
+        "en": "See a doctor if burping comes with *heartburn*, *trouble swallowing*, *vomiting* or *weight loss*. *Chest pain*? Get *urgent help*.",
+        "es": "Ve al médico si los eructos vienen con *acidez*, *dificultad para tragar*, *vómitos* o *pérdida de peso*. ¿*Dolor en el pecho*? Pide *ayuda urgente*.",
+        "fr": "Consulte si les rots s'accompagnent de *brûlures d'estomac*, de *difficulté à avaler*, de *vomissements* ou de *perte de poids*. *Douleur à la poitrine* ? Appelle les *urgences*.",
+        "ja": "*胸やけ*・*飲み込みにくさ*・*嘔吐*・*体重減少*を伴うなら受診を。*胸の痛み*があれば*すぐ救急へ*。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#e63946' stroke='#1d1d1d' stroke-width='8' d='M 330 820 L 210 700 Q 170 650 210 610 Q 260 570 330 640 Q 400 570 450 610 Q 490 650 450 700 Z'/><path class='d' data-s='0.4' data-d='0.4' fill='none' stroke='#ffd166' stroke-width='10' stroke-linecap='round' d='M 330 660 L 300 720 L 350 720 L 320 790'/><path class='d' data-s='0.8' data-d='0.7' fill='none' stroke='#1d1d1d' stroke-width='10' d='M 620 560 L 930 560 L 930 930 L 620 930 Z'/><path class='p' data-s='1.3' data-d='0.4' fill='#e63946' d='M 745 620 L 805 620 L 805 715 L 900 715 L 900 775 L 805 775 L 805 870 L 745 870 L 745 775 L 650 775 L 650 715 L 745 715 Z'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 2.0,
+          "t": {
+            "en": "SEE A DOCTOR",
+            "es": "VE AL MÉDICO",
+            "fr": "CONSULTE",
+            "ja": "受診を"
+          }
+        }
+      ]
+    }
+  ]
+}
