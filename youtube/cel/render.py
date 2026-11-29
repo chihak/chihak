@@ -190,7 +190,7 @@ class Stage:
         self.sprites = {}
         self.vign = self._vignette()
         rnd = np.random.default_rng(7)
-        self.grain = [rnd.normal(0, 5.5, (H, W)).astype(np.float32) for _ in range(6)]
+        self.grain = [rnd.normal(0, 4.0, (H, W)).astype(np.float32) for _ in range(6)]
         small = [rnd.normal(0, 1, (24, 14)).astype(np.float32) for _ in range(2)]
         self.mottle = [np.array(Image.fromarray(((m - m.min()) / (m.max() - m.min()) * 255).astype(np.uint8)).resize((W, H), Image.BICUBIC),
                                 np.float32) / 255 - 0.5 for m in small]
@@ -531,8 +531,13 @@ def main():
     wav = os.path.join(outdir, "tts", "cel-mix.wav")
     mix_audio(jobs, starts, [s["t0"] for s in shots[1:]], total, wav)
     out = os.path.join(outdir, f"{ep['id']}-en.mp4")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", wav, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+    # final delivery encode keeps files small enough for git (< ~50 MB per minute)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", wav, "-c:v", "libx264", "-preset", "slow", "-crf", "26",
+                    "-tune", "grain", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
                     "-shortest", "-movflags", "+faststart", out], check=True)
+    for f in os.listdir(segdir):
+        os.remove(os.path.join(segdir, f))
+    os.remove(video)
     # srt per line
     def ts(x):
         ms = int(round(x * 1000))
