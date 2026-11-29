@@ -3716,6 +3716,78 @@ Sources : https://www.britannica.com/biography/Rene-Laennec ; https://www.linda
 ```
 - Tags: `聴診器, 聴診器の歴史, ラエネック, 医学の歴史, 医療の歴史, 聴診器 発明, 結核, 雑学, 歴史, sketch clinic`
 
+### ep57-cold-runny-nose — English
+- File: `ep57-cold-runny-nose/ep57-cold-runny-nose-en.mp4`
+- Video language: English
+- Subtitles file: `ep57-cold-runny-nose/ep57-cold-runny-nose-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `Why Does Your Nose Run in the Cold? (It's Not a Cold) #Shorts`
+- Description:
+```
+Your nose runs in the cold... but you're not sick.
+Your nose is an air heater: it warms and moistens every breath before it reaches your lungs. Cold, dry air makes that hard work, so nerves in the nose sense the chill and trigger glands to make extra watery mucus. There's too much to hold, so it drips. Doctors call it cold-induced rhinitis, nicknamed skier's nose.
+The weird part: some of the drip isn't mucus at all. Warm, moist breath cools at the cold tip of your nose and condenses into water, like fog on a window.
+It's harmless and stops soon after you warm up. Covering your nose and mouth with a scarf helps.
+See a doctor if a runny nose lasts more than 3 weeks, comes with a high fever or face pain, or is bloody or only from one side. If clear fluid drips from your nose after a head injury, get urgent help.
+Educational only - not medical advice. If you have symptoms, see a healthcare professional.
+
+#runnynose #winter #bodyfacts #howthebodyworks #Shorts
+```
+- Tags: `runny nose in the cold, why does my nose run when it's cold, cold-induced rhinitis, skier's nose, runny nose, winter health, condensation, mucus, body facts, sketch clinic`
+
+### ep57-cold-runny-nose — Spanish  *(Phase 2 — only if the user asks)*
+- File: `ep57-cold-runny-nose/ep57-cold-runny-nose-es.mp4`
+- Video language: Spanish
+- Subtitles file: `ep57-cold-runny-nose/ep57-cold-runny-nose-es.srt` (Subtitles → Add language: Spanish → Upload file → With timing)
+- Title: `¿Por qué gotea la nariz con el frío? (No es un resfriado) #Shorts`
+- Description:
+```
+Te gotea la nariz con el frío... pero no estás enfermo.
+Tu nariz es un calentador de aire: calienta y humedece cada respiración antes de llegar a los pulmones. El aire frío y seco cuesta más, así que los nervios de la nariz notan el frío y hacen que las glándulas produzcan más moco líquido. Es demasiado y gotea. Los médicos lo llaman rinitis inducida por el frío, o nariz de esquiador.
+Lo curioso: parte del goteo ni siquiera es moco. El aliento cálido y húmedo se enfría en la punta de la nariz y se condensa en agua, como el vaho en una ventana.
+Es inofensivo y para poco después de entrar en calor. Taparte la nariz y la boca con una bufanda ayuda.
+Ve al médico si el goteo dura más de 3 semanas, viene con fiebre alta o dolor en la cara, o es con sangre o de un solo lado. Si sale líquido claro de la nariz tras un golpe en la cabeza, busca ayuda urgente.
+Solo con fines educativos: no es consejo médico. Si tienes síntomas, consulta a un profesional de la salud.
+
+#nariz #invierno #cuerpohumano #salud #Shorts
+```
+- Tags: `nariz que gotea con el frío, por qué gotea la nariz con el frío, rinitis por frío, nariz de esquiador, moco, invierno, condensación, salud, cuerpo humano, sketch clinic`
+
+### ep57-cold-runny-nose — French  *(Phase 2 — only if the user asks)*
+- File: `ep57-cold-runny-nose/ep57-cold-runny-nose-fr.mp4`
+- Video language: French
+- Subtitles file: `ep57-cold-runny-nose/ep57-cold-runny-nose-fr.srt` (Subtitles → Add language: French → Upload file → With timing)
+- Title: `Pourquoi le nez coule-t-il dans le froid ? (Ce n'est pas un rhume) #Shorts`
+- Description:
+```
+Ton nez coule dans le froid... mais tu n'es pas malade.
+Ton nez est un radiateur à air : il réchauffe et humidifie chaque inspiration avant qu'elle n'atteigne tes poumons. L'air froid et sec, c'est du travail : les nerfs du nez sentent le froid et poussent les glandes à produire plus de mucus liquide. C'est trop, alors ça coule. Les médecins parlent de rhinite induite par le froid, surnommée le nez du skieur.
+Le plus étrange : une partie des gouttes n'est même pas du mucus. Ton souffle chaud et humide se refroidit au bout du nez et se condense en eau, comme la buée sur une vitre.
+C'est sans danger et ça s'arrête peu après que tu te réchauffes. Couvrir ton nez et ta bouche avec une écharpe aide.
+Consulte si ton nez coule plus de 3 semaines, avec une forte fièvre ou une douleur au visage, ou si c'est avec du sang ou d'un seul côté. Si un liquide clair coule du nez après un coup à la tête, va aux urgences.
+À but éducatif uniquement, ce n'est pas un avis médical. En cas de symptômes, consulte un professionnel de santé.
+
+#nez #hiver #corpshumain #santé #Shorts
+```
+- Tags: `nez qui coule dans le froid, pourquoi le nez coule quand il fait froid, rhinite au froid, nez du skieur, mucus, hiver, condensation, santé, corps humain, sketch clinic`
+
+### ep57-cold-runny-nose — Japanese  *(Phase 2 — only if the user asks)*
+- File: `ep57-cold-runny-nose/ep57-cold-runny-nose-ja.mp4`
+- Video language: Japanese
+- Subtitles file: `ep57-cold-runny-nose/ep57-cold-runny-nose-ja.srt` (Subtitles → Add language: Japanese → Upload file → With timing)
+- Title: `寒いと鼻水が出るのはなぜ？かぜじゃない！ #Shorts`
+- Description:
+```
+寒いと鼻水が出る…でも、かぜではありません。
+鼻は空気のヒーター。吸った空気を温めて湿らせてから肺へ送ります。冷たく乾いた空気は大仕事なので、鼻の神経が寒さを感じ、腺にさらさらの粘液を増やすよう指令を出します。あふれた分がポタリ。医学では寒冷性鼻炎（スキーヤーの鼻）と呼ばれます。
+不思議なのは、しずくの一部は鼻水ですらないこと。温かく湿った息が冷えた鼻先で冷やされ、水滴になります。窓のくもりと同じ仕組みです。
+無害で、体が温まればすぐ止まります。マフラーで鼻と口を覆うのも効果的。
+鼻水が3週間以上続く、高熱や顔の痛みがある、血が混じる、片側だけ出る場合は受診を。頭を打ったあとに透明な液が鼻から出るなら、すぐに救急へ。
+教育目的の情報であり、医療アドバイスではありません。症状がある場合は医療機関を受診してください。
+
+#鼻水 #冬 #体の雑学 #健康 #Shorts
+```
+- Tags: `鼻水, 寒いと鼻水, 寒冷性鼻炎, スキーヤーの鼻, 冬の健康, 結露, 粘液, 体の雑学, 健康, sketch clinic`
+
 ### h001-semmelweis — English
 - File: `h001-semmelweis/h001-semmelweis-en.mp4`
 - Video language: English

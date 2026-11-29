@@ -1,0 +1,212 @@
+{
+  "id": "ep57-cold-runny-nose",
+  "title": {
+    "en": "Why Does Your Nose Run in the *Cold*?",
+    "es": "¿Por qué gotea la nariz con el *frío*?",
+    "fr": "Pourquoi le nez coule-t-il dans le *froid* ?",
+    "ja": "なぜ寒いと*鼻水*が出る？"
+  },
+  "coverTime": 2.6,
+  "scenes": [
+    {
+      "dur": 3,
+      "caption": {
+        "en": "Your nose runs in the cold... but you're *not sick*.",
+        "es": "Te gotea la nariz con el frío... pero *no estás enfermo*.",
+        "fr": "Ton nez coule dans le froid... mais tu n'es *pas malade*.",
+        "ja": "寒いと鼻水が出る…でも*かぜじゃない*。"
+      },
+      "svg": "<circle class='p' data-s='0' data-d='0.4' cx='540' cy='720' r='210' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='9'/><path class='p' data-s='0.2' data-d='0.4' fill='#3a86c8' stroke='#1d1d1d' stroke-width='9' d='M 325 670 Q 330 430 540 430 Q 750 430 755 670 Z'/><path class='p' data-s='0.3' data-d='0.3' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8' d='M 315 625 L 765 625 L 765 685 L 315 685 Z'/><circle class='p' data-s='0.4' data-d='0.2' cx='540' cy='420' r='42' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8'/><circle class='p' data-s='0.4' data-d='0.1' cx='470' cy='730' r='13' fill='#1d1d1d'/><circle class='p' data-s='0.4' data-d='0.1' cx='610' cy='730' r='13' fill='#1d1d1d'/><path class='d' data-s='0.5' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='9' stroke-linecap='round' d='M 540 740 Q 500 820 520 835 Q 555 845 575 825'/><circle class='f' data-s='0.6' data-d='0.3' data-o='0.55' opacity='0' cx='540' cy='825' r='34' fill='#e63946'/><path class='p' data-s='0.6' data-d='0.4' fill='#a8dadc' stroke='#1d1d1d' stroke-width='7' d='M 495 835 Q 479 912.0 491 945 Q 505 967 519 945 Q 527 912.0 515 835 Z'/><path class='d' data-s='0.7' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' d='M 560 885 Q 595 872 630 888'/><path class='d' data-s='0.3' data-d='0.3' fill='none' stroke='#3a86c8' stroke-width='8' stroke-linecap='round' d='M 156 470 L 224 470 M 173.0 440.42 L 207.0 499.58 M 173.0 499.58 L 207.0 440.42'/><path class='d' data-s='0.4' data-d='0.3' fill='none' stroke='#3a86c8' stroke-width='8' stroke-linecap='round' d='M 856 520 L 924 520 M 873.0 490.42 L 907.0 549.58 M 873.0 549.58 L 907.0 490.42'/><path class='d' data-s='0.5' data-d='0.3' fill='none' stroke='#3a86c8' stroke-width='8' stroke-linecap='round' d='M 142 930 L 198 930 M 156.0 905.64 L 184.0 954.36 M 156.0 954.36 L 184.0 905.64'/><path class='d' data-s='0.6' data-d='0.3' fill='none' stroke='#3a86c8' stroke-width='8' stroke-linecap='round' d='M 882 960 L 938 960 M 896.0 935.64 L 924.0 984.36 M 896.0 984.36 L 924.0 935.64'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 120,
+          "color": "#e63946",
+          "s": 0.15,
+          "t": {
+            "en": "NOT SICK!",
+            "es": "¡NO ESTÁS ENFERMO!",
+            "fr": "PAS MALADE !",
+            "ja": "かぜじゃない！"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "Your nose is an *air heater*. It warms and wets every breath before it reaches your *lungs*.",
+        "es": "Tu nariz es un *calentador de aire*. Calienta y humedece cada respiración antes de llegar a los *pulmones*.",
+        "fr": "Ton nez est un *radiateur à air*. Il réchauffe et humidifie chaque inspiration avant qu'elle n'atteigne tes *poumons*.",
+        "ja": "鼻は*空気のヒーター*。吸った空気を温めて湿らせてから*肺*へ送ります。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.5' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='9' d='M 300 620 Q 300 560 380 560 L 640 560 Q 720 560 720 620 L 720 880 Q 720 940 640 940 L 380 940 Q 300 940 300 880 Z'/><path class='d' data-s='0.4' data-d='0.5' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' d='M 340 650 Q 510 600 680 650 M 340 750 Q 510 700 680 750 M 340 850 Q 510 800 680 850'/><path class='d' data-s='0.8' data-d='0.4' fill='none' stroke='#3a86c8' stroke-width='12' stroke-linecap='round' d='M 110 700 Q 160 680 200 700 Q 240 720 280 700 M 250 670 L 285 700 L 250 730 M 110 820 Q 160 800 200 820 Q 240 840 280 820 M 250 790 L 285 820 L 250 850'/><path class='d' data-s='0.7' data-d='0.3' fill='none' stroke='#3a86c8' stroke-width='8' stroke-linecap='round' d='M 140 560 L 200 560 M 155.0 533.9 L 185.0 586.1 M 155.0 586.1 L 185.0 533.9'/><path class='d' data-s='1.2' data-d='0.4' fill='none' stroke='#e63946' stroke-width='12' stroke-linecap='round' d='M 735 760 Q 775 740 815 760 M 790 730 L 822 760 L 790 790'/><path class='p' data-s='1.5' data-d='0.4' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='8' d='M 900 640 Q 840 650 845 760 Q 850 900 900 900 Q 930 880 930 760 Z M 960 640 Q 1020 650 1015 760 Q 1010 900 960 900 Q 930 880 930 760 Z'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 1.4,
+          "t": {
+            "en": "AIR HEATER",
+            "es": "CALEFACTOR",
+            "fr": "RADIATEUR",
+            "ja": "空気ヒーター"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "Cold, *dry* air is hard work. Nerves in your nose *sense the chill* and tell glands to make *extra watery mucus*.",
+        "es": "El aire frío y *seco* cuesta más. Los nervios de la nariz *notan el frío* y mandan a las glándulas hacer *más moco líquido*.",
+        "fr": "L'air froid et *sec*, c'est du travail. Les nerfs du nez *sentent le froid* et poussent les glandes à faire *plus de mucus liquide*.",
+        "ja": "冷たく*乾いた空気*は大仕事。鼻の神経が*寒さを感じ*、腺に*さらさらの粘液を増やせ*と指令します。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='9' d='M 120 760 L 960 760 L 960 860 L 120 860 Z'/><path class='d' data-s='0.3' data-d='0.3' fill='none' stroke='#3a86c8' stroke-width='8' stroke-linecap='round' d='M 170 500 L 270 500 M 195.0 456.5 L 245.0 543.5 M 195.0 543.5 L 245.0 456.5'/><path class='p' data-s='0.6' data-d='0.4' fill='#ffd166' stroke='#1d1d1d' stroke-width='7' d='M 300 540 L 400 620 L 360 640 L 470 740 L 340 670 L 380 650 Z'/><circle class='p' data-s='0.9' data-d='0.3' cx='560' cy='930' r='50' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='7'/><circle class='p' data-s='1.0' data-d='0.3' cx='740' cy='930' r='50' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='7'/><path class='d' data-s='1.1' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='7' d='M 560 880 L 560 860 M 740 880 L 740 860'/><path class='p' data-s='1.3' data-d='0.4' fill='#a8dadc' stroke='#1d1d1d' stroke-width='7' transform='rotate(180 560 690)' d='M 550 620 Q 534 669.0 546 690 Q 560 712 574 690 Q 582 669.0 570 620 Z'/><path class='p' data-s='1.4' data-d='0.4' fill='#a8dadc' stroke='#1d1d1d' stroke-width='7' transform='rotate(180 740 680)' d='M 730 600 Q 714 656.0 726 680 Q 740 702 754 680 Q 762 656.0 750 600 Z'/><path class='p' data-s='1.5' data-d='0.4' fill='#a8dadc' stroke='#1d1d1d' stroke-width='7' transform='rotate(180 650 590)' d='M 640 560 Q 624 602.0 636 620 Q 650 642 664 620 Q 672 602.0 660 560 Z'/><path class='p' data-s='1.6' data-d='0.4' fill='#a8dadc' stroke='#1d1d1d' stroke-width='7' transform='rotate(180 850 668)' d='M 840 640 Q 824 678.5 836 695 Q 850 717 864 695 Q 872 678.5 860 640 Z'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 1.4,
+          "t": {
+            "en": "EXTRA MUCUS",
+            "es": "MÁS MOCO",
+            "fr": "PLUS DE MUCUS",
+            "ja": "粘液アップ"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "Too much to hold, so it *drips*. Doctors call it *cold-induced rhinitis*, or *skier's nose*.",
+        "es": "Es demasiado y *gotea*. Los médicos lo llaman *rinitis inducida por el frío* o *nariz de esquiador*.",
+        "fr": "C'est trop, alors ça *coule*. Les médecins appellent ça la *rhinite au froid*, ou le *nez du skieur*.",
+        "ja": "あふれて*ポタリ*。医学では*寒冷性鼻炎*、別名*スキーヤーの鼻*と呼ばれます。"
+      },
+      "svg": "<circle class='p' data-s='0' data-d='0.4' cx='540' cy='720' r='210' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='9'/><circle class='p' data-s='0.4' data-d='0.1' cx='470' cy='730' r='13' fill='#1d1d1d'/><circle class='p' data-s='0.4' data-d='0.1' cx='610' cy='730' r='13' fill='#1d1d1d'/><path class='d' data-s='0.5' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='9' stroke-linecap='round' d='M 540 740 Q 500 820 520 835 Q 555 845 575 825'/><circle class='f' data-s='0.6' data-d='0.3' data-o='0.55' opacity='0' cx='540' cy='825' r='34' fill='#e63946'/><path class='p' data-s='0.3' data-d='0.4' fill='#ffd166' stroke='#1d1d1d' stroke-width='8' d='M 340 560 Q 340 520 380 520 L 700 520 Q 740 520 740 560 L 740 600 Q 740 630 700 630 L 380 630 Q 340 630 340 600 Z'/><path class='d' data-s='0.4' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='8' d='M 340 575 L 330 575 Q 320 575 325 560 M 740 575 L 760 575'/><path class='p' data-s='0.7' data-d='0.4' fill='#a8dadc' stroke='#1d1d1d' stroke-width='7' d='M 495 835 Q 479 919.0 491 955 Q 505 977 519 955 Q 527 919.0 515 835 Z'/><path class='p' data-s='1.0' data-d='0.4' fill='#a8dadc' stroke='#1d1d1d' stroke-width='7' d='M 565 830 Q 549 886.0 561 910 Q 575 932 589 910 Q 597 886.0 585 830 Z'/><path class='d' data-s='1.2' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' d='M 590 935 Q 620 925 645 938'/><path class='d' data-s='1.3' data-d='0.5' fill='none' stroke='#1d1d1d' stroke-width='12' stroke-linecap='round' d='M 160 1040 L 470 980 M 610 980 L 920 1040'/><path class='d' data-s='1.5' data-d='0.3' fill='none' stroke='#3a86c8' stroke-width='8' stroke-linecap='round' d='M 172 460 L 228 460 M 186.0 435.64 L 214.0 484.36 M 186.0 484.36 L 214.0 435.64'/><path class='d' data-s='1.6' data-d='0.3' fill='none' stroke='#3a86c8' stroke-width='8' stroke-linecap='round' d='M 852 450 L 908 450 M 866.0 425.64 L 894.0 474.36 M 866.0 474.36 L 894.0 425.64'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 1.4,
+          "t": {
+            "en": "SKIER'S NOSE",
+            "es": "NARIZ DE ESQUIADOR",
+            "fr": "NEZ DU SKIEUR",
+            "ja": "スキーヤーの鼻"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 7,
+      "caption": {
+        "en": "But here's the weird part... some drips aren't mucus at all. Warm breath hits your *cold nose tip* and turns to *water*, like fog on a window.",
+        "es": "Pero lo curioso... algunas gotas ni siquiera son moco. Tu aliento cálido toca la *punta fría de la nariz* y se vuelve *agua*, como el vaho en una ventana.",
+        "fr": "Mais le plus étrange... certaines gouttes ne sont même pas du mucus. Ton souffle chaud touche le *bout froid du nez* et devient de l'*eau*, comme la buée sur une vitre.",
+        "ja": "でも不思議なのは…しずくの一部は*鼻水ですらない*こと。温かい息が*冷えた鼻先*で*水滴*に。窓のくもりと同じです。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#a8dadc' stroke='#1d1d1d' stroke-width='9' d='M 130 520 L 490 520 L 490 960 L 130 960 Z'/><path class='d' data-s='0.3' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='9' d='M 310 520 L 310 960 M 130 740 L 490 740'/><ellipse class='f' data-s='0.5' data-d='0.5' data-o='0.75' opacity='0' cx='310' cy='740' rx='150' ry='180' fill='#fbfaf5'/><path class='d' data-s='0.9' data-d='0.4' fill='none' stroke='#3a86c8' stroke-width='9' stroke-linecap='round' d='M 220 640 L 220 700 M 390 620 L 390 690 M 250 800 L 250 870 M 380 790 L 380 850'/><path class='d' data-s='1.0' data-d='0.3' fill='none' stroke='#e63946' stroke-width='12' stroke-linecap='round' d='M 520 720 L 570 720 M 520 760 L 570 760'/><path class='p' data-s='1.1' data-d='0.4' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='9' d='M 980 520 L 980 960 L 900 960 Q 870 880 800 860 Q 690 840 700 790 Q 720 740 800 720 Q 850 650 860 520 Z'/><circle class='f' data-s='1.3' data-d='0.3' data-o='0.55' opacity='0' cx='735' cy='790' r='30' fill='#e63946'/><path class='d' data-s='1.5' data-d='0.4' fill='none' stroke='#adb5bd' stroke-width='9' stroke-linecap='round' d='M 700 860 Q 660 900 690 930 Q 720 960 680 990'/><path class='p' data-s='1.7' data-d='0.4' fill='#a8dadc' stroke='#1d1d1d' stroke-width='7' d='M 725 870 Q 709 919.0 721 940 Q 735 962 749 940 Q 757 919.0 745 870 Z'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 1.4,
+          "t": {
+            "en": "CONDENSATION",
+            "es": "CONDENSACIÓN",
+            "fr": "CONDENSATION",
+            "ja": "結露"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "So it's your nose *doing its job*, not a cold. It's *harmless*, stops once you *warm up*, and a *scarf* helps.",
+        "es": "Así que es tu nariz *haciendo su trabajo*, no un resfriado. Es *inofensivo*, para al *entrar en calor*, y una *bufanda* ayuda.",
+        "fr": "C'est donc ton nez qui *fait son travail*, pas un rhume. C'est *sans danger*, ça s'arrête quand tu *te réchauffes*, et une *écharpe* aide.",
+        "ja": "つまり鼻が*仕事をしているだけ*。*無害*で、*温まれば止まり*、*マフラー*も効果的です。"
+      },
+      "svg": "<circle class='p' data-s='0' data-d='0.4' cx='540' cy='720' r='210' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='9'/><path class='p' data-s='0.2' data-d='0.4' fill='#3a86c8' stroke='#1d1d1d' stroke-width='9' d='M 325 670 Q 330 430 540 430 Q 750 430 755 670 Z'/><path class='p' data-s='0.3' data-d='0.3' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8' d='M 315 625 L 765 625 L 765 685 L 315 685 Z'/><circle class='p' data-s='0.4' data-d='0.2' cx='540' cy='420' r='42' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8'/><circle class='p' data-s='0.4' data-d='0.1' cx='470' cy='730' r='13' fill='#1d1d1d'/><circle class='p' data-s='0.4' data-d='0.1' cx='610' cy='730' r='13' fill='#1d1d1d'/><path class='d' data-s='0.5' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='9' stroke-linecap='round' d='M 540 740 Q 500 820 520 835 Q 555 845 575 825'/><circle class='f' data-s='0.6' data-d='0.3' data-o='0.55' opacity='0' cx='540' cy='825' r='34' fill='#e63946'/><path class='p' data-s='0.8' data-d='0.5' fill='#e63946' stroke='#1d1d1d' stroke-width='9' d='M 320 790 Q 540 730 760 790 L 770 900 Q 540 960 310 900 Z'/><path class='p' data-s='1.1' data-d='0.4' fill='#e63946' stroke='#1d1d1d' stroke-width='9' d='M 650 900 L 720 1080 L 640 1090 L 590 920 Z'/><path class='d' data-s='1.2' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='6' d='M 340 840 Q 540 790 750 840'/><path class='d' data-s='1.5' data-d='0.4' fill='none' stroke='#2a9d8f' stroke-width='16' stroke-linecap='round' d='M 820 560 L 870 610 L 960 500'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#2a9d8f",
+          "s": 1.4,
+          "t": {
+            "en": "HARMLESS",
+            "es": "INOFENSIVO",
+            "fr": "SANS DANGER",
+            "ja": "無害です"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 7,
+      "caption": {
+        "en": "See a doctor if a runny nose lasts *over 3 weeks*, comes with a *high fever* or *face pain*, or is *bloody* or from *one side only*.",
+        "es": "Ve al médico si el goteo dura *más de 3 semanas*, viene con *fiebre alta* o *dolor en la cara*, o es *con sangre* o de *un solo lado*.",
+        "fr": "Consulte si ton nez coule *plus de 3 semaines*, avec une *forte fièvre* ou une *douleur au visage*, ou si c'est *avec du sang* ou d'*un seul côté*.",
+        "ja": "鼻水が*3週間以上*続く、*高熱*や*顔の痛み*がある、*血が混じる*、*片側だけ*なら受診を。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9' d='M 150 580 L 490 580 L 490 940 L 150 940 Z'/><path class='p' data-s='0.2' data-d='0.3' fill='#e63946' stroke='#1d1d1d' stroke-width='9' d='M 150 580 L 490 580 L 490 660 L 150 660 Z'/><path class='d' data-s='0.4' data-d='0.5' fill='none' stroke='#1d1d1d' stroke-width='9' stroke-linecap='round' d='M 200 720 L 260 780 M 260 720 L 200 780 M 290 720 L 350 780 M 350 720 L 290 780 M 380 720 L 440 780 M 440 720 L 380 780 M 200 820 L 260 880 M 260 820 L 200 880 M 290 820 L 350 880 M 350 820 L 290 880'/><path class='p' data-s='0.9' data-d='0.4' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8' d='M 580 560 Q 580 520 615 520 Q 650 520 650 560 L 650 830 L 580 830 Z'/><circle class='p' data-s='1.0' data-d='0.3' cx='615' cy='880' r='60' fill='#e63946' stroke='#1d1d1d' stroke-width='8'/><path class='d' data-s='1.1' data-d='0.3' fill='none' stroke='#e63946' stroke-width='22' stroke-linecap='round' d='M 615 840 L 615 610'/><path class='p' data-s='1.4' data-d='0.4' fill='#e63946' d='M 805 640 L 865 640 L 865 735 L 960 735 L 960 795 L 865 795 L 865 890 L 805 890 L 805 795 L 710 795 L 710 735 L 805 735 Z'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 2.0,
+          "t": {
+            "en": "SEE A DOCTOR",
+            "es": "VE AL MÉDICO",
+            "fr": "CONSULTE",
+            "ja": "受診を"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 5.5,
+      "caption": {
+        "en": "But clear fluid dripping from your nose after a *head injury*? Get *urgent help*.",
+        "es": "Pero ¿líquido claro saliendo de la nariz tras un *golpe en la cabeza*? Busca *ayuda urgente*.",
+        "fr": "Mais un liquide clair qui coule du nez après un *coup à la tête* ? Va aux *urgences*.",
+        "ja": "ただし*頭を打ったあと*に透明な液が鼻から出るなら、*すぐ救急へ*。"
+      },
+      "svg": "<circle class='p' data-s='0' data-d='0.4' cx='330' cy='740' r='160' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='9'/><path class='p' data-s='0.3' data-d='0.4' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='7' d='M 180 650 Q 330 560 480 650 L 470 690 Q 330 610 190 690 Z'/><circle class='p' data-s='0.5' data-d='0.1' cx='280' cy='740' r='11' fill='#1d1d1d'/><circle class='p' data-s='0.5' data-d='0.1' cx='380' cy='740' r='11' fill='#1d1d1d'/><path class='d' data-s='0.6' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' d='M 330 750 Q 300 810 320 820 Q 340 828 352 815'/><path class='p' data-s='0.8' data-d='0.4' fill='#a8dadc' stroke='#1d1d1d' stroke-width='7' d='M 305 830 Q 289 893.0 301 920 Q 315 942 329 920 Q 337 893.0 325 830 Z'/><path class='p' data-s='1.0' data-d='0.4' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8' d='M 660 640 L 820 640 L 820 940 L 660 940 Z'/><path class='p' data-s='1.1' data-d='0.3' fill='#e63946' stroke='#1d1d1d' stroke-width='7' d='M 645 580 L 835 580 L 835 640 L 645 640 Z'/><path class='d' data-s='1.4' data-d='0.4' fill='none' stroke='#e63946' stroke-width='14' stroke-linecap='round' d='M 900 600 L 900 820 M 900 880 L 900 885'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 1.4,
+          "t": {
+            "en": "URGENT HELP",
+            "es": "AYUDA URGENTE",
+            "fr": "URGENCES",
+            "ja": "すぐ救急へ"
+          }
+        }
+      ]
+    }
+  ]
+}
