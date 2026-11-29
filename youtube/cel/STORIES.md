@@ -62,7 +62,7 @@ Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C
 - [B] What happens if you hold your breath too long? — curiosity: high
 
 ## [C] Astonishing medical episodes
-- [C] Phineas Gage survives an iron rod through his skull (1848) — in progress: h003-gage [C] (claimed 2026-11-29 UTC)
+- [C] Phineas Gage survives an iron rod through his skull (1848) — done: h003-gage [stream C]
 - [C] Typhoid Mary (Mary Mallon) (respectfully)
 - [C] Alexis St. Martin's stomach window and William Beaumont (1822)
 - [C] Charles Osborne's 68 years of hiccups (1922–1990)

@@ -251,6 +251,23 @@ def head_svg(c, expr="neutral"):
         out += blob([(cx - rx * 1.15, cy + 80), (cx - rx * 1.1, cy - ry * 0.9), (cx, cy - ry * 1.2), (cx + rx * 1.1, cy - ry * 0.9),
                      (cx + rx * 1.15, cy + 80), (cx + rx * 0.85, cy - ry * 0.5), (cx - rx * 0.85, cy - ry * 0.5)], c["hat_color"], 5, s + 135)
         out += dash_rows(cx - rx * 0.9, cy - ry * 1.0, cx + rx * 0.9, cy - ry * 0.6, 3, s + 136, 8, 10, 2.0, INK, 0.4)
+    elif hat == "brim":
+        # wide-brimmed felt/straw work hat (h003)
+        hc2 = c["hat_color"]
+        out += blob([(cx - rx * 0.78, cy - ry * 0.62), (cx - rx * 0.62, cy - ry * 1.32), (cx + rx * 0.62, cy - ry * 1.36), (cx + rx * 0.8, cy - ry * 0.64)], hc2, 5, s + 137)
+        out += ink([(cx - rx * 0.3, cy - ry * 1.3), (cx, cy - ry * 1.18), (cx + rx * 0.3, cy - ry * 1.32)], 4, s + 138, INK, opacity=0.6)
+        out += blob([(cx - rx * 1.55, cy - ry * 0.55), (cx - rx * 0.6, cy - ry * 0.74), (cx + rx * 0.6, cy - ry * 0.76), (cx + rx * 1.58, cy - ry * 0.58),
+                     (cx + rx * 1.3, cy - ry * 0.44), (cx - rx * 1.3, cy - ry * 0.42)], hc2, 5, s + 139)
+        out += poly([(cx - rx * 0.78, cy - ry * 0.8), (cx + rx * 0.8, cy - ry * 0.82), (cx + rx * 0.79, cy - ry * 0.68), (cx - rx * 0.77, cy - ry * 0.66)],
+                    c.get("hat_band", "#7a1e1e"), s + 142)
+        out += glint(cx - rx * 0.35, cy - ry * 1.15, 12)
+    elif hat == "bandage":
+        # linen head bandage wrapped over the crown (h003); no wound shown
+        for k in range(4):
+            y0 = cy - ry * (0.55 + k * 0.17)
+            out += blob([(cx - rx * (1.02 - k * 0.12), y0 + 34), (cx - rx * (0.9 - k * 0.14), y0 - 22), (cx + rx * (0.9 - k * 0.14), y0 - 30),
+                         (cx + rx * (1.02 - k * 0.12), y0 + 26), (cx, y0 + 18)], "#f4eedf" if k % 2 else "#e6dcc6", 4, s + 143 + k)
+        out += dash_rows(cx - rx * 0.6, cy - ry * 1.05, cx + rx * 0.6, cy - ry * 0.55, 4, s + 148, 10, 14, 2.0, INK, 0.3)
     # tear for grief
     if expr == "grief":
         out += blob(ellipse_pts(cx - 52, ey + 40, 7, 11, 8, s + 140), "#9fd0ff", 2, s + 141)

@@ -21,6 +21,14 @@ PALETTES = {
     "theatre": dict(wall="#3f8f8a", wall_lit="#eef0d8", floor="#2c625f", floor_lit="#d9e2c4", sky="#cfe8e4", moon="#fff7e0", trim="#22504c", wood="#6b4a3a"),
     # xray: dark basement, olive-black with a sour green glow
     "xray": dict(wall="#2c3a33", wall_lit="#b8e08a", floor="#1d2823", floor_lit="#8fb86a", sky="#3d5a48", moon="#e8ffd0", trim="#141c18", wood="#4a3a2a"),
+    # quarry: late-afternoon railway rock cut, plum shadow rock, apricot light (h003)
+    "quarry": dict(wall="#6e4466", wall_lit="#f0a764", floor="#4c3350", floor_lit="#e3955a", sky="#f6cf86", moon="#fff1cf", trim="#3a2440", wood="#8a5a34"),
+    # vermont: autumn valley, teal hills, mustard fields (h003)
+    "vermont": dict(wall="#2f6f6a", wall_lit="#e9c25a", floor="#5a6a2e", floor_lit="#d9b856", sky="#a9d6e6", moon="#fff7e0", trim="#1f4a46", wood="#9a4a2a"),
+    # andes: dry gold mountain road under a hot turquoise sky (h003)
+    "andes": dict(wall="#a0527a", wall_lit="#f4c27a", floor="#b5774a", floor_lit="#f1c98a", sky="#7fd0d6", moon="#fff7e0", trim="#6a2f52", wood="#7a3a24"),
+    # museum: oxblood gallery, cream lamplight (h003)
+    "museum": dict(wall="#6a1f2e", wall_lit="#f1dcae", floor="#3e1a24", floor_lit="#c99a6a", sky="#e8d9c0", moon="#fff7e0", trim="#3a0f1a", wood="#5a3424"),
     "ward": dict(wall="#5e7f86", wall_lit="#e9dcae", floor="#3e5a63", floor_lit="#d6c38c", sky="#d7e6e0", moon="#fff7e0", trim="#36525a", wood="#8b5a3c"),
 }
 
@@ -326,4 +334,240 @@ def journal(x, y, seed, angle=0.08, title_bars=3):
     out += blob([T(40, -120), T(230, -124), T(230, 120), T(40, 124)], "#1a221e", 3, seed + 40)
     out += ink([T(135, -100), T(135, 100)], 6, seed + 41, "#cfe8c0", opacity=0.6)
     out += ink([T(60, -70), T(110, -60), T(125, 0), T(126, 40)], 4, seed + 42, "#ffffff")
+    return out
+
+
+# ---------------------------------------------------------------- outdoor set + props added for h003 (Phineas Gage)
+
+def outdoor(pal="vermont", seed=1, horizon=1250, ridges=3, rock_walls=False, sun=None, extras_back="", extras_mid="", extras_front=""):
+    """Open landscape: flat sky, layered lumpy ridges (two-tone, hard diagonal light), ground plane.
+    rock_walls=True adds steep cut walls left and right (a railway cutting)."""
+    p = PALETTES[pal]
+    r = rng(seed)
+    back = poly([(0, 0), (SET_W, 0), (SET_W, horizon + 40), (0, horizon + 40)], p["sky"], seed)
+    back += poly([(0, horizon * 0.55), (SET_W, horizon * 0.4), (SET_W, horizon + 40), (0, horizon + 40)], p["wall_lit"], seed + 1, opacity=0.25)
+    if sun:
+        sx, sy = sun
+        back += blob(ellipse_pts(sx, sy, 150, 150, 18, seed + 2), p["moon"], 0, seed + 3, opacity=0.35)
+        back += blob(ellipse_pts(sx, sy, 92, 92, 16, seed + 4), "#fffaf0", 3, seed + 5)
+    for k in range(ridges):
+        base = horizon - 260 + k * 110
+        pts = [(-40, horizon + 60)]
+        n = 7
+        for i in range(n + 1):
+            x = -40 + (SET_W + 80) * i / n
+            pts.append((x, base - r.uniform(80, 320) * (1 - k * 0.22)))
+        pts.append((SET_W + 40, horizon + 60))
+        col = [p["trim"], p["wall"], p["floor"]][min(k, 2)]
+        back += blob(pts, col, 5, seed + 10 + k, wobble=1.6)
+        # lit flank: diagonal slabs on the right side of each peak
+        for i in range(1, n, 2):
+            x0, y0 = pts[i + 1]
+            back += poly([(x0, y0), (x0 + 120, y0 + 90), (x0 + 60, horizon + 40), (x0 - 20, horizon + 40)], p["wall_lit"], seed + 20 + k * 10 + i, opacity=0.35)
+        back += ticks(0, base - 200, SET_W, horizon, 18, seed + 40 + k, 14, 2.0, INK, opacity=0.25)
+    back += poly([(0, horizon), (SET_W, horizon), (SET_W, SET_H), (0, SET_H)], p["floor"], seed + 60)
+    back += poly([(SET_W * 0.25, horizon), (SET_W * 0.7, horizon), (SET_W, SET_H), (0, SET_H)], p["floor_lit"], seed + 61, opacity=0.45)
+    back += ticks(0, horizon + 30, SET_W, SET_H, 90, seed + 62, 14, 2.2, INK, opacity=0.3)
+    back += dots(0, horizon + 60, SET_W, SET_H, 60, seed + 63, 3, INK, 0.3)
+    if rock_walls:
+        for side in (-1, 1):
+            x0 = 0 if side < 0 else SET_W
+            pts = [(x0, -20), (x0 - side * 420, -20), (x0 - side * 360, 500), (x0 - side * 470, 900), (x0 - side * 330, horizon + 120), (x0, horizon + 200)]
+            back += blob(pts, p["wall"], 6, seed + 70 + side, wobble=1.8)
+            back += poly([(x0 - side * 420, -20), (x0 - side * 300, -20), (x0 - side * 250, 600), (x0 - side * 360, 500)], p["wall_lit"], seed + 72 + side, opacity=0.5)
+            for k in range(5):
+                back += cracks(x0 - side * (120 + k * 50), 200 + k * 220, 120, seed + 80 + k + side * 10, 2.6)
+            back += dash_rows(min(x0, x0 - side * 400), 100, max(x0, x0 - side * 400), horizon, 9, seed + 90 + side, 30, 50, 2.2, INK, 0.25)
+    return {"back": back + extras_back, "mid": extras_mid, "front": extras_front}
+
+
+def rails(y, seed, x0=-40, x1=None, color="#4a3a3a"):
+    """A pair of rails on wooden sleepers running across the ground."""
+    x1 = SET_W + 40 if x1 is None else x1
+    out = ""
+    n = int((x1 - x0) / 120)
+    for i in range(n + 1):
+        x = x0 + i * 120
+        out += blob(rect_pts(x, y - 10, 70, 90, 1), "#7a4a2a", 3, seed + i)
+    for dy in (0, 60):
+        out += ink([(x0, y + dy), (x1, y + dy + 4)], 12, seed + 200 + dy, INK, taper=False, wobble=0.2)
+        out += ink([(x0, y + dy - 3), (x1, y + dy + 1)], 4, seed + 300 + dy, "#c9c2b6", taper=False, wobble=0.2, opacity=0.8)
+    return out
+
+
+def tamping_iron(x0, y0, x1, y1, seed, w=22):
+    """Smooth iron rod, thick end tapering to a point (about 3 ft 7 in). Drawn from the blunt end (x0,y0) to the point."""
+    import math as _m
+    dx, dy = x1 - x0, y1 - y0
+    L = _m.hypot(dx, dy) or 1
+    nx, ny = -dy / L, dx / L
+    def P(t, off):
+        return (x0 + dx * t + nx * off, y0 + dy * t + ny * off)
+    body = [P(0, -w / 2), P(0.7, -w / 2), P(1, -w * 0.08), P(1, w * 0.08), P(0.7, w / 2), P(0, w / 2)]
+    out = blob(body, "#5a5f66", 4, seed, wobble=0.3)
+    out += ink([P(0.02, -w * 0.18), P(0.85, -w * 0.12)], max(2, w * 0.18), seed + 1, "#c9d0d8", taper=True, wobble=0.2, opacity=0.9)
+    out += glint(*P(0.3, -w * 0.2), w * 0.5)
+    return out
+
+
+def spark_burst(x, y, r, seed, color="#ffd166"):
+    """Cartoon blast star: jagged flash, inner white core, flying chips."""
+    rr = rng(seed)
+    pts = []
+    for i in range(18):
+        a = 2 * math.pi * i / 18
+        k = r if i % 2 == 0 else r * rr.uniform(0.38, 0.55)
+        pts.append((x + math.cos(a) * k, y + math.sin(a) * k))
+    out = blob(pts, color, 5, seed, wobble=0.5)
+    out += blob(ellipse_pts(x, y, r * 0.32, r * 0.3, 12, seed + 1, 0.2), "#fffaf0", 3, seed + 2)
+    for i in range(10):
+        a = rr.uniform(0, 2 * math.pi)
+        d = rr.uniform(r * 1.05, r * 1.6)
+        cx, cy = x + math.cos(a) * d, y + math.sin(a) * d
+        out += blob(ellipse_pts(cx, cy, 14, 10, 6, seed + 10 + i, 0.3), "#6e4466", 3, seed + 20 + i)
+        out += ink([(x + math.cos(a) * r * 0.8, y + math.sin(a) * r * 0.8), (cx, cy)], 3, seed + 30 + i, INK, opacity=0.5)
+    return out
+
+
+def speed_lines(x0, y0, x1, y1, n, seed, spread=60, color=INK):
+    rr = rng(seed)
+    out = ""
+    for i in range(n):
+        o = rr.uniform(-spread, spread)
+        f = rr.uniform(0.0, 0.3)
+        out += ink([(x0 + (x1 - x0) * f + o * 0.3, y0 + (y1 - y0) * f + o), (x1 + o * 0.3, y1 + o)], rr.uniform(2.5, 5), seed + i, color, opacity=0.6)
+    return out
+
+
+def boulder(x, y, w, h, p, seed, hole=False):
+    out = blob(ellipse_pts(x, y, w, h, 14, seed, 0.18), p["wall"], 6, seed + 1, wobble=1.6)
+    out += poly([(x, y - h), (x + w * 0.9, y - h * 0.4), (x + w * 0.6, y + h * 0.4), (x + w * 0.1, y)], p["wall_lit"], seed + 2, opacity=0.55)
+    out += cracks(x - w * 0.5, y - h * 0.2, w * 0.5, seed + 3, 2.4)
+    if hole:
+        out += blob(ellipse_pts(x - w * 0.1, y - h * 0.55, 26, 12, 10, seed + 4), "#1a0f14", 3, seed + 5)
+    return out
+
+
+def powder_flask(x, y, seed):
+    out = blob([(x - 60, y), (x - 70, y - 120), (x - 20, y - 170), (x + 20, y - 170), (x + 70, y - 120), (x + 60, y)], "#8a5a34", 5, seed)
+    out += blob(rect_pts(x - 14, y - 220, 28, 54, 1), "#c9962a", 4, seed + 1)
+    out += dash_rows(x - 50, y - 130, x + 50, y - 20, 3, seed + 2, 10, 12, 2.0, INK, 0.4)
+    out += glint(x - 30, y - 120, 12)
+    return out
+
+
+def oxcart(x, y, seed, p, ox=True):
+    """Side-view wooden cart on two big wheels, pulled by a stocky ox (facing left). (x, y) = cart bed centre on the ground line."""
+    out = ""
+    if ox:
+        ox_x = x - 560
+        out += blob(ellipse_pts(ox_x, y - 230, 210, 120, 14, seed, 0.1), "#8a5a3a", 6, seed + 1)
+        out += poly([(ox_x - 40, y - 340), (ox_x + 200, y - 300), (ox_x + 180, y - 160), (ox_x - 20, y - 130)], "#5a3826", seed + 2, opacity=0.55)
+        for lx in (-150, -90, 110, 170):
+            out += blob(rect_pts(ox_x + lx - 22, y - 150, 44, 150, 1), "#6e4630", 4, seed + 10 + lx)
+            out += blob(rect_pts(ox_x + lx - 26, y - 14, 52, 22, 1), "#2a1c14", 3, seed + 20 + lx)
+        hx, hy = ox_x - 230, y - 270
+        out += blob(ellipse_pts(hx, hy, 80, 66, 12, seed + 30, 0.1), "#9a6a46", 5, seed + 31)
+        out += blob(ellipse_pts(hx - 50, hy + 30, 40, 30, 10, seed + 32), "#e0a88a", 4, seed + 33)
+        out += ink([(hx + 10, hy - 50), (hx + 40, hy - 100), (hx + 90, hy - 110)], 12, seed + 34, "#f3e6c8")
+        out += ink([(hx - 30, hy - 50), (hx - 60, hy - 100), (hx - 110, hy - 105)], 12, seed + 35, "#f3e6c8")
+        out += blob(ellipse_pts(hx - 10, hy - 10, 9, 9, 8, seed + 36), INK, 0, seed + 37)
+        out += ink([(ox_x + 200, y - 260), (ox_x + 250, y - 180), (ox_x + 230, y - 120)], 6, seed + 38, INK)
+        out += ink([(ox_x - 150, y - 330), (x - 260, y - 200)], 14, seed + 39, "#7a4a2a", taper=False)
+    out += blob([(x - 280, y - 320), (x + 280, y - 330), (x + 300, y - 190), (x - 300, y - 180)], p.get("wood", "#8a5a34"), 6, seed + 50)
+    out += dash_rows(x - 260, y - 300, x + 260, y - 200, 3, seed + 51, 50, 20, 2.4, INK, 0.45)
+    out += blob([(x - 270, y - 330), (x + 270, y - 340), (x + 280, y - 300), (x - 280, y - 290)], "#e2c27a", 4, seed + 52)
+    for wx in (-170, 170):
+        out += blob(ellipse_pts(x + wx, y - 110, 115, 115, 18, seed + 60 + wx), "#5a3826", 6, seed + 61 + wx)
+        out += blob(ellipse_pts(x + wx, y - 110, 85, 85, 16, seed + 62 + wx), p.get("floor", "#5a6a2e"), 3, seed + 63 + wx)
+        for k in range(6):
+            a = k * math.pi / 3
+            out += ink([(x + wx, y - 110), (x + wx + math.cos(a) * 92, y - 110 + math.sin(a) * 92)], 8, seed + 70 + wx + k, "#5a3826", taper=False)
+        out += blob(ellipse_pts(x + wx, y - 110, 22, 22, 10, seed + 80 + wx), "#3a2418", 3, seed + 81 + wx)
+    return out
+
+
+def horse(x, y, seed, coat="#7a4a2a", s=1.0, phase=0.0):
+    """Simple side-view horse facing left; (x, y) = hooves line under the body centre."""
+    def S(px, py):
+        return (x + px * s, y + py * s)
+    out = ""
+    for i, lx in enumerate((-110, -60, 90, 140)):
+        sw = 24 * math.sin(phase + i * 1.7)
+        out += ink([S(lx, -200), S(lx + sw * 0.5, -100), S(lx + sw, -10)], 20 * s, seed + i, "#3a2418", taper=False)
+    out += blob([S(-170, -300), S(-40, -330), S(150, -320), S(200, -260), S(170, -190), S(-150, -190)], coat, 5 * s, seed + 10)
+    out += blob([S(-150, -300), S(-210, -400), S(-260, -420), S(-300, -390), S(-280, -350), S(-220, -330), S(-170, -230)], coat, 5 * s, seed + 11)
+    out += blob([S(-170, -400), S(-120, -390), S(-140, -300)], "#2a1c14", 3 * s, seed + 12)
+    out += ink([S(195, -300), S(250, -240), S(240, -170)], 12 * s, seed + 13, "#2a1c14")
+    out += blob(ellipse_pts(*S(-262, -400), 6 * s, 6 * s, 8, seed + 14), INK, 0, seed + 15)
+    out += ink([S(-230, -360), S(-120, -290), S(-40, -300)], 4 * s, seed + 16, "#e8b83a", taper=False)
+    return out
+
+
+def stagecoach(x, y, seed, body="#8a2a2a", trim="#e8b83a", wheel="#3a2418"):
+    """Side-view stagecoach (facing left) with a driver's box at front-left; (x, y) = ground line under its centre."""
+    out = ""
+    out += blob([(x - 300, y - 620), (x + 280, y - 640), (x + 320, y - 300), (x - 320, y - 290)], body, 6, seed)
+    out += poly([(x + 60, y - 630), (x + 280, y - 640), (x + 320, y - 300), (x + 120, y - 300)], "#5a1a1a", seed + 1, opacity=0.5)
+    out += blob(rect_pts(x - 150, y - 560, 260, 170, 2), "#f4d79a", 4, seed + 2)
+    out += ink([(x - 20, y - 560), (x - 20, y - 390)], 6, seed + 3, INK, taper=False)
+    out += ink([(x - 300, y - 600), (x + 290, y - 616)], 8, seed + 4, trim, taper=False)
+    out += ink([(x - 320, y - 320), (x + 320, y - 330)], 8, seed + 5, trim, taper=False)
+    out += blob([(x - 280, y - 680), (x + 260, y - 700), (x + 240, y - 640), (x - 260, y - 625)], "#4a2a1a", 5, seed + 6)
+    out += blob([(x - 500, y - 420), (x - 300, y - 440), (x - 300, y - 360), (x - 520, y - 350)], "#5a3826", 5, seed + 7)
+    for wx, r in ((-230, 130), (210, 160)):
+        out += blob(ellipse_pts(x + wx, y - r, r, r, 18, seed + 10 + wx), wheel, 6, seed + 11 + wx)
+        out += blob(ellipse_pts(x + wx, y - r, r * 0.75, r * 0.75, 16, seed + 12 + wx), "#c9a46a", 3, seed + 13 + wx)
+        for k in range(8):
+            a = k * math.pi / 4
+            out += ink([(x + wx, y - r), (x + wx + math.cos(a) * r * 0.8, y - r + math.sin(a) * r * 0.8)], 7, seed + 20 + wx + k, wheel, taper=False)
+        out += blob(ellipse_pts(x + wx, y - r, 20, 20, 10, seed + 30 + wx), trim, 3, seed + 31 + wx)
+    out += glint(x - 100, y - 540, 16)
+    return out
+
+
+def skull_diagram(x, y, r, seed, path=True, rod=False, paper=True, rod_color="#5a5f66"):
+    """Pale side-view cartoon skull (facing left) on parchment; dashed line shows the rod's path:
+    under the left cheekbone, up behind the eye and out of the top. Educational, not gory."""
+    out = ""
+    if paper:
+        out += blob([(x - r * 1.7, y - r * 1.7), (x + r * 1.7, y - r * 1.75), (x + r * 1.75, y + r * 1.7), (x - r * 1.72, y + r * 1.66)], "#f4ead2", 5, seed)
+        out += ticks(x - r * 1.6, y - r * 1.6, x + r * 1.6, y + r * 1.6, 30, seed + 1, 18, 2.0, INK, angle=0.4, opacity=0.18)
+    cr = [(x - r * 0.95, y - r * 0.1), (x - r * 0.8, y - r * 0.75), (x - r * 0.2, y - r * 1.05), (x + r * 0.55, y - r * 0.9), (x + r * 0.95, y - r * 0.3),
+          (x + r * 0.85, y + r * 0.35), (x + r * 0.45, y + r * 0.55), (x + r * 0.2, y + r * 0.95), (x - r * 0.45, y + r * 0.95),
+          (x - r * 0.6, y + r * 0.6), (x - r * 1.0, y + r * 0.45), (x - r * 1.05, y + r * 0.15)]
+    out += blob(cr, "#f2ead6", 6, seed + 2)
+    out += poly([(x + r * 0.2, y - r * 1.0), (x + r * 0.95, y - r * 0.3), (x + r * 0.85, y + r * 0.35), (x + r * 0.3, y + r * 0.3)], "#d9cba8", seed + 3, opacity=0.7)
+    out += blob(ellipse_pts(x - r * 0.55, y - r * 0.12, r * 0.22, r * 0.2, 12, seed + 4), "#3a2a2a", 4, seed + 5)
+    out += blob([(x - r * 0.98, y + r * 0.15), (x - r * 0.88, y + r * 0.08), (x - r * 0.86, y + r * 0.3)], "#3a2a2a", 3, seed + 6)
+    for i in range(5):
+        tx = x - r * 0.95 + i * r * 0.11
+        out += ink([(tx, y + r * 0.52), (tx + 2, y + r * 0.68)], 3, seed + 10 + i, INK, opacity=0.7)
+    out += ink([(x - r * 0.4, y + r * 0.28), (x - r * 0.05, y + r * 0.24), (x + r * 0.2, y + r * 0.4)], 4, seed + 16, INK, opacity=0.6)
+    out += ink([(x - r * 0.1, y - r * 0.95), (x + r * 0.05, y - r * 0.5), (x + r * 0.3, y - r * 0.35)], 3, seed + 17, INK, opacity=0.4)
+    entry = (x - r * 0.62, y + r * 0.34)
+    exit_ = (x - r * 0.18, y - r * 1.06)
+    if path:
+        for k in range(8):
+            t0, t1 = k / 8, k / 8 + 0.07
+            out += ink([(entry[0] + (exit_[0] - entry[0]) * t0, entry[1] + (exit_[1] - entry[1]) * t0),
+                        (entry[0] + (exit_[0] - entry[0]) * t1, entry[1] + (exit_[1] - entry[1]) * t1)], 7, seed + 20 + k, "#d43a4a", taper=False)
+        ax, ay = exit_[0] + (exit_[0] - entry[0]) * 0.25, exit_[1] + (exit_[1] - entry[1]) * 0.25
+        out += ink([exit_, (ax, ay)], 7, seed + 30, "#d43a4a", taper=False)
+        out += ink([(ax - r * 0.12, ay + r * 0.06), (ax, ay), (ax + r * 0.08, ay + r * 0.12)], 7, seed + 31, "#d43a4a", taper=False)
+    if rod:
+        out += tamping_iron(x + r * 1.2, y + r * 1.4, x + r * 1.35, y - r * 1.5, seed + 40, w=r * 0.12)
+    return out
+
+
+def display_case(x, y, w, h, seed, inner=""):
+    """Glass museum case on a wooden plinth; `inner` SVG is drawn inside before the glass."""
+    out = blob(rect_pts(x - 20, y + h, w + 40, 300, 2), "#5a3424", 6, seed)
+    out += poly([(x + w * 0.5, y + h), (x + w + 20, y + h), (x + w + 20, y + h + 300), (x + w * 0.7, y + h + 300)], "#3a2014", seed + 1, opacity=0.6)
+    out += blob(rect_pts(x, y, w, h, 2), "#1e2a2e", 5, seed + 2)
+    out += inner
+    out += poly([(x, y), (x + w * 0.35, y), (x + w * 0.05, y + h), (x, y + h)], "#cfe8ee", seed + 3, opacity=0.16)
+    out += ink([(x + w * 0.6, y + 30), (x + w * 0.85, y + 30)], 6, seed + 4, "#ffffff", opacity=0.5)
+    out += blob(rect_pts(x + w * 0.3, y + h + 80, w * 0.4, 70, 1), "#e8b83a", 3, seed + 5)
+    out += dash_rows(x + w * 0.33, y + h + 95, x + w * 0.67, y + h + 140, 2, seed + 6, 12, 8, 2.0, INK, 0.6)
     return out

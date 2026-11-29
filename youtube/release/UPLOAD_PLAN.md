@@ -3754,5 +3754,24 @@ Educational only — not medical advice. If you have symptoms, see a healthcare 
 - Custom thumbnail: `h002-forssmann/h002-forssmann-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
 - Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
 
+### h003-gage — English
+- File: `h003-gage/h003-gage-en.mp4`
+- Video language: English
+- Subtitles file: `h003-gage/h003-gage-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `How a Man Survived an Iron Rod Through His Skull #Shorts`
+- Description:
+```
+In 1848 a blast sent a 13-pound iron rod through the head of Vermont railway foreman Phineas Gage, and he survived. Textbooks remember him as the man who lost his personality; historians later showed he spent about seven years driving stagecoaches in Chile, a sign of real recovery.
+
+Sources: Encyclopaedia Britannica, "Phineas Gage" (https://www.britannica.com/print/article/1940849) · Harvard Countway Library / Warren Anatomical Museum (https://asklib.hms.harvard.edu/faq/153359) · Harlow JM 1848 case report, reprinted in J Neuropsychiatry Clin Neurosci 1999;11(2) (https://neuro.psychiatryonline.org/doi/10.1176/jnp.11.2.280) · Macmillan M, Lena ML. Rehabilitating Phineas Gage. Neuropsychol Rehabil 2010;20(5):641-58 (https://doi.org/10.1080/09602011003760527)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#phineasgage #neuroscience #medicalhistory #brain #shorts
+```
+- Tags: `Phineas Gage, tamping iron, brain injury, frontal lobe, neuroscience history, strange medical cases, medical history, 1848, animated history, sketch clinic`
+- Custom thumbnail: `h003-gage/h003-gage-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Strange Medical Cases** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).
