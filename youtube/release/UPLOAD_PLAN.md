@@ -3356,5 +3356,73 @@ Consulte si les rots s'accompagnent de brûlures d'estomac, de difficulté à av
 ```
 - Tags: `げっぷ, げっぷはなぜ出る, げっぷの仕組み, 炭酸飲料, 空気嚥下, げっぷが出ない, R-CPD, 消化, 体の雑学, sketch clinic`
 
+### ep52-bruise — English
+- File: `ep52-bruise/ep52-bruise-en.mp4`
+- Video language: English
+- Subtitles file: `ep52-bruise/ep52-bruise-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `What Really Happens When You Get a Bruise? #Shorts`
+- Description:
+```
+You bump your leg, and days later it turns purple, then green, then yellow. What really happens?
+The knock breaks tiny blood vessels called capillaries under your skin. Blood leaks into the tissue but the skin stays unbroken, so it shows through as a red or blue-purple patch. Then clean-up cells (macrophages) break down hemoglobin, the red pigment in blood, into green biliverdin, then into yellow-brown bilirubin, which is slowly cleared away. Most bruises fade in about two weeks.
+To help: hold an ice pack wrapped in a towel on it for up to 20 minutes, a few times a day for the first day or two, and rest and raise the area if you can.
+See a doctor if you bruise easily for no clear reason, a bruise is very painful or swollen, or it isn't getting better after two weeks. If you take blood thinners and hit your head, or you think a bone might be broken, get urgent help.
+Educational only - not medical advice. If you have symptoms, see a healthcare professional.
+
+#bruise #bodyfacts #howthebodyworks #health #Shorts
+```
+- Tags: `bruise, why do bruises change colour, what happens when you get a bruise, bruise colors, capillaries, hemoglobin, bilirubin, how to heal a bruise, body facts, sketch clinic`
+
+### ep52-bruise — Spanish  *(Phase 2 — only if the user asks)*
+- File: `ep52-bruise/ep52-bruise-es.mp4`
+- Video language: Spanish
+- Subtitles file: `ep52-bruise/ep52-bruise-es.srt` (Subtitles → Add language: Spanish → Upload file → With timing)
+- Title: `¿Qué pasa realmente cuando te sale un moratón? #Shorts`
+- Description:
+```
+Te das un golpe en la pierna y días después se pone morada, luego verde y luego amarilla. ¿Qué pasa realmente?
+El golpe rompe vasitos sanguíneos llamados capilares bajo la piel. La sangre se escapa al tejido pero la piel no se rompe, así que se ve como una mancha roja o morada. Luego células limpiadoras (macrófagos) descomponen la hemoglobina, el pigmento rojo de la sangre, en biliverdina verde y después en bilirrubina amarillo-marrón, que se elimina poco a poco. La mayoría de los moratones desaparecen en unas dos semanas.
+Para ayudar: pon una bolsa de hielo envuelta en un paño hasta 20 minutos, varias veces al día durante el primer día o dos, y descansa y eleva la zona si puedes.
+Ve al médico si te salen moratones con facilidad sin motivo, si uno está muy dolorido o hinchado, o si no mejora en dos semanas. Si tomas anticoagulantes y te golpeas la cabeza, o crees que hay un hueso roto, busca ayuda urgente.
+Solo con fines educativos: no es consejo médico. Si tienes síntomas, consulta a un profesional de la salud.
+
+#moraton #cuerpohumano #salud #curiosidades #Shorts
+```
+- Tags: `moratón, hematoma, por qué cambian de color los moratones, qué pasa cuando te sale un moratón, capilares, hemoglobina, bilirrubina, cómo curar un moratón, cuerpo humano, sketch clinic`
+
+### ep52-bruise — French  *(Phase 2 — only if the user asks)*
+- File: `ep52-bruise/ep52-bruise-fr.mp4`
+- Video language: French
+- Subtitles file: `ep52-bruise/ep52-bruise-fr.srt` (Subtitles → Add language: French → Upload file → With timing)
+- Title: `Que se passe-t-il vraiment quand tu as un bleu ? #Shorts`
+- Description:
+```
+Tu te cognes la jambe, et quelques jours plus tard elle devient violette, puis verte, puis jaune. Que se passe-t-il vraiment ?
+Le choc casse de minuscules vaisseaux, les capillaires, sous la peau. Le sang s'échappe dans les tissus mais la peau reste intacte : on voit une tache rouge ou bleu-violet. Puis des cellules nettoyeuses (macrophages) dégradent l'hémoglobine, le pigment rouge du sang, en biliverdine verte, puis en bilirubine jaune-brun, éliminée peu à peu. La plupart des bleus disparaissent en deux semaines environ.
+Pour aider : pose une poche de glace enveloppée dans un linge jusqu'à 20 minutes, plusieurs fois par jour pendant les premiers jours, repose et surélève la zone si possible.
+Consulte si tu as des bleus facilement sans raison, si un bleu est très douloureux ou gonflé, ou s'il ne va pas mieux après deux semaines. Si tu prends des anticoagulants et que tu t'es cogné la tête, ou si tu penses avoir un os cassé, va aux urgences.
+À but éducatif uniquement, ce n'est pas un avis médical. En cas de symptômes, consulte un professionnel de santé.
+
+#bleu #ecchymose #corpshumain #santé #Shorts
+```
+- Tags: `bleu, ecchymose, pourquoi un bleu change de couleur, que se passe-t-il quand on a un bleu, capillaires, hémoglobine, bilirubine, soigner un bleu, corps humain, sketch clinic`
+
+### ep52-bruise — Japanese  *(Phase 2 — only if the user asks)*
+- File: `ep52-bruise/ep52-bruise-ja.mp4`
+- Video language: Japanese
+- Subtitles file: `ep52-bruise/ep52-bruise-ja.srt` (Subtitles → Add language: Japanese → Upload file → With timing)
+- Title: `あざの色が紫→緑→黄色に変わるのはなぜ？ #Shorts`
+- Description:
+```
+足をぶつけたあと、あざが紫→緑→黄色に。体の中では何が起きているのでしょう？
+衝撃で皮膚の下の毛細血管が切れ、血が組織にもれ出します。皮膚は破れていないので、赤や青紫に透けて見えます。次におそうじ細胞（マクロファージ）が、血の赤い色素ヘモグロビンを緑色のビリベルジンに、さらに黄褐色のビリルビンに分解し、少しずつ片づけます。多くのあざは約2週間で消えます。
+早く治すには、タオルで包んだ保冷剤を最大20分、最初の1〜2日は1日数回当て、できれば安静にして高く上げましょう。
+理由なくあざができやすい、強い痛みや腫れがある、2週間たっても良くならないなら受診を。血液をサラサラにする薬を飲んでいて頭を打った、または骨折が疑われるなら、すぐに救急へ。
+教育目的の情報であり、医療アドバイスではありません。症状がある場合は医療機関を受診してください。
+
+#あざ #内出血 #体の雑学 #健康 #Shorts
+```
+- Tags: `あざ, 青あざ, 内出血, あざの色が変わる理由, 毛細血管, ヘモグロビン, ビリルビン, あざの治し方, 体の雑学, sketch clinic`
+
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).

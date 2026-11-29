@@ -68,7 +68,7 @@ Covered by ep01-ep20: stroke, heart attack, leg cramps, knuckle cracking, hiccup
 - todo: Why do you get a runny nose when you cry?
 - todo: Why do you yawn when you're not tired?
 - todo: Why do your feet smell? (bacteria and sweat)
-- in progress: ep52-bruise - What really happens when you get a bruise? (colour changes)
+- done: ep52-bruise - What really happens when you get a bruise? (colour changes)
 - todo: Why do you get a sugar crash?
 - todo: Why do your eyes water when you yawn?
 - todo: Why do you get sleep paralysis? (it has a name)
