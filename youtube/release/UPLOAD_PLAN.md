@@ -3773,5 +3773,24 @@ Educational only — not medical advice. If you have symptoms, see a healthcare 
 - Custom thumbnail: `h003-gage/h003-gage-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
 - Playlist: **Strange Medical Cases** (create it if missing; also add to **All Sketch Clinic Shorts**)
 
+### h004-tickle — English
+- File: `h004-tickle/h004-tickle-en.mp4`
+- Video language: English
+- Subtitles file: `h004-tickle/h004-tickle-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `Why Can't You Tickle Yourself? (Robots Tested It) #Shorts`
+- Description:
+```
+Otto is the most ticklish man on his street, but his own fingers do nothing. Your cerebellum predicts the feeling of your own touch and the brain turns it down. In a 1999 UCL experiment, adding a delay of a fifth of a second to a robot-delivered self-touch made it feel more ticklish.
+
+Sources: Blakemore SJ, Wolpert DM, Frith CD. Central cancellation of self-produced tickle sensation. Nat Neurosci 1998;1(7):635-640 (https://doi.org/10.1038/2870) · Blakemore SJ, Frith CD, Wolpert DM. Spatio-temporal prediction modulates the perception of self-produced stimuli. J Cogn Neurosci 1999;11(5):551-559 (https://doi.org/10.1162/089892999563607) · Blakemore SJ, Wolpert D, Frith C. Why can't you tickle yourself? Neuroreport 2000;11(11):R11-16 (https://pubmed.ncbi.nlm.nih.gov/10943682/) · UCL News (https://www.ucl.ac.uk/news/headlines/2016/sep/why-cant-i-tickle-myself) · NHS, Pins and needles (https://www.nhs.uk/conditions/pins-and-needles/)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#tickle #brain #neuroscience #whydoesmybodydothat #shorts
+```
+- Tags: `why can't you tickle yourself, tickling, tickle, cerebellum, brain, neuroscience, body facts, why does my body do that, animated science, sketch clinic`
+- Custom thumbnail: `h004-tickle/h004-tickle-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Why Does My Body Do That?** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).

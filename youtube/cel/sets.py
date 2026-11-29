@@ -29,6 +29,10 @@ PALETTES = {
     "andes": dict(wall="#a0527a", wall_lit="#f4c27a", floor="#b5774a", floor_lit="#f1c98a", sky="#7fd0d6", moon="#fff7e0", trim="#6a2f52", wood="#7a3a24"),
     # museum: oxblood gallery, cream lamplight (h003)
     "museum": dict(wall="#6a1f2e", wall_lit="#f1dcae", floor="#3e1a24", floor_lit="#c99a6a", sky="#e8d9c0", moon="#fff7e0", trim="#3a0f1a", wood="#5a3424"),
+    # parlour: warm mustard sitting room, teal shadow, tomato trim (h004)
+    "parlour": dict(wall="#2f7f86", wall_lit="#f4c95e", floor="#7a3b4a", floor_lit="#f0a070", sky="#bfe4ea", moon="#fff7e0", trim="#1d5257", wood="#8a3f2a"),
+    # lab: 1990s neuroscience lab, cool lavender with tangerine bench light (h004)
+    "lab": dict(wall="#6b5fa8", wall_lit="#ffb870", floor="#3f3a6e", floor_lit="#e89a68", sky="#d8e4f8", moon="#fff7e0", trim="#3a3266", wood="#5a4a7a"),
     "ward": dict(wall="#5e7f86", wall_lit="#e9dcae", floor="#3e5a63", floor_lit="#d6c38c", sky="#d7e6e0", moon="#fff7e0", trim="#36525a", wood="#8b5a3c"),
 }
 
@@ -570,4 +574,123 @@ def display_case(x, y, w, h, seed, inner=""):
     out += ink([(x + w * 0.6, y + 30), (x + w * 0.85, y + 30)], 6, seed + 4, "#ffffff", opacity=0.5)
     out += blob(rect_pts(x + w * 0.3, y + h + 80, w * 0.4, 70, 1), "#e8b83a", 3, seed + 5)
     out += dash_rows(x + w * 0.33, y + h + 95, x + w * 0.67, y + h + 140, 2, seed + 6, 12, 8, 2.0, INK, 0.6)
+    return out
+
+
+# ---------------------------------------------------------------- h004 props (tickling)
+def feather(x, y, length, angle, seed, color="#f4f0e6", vane2="#e46a8a"):
+    """A long quill feather from the quill tip (x, y) along `angle` (radians)."""
+    dx, dy = math.cos(angle), math.sin(angle)
+    nx, ny = -dy, dx
+    tip = (x + dx * length, y + dy * length)
+    out = ""
+    left, right = [], []
+    for i in range(9):
+        t = 0.1 + 0.9 * i / 8
+        wdt = length * 0.085 * math.sin(math.pi * min(1, (t - 0.06) / 0.94)) ** 0.7 + 4
+        px, py = x + dx * length * t, y + dy * length * t
+        left.append((px + nx * wdt, py + ny * wdt))
+        right.append((px - nx * wdt * 0.8, py - ny * wdt * 0.8))
+    out += blob(left + [tip] + right[::-1], color, 4, seed)
+    out += poly(left + [tip, (tip[0] - nx * 2, tip[1] - ny * 2)] + [(x + dx * length * 0.1, y + dy * length * 0.1)], vane2, seed + 1, opacity=0.45)
+    for i in range(10):
+        t = 0.28 + i * 0.07
+        px, py = x + dx * length * t, y + dy * length * t
+        for side in (1, -0.8):
+            out += ink([(px, py), (px + side * nx * length * 0.07 + dx * 26, py + side * ny * length * 0.07 + dy * 26)], 2.0, seed + 10 + i, INK, opacity=0.5)
+    for k in range(2):
+        t = 0.45 + k * 0.25
+        px, py = x + dx * length * t, y + dy * length * t
+        out += poly([(px + nx * 3, py + ny * 3), (px + nx * length * 0.1 + dx * 8, py + ny * length * 0.1 + dy * 8),
+                     (px + nx * length * 0.1 + dx * 22, py + ny * length * 0.1 + dy * 22)], "#2a1c14", seed + 40 + k, opacity=0.9)
+    out += ink([(x - dx * 30, y - dy * 30), tip], 8, seed + 2, "#4a2a1e", taper=False)
+    return out
+
+
+def robot_arm(x, y, seed, a1=-1.2, a2=0.9, l1=300, l2=260, body="#e2e6ee", joint="#e8743a", pad="#ffd27a", s=1.0, flip=False):
+    """Boxy 1990s lab manipulator: base block on the bench at (x, y), two segments, a soft pad on the end."""
+    f = -1 if flip else 1
+    l1, l2 = l1 * s, l2 * s
+    out = blob(rect_pts(x - 110 * s, y - 90 * s, 220 * s, 90 * s, 2), "#4a4f60", 5, seed)
+    out += dash_rows(x - 90 * s, y - 70 * s, x + 90 * s, y - 20 * s, 2, seed + 1, 14, 10, 2.0, "#e8e2d0", 0.5)
+    out += blob(rect_pts(x - 50 * s, y - 160 * s, 100 * s, 80 * s, 2), body, 5, seed + 2)
+    j0 = (x, y - 160 * s)
+    j1 = (j0[0] + f * math.cos(a1) * l1, j0[1] + math.sin(a1) * l1)
+    j2 = (j1[0] + f * math.cos(a1 + a2) * l2, j1[1] + math.sin(a1 + a2) * l2)
+    for (pa, pb, w, sd) in ((j0, j1, 52 * s, 3), (j1, j2, 40 * s, 4)):
+        ang = math.atan2(pb[1] - pa[1], pb[0] - pa[0])
+        nx, ny = -math.sin(ang) * w / 2, math.cos(ang) * w / 2
+        out += blob([(pa[0] + nx, pa[1] + ny), (pb[0] + nx, pb[1] + ny), (pb[0] - nx, pb[1] - ny), (pa[0] - nx, pa[1] - ny)], body, 5, seed + sd)
+        out += poly([(pa[0] - nx * 0.2, pa[1] - ny * 0.2), (pb[0] - nx * 0.2, pb[1] - ny * 0.2), (pb[0] - nx, pb[1] - ny), (pa[0] - nx, pa[1] - ny)],
+                    "#9aa2b8", seed + sd + 10, opacity=0.7)
+    out += ink([j0, (j1[0] + 20 * s, j1[1] + 30 * s), (j2[0] + 10 * s, j2[1] + 20 * s)], 3 * s, seed + 20, "#d43a4a", opacity=0.8)
+    for (jx, jy), r in ((j0, 38 * s), (j1, 32 * s)):
+        out += blob(ellipse_pts(jx, jy, r, r, 12, seed + int(jx) % 97), joint, 4, seed + int(jy) % 89)
+        out += f'<circle cx="{jx:.0f}" cy="{jy:.0f}" r="{r * 0.3:.0f}" fill="{INK}"/>'
+    out += blob(ellipse_pts(j2[0], j2[1], 44 * s, 30 * s, 12, seed + 30, 0.15), pad, 4, seed + 31)
+    out += dots(j2[0] - 30 * s, j2[1] - 18 * s, j2[0] + 30 * s, j2[1] + 18 * s, 14, seed + 32, 3 * s, "#c08a3a", 0.8)
+    return out
+
+
+def brain_diagram(x, y, r, seed, glow=True, paper=True, glow_color="#ffd166", arrow=False):
+    """Side-view cartoon brain (front to the left) on paper; the cerebellum at the back-bottom is ribbed and can glow."""
+    out = ""
+    if paper:
+        out += blob([(x - r * 1.75, y - r * 1.5), (x + r * 1.75, y - r * 1.55), (x + r * 1.8, y + r * 1.55), (x - r * 1.72, y + r * 1.5)], "#f4ead2", 5, seed)
+        out += ticks(x - r * 1.6, y - r * 1.4, x + r * 1.6, y + r * 1.4, 26, seed + 1, 18, 2.0, INK, angle=0.4, opacity=0.16)
+    cbx, cby = x + r * 0.62, y + r * 0.55
+    if glow:
+        out += blob(ellipse_pts(cbx, cby, r * 0.62, r * 0.48, 14, seed + 2, 0.1), glow_color, 0, seed + 2, opacity=0.55)
+    # brainstem
+    out += blob([(x + r * 0.15, y + r * 0.45), (x + r * 0.38, y + r * 0.42), (x + r * 0.34, y + r * 1.25), (x + r * 0.16, y + r * 1.28)], "#e98a8a", 4, seed + 3)
+    # cerebellum: ribbed half-moon
+    out += blob(ellipse_pts(cbx, cby, r * 0.42, r * 0.3, 14, seed + 4, 0.05), "#d8607a", 5, seed + 5)
+    for k in range(5):
+        yy = cby - r * 0.2 + k * r * 0.1
+        out += ink([(cbx - r * 0.34, yy), (cbx, yy + r * 0.03), (cbx + r * 0.34, yy - r * 0.01)], 2.6, seed + 6 + k, INK, opacity=0.7)
+    # cerebrum: big lumpy mass
+    cr = ellipse_pts(x - r * 0.05, y - r * 0.2, r * 1.0, r * 0.72, 18, seed + 12, 0.06)
+    out += blob(cr, "#f2a0a8", 6, seed + 13)
+    out += poly([(x + r * 0.1, y - r * 0.9), (x + r * 0.95, y - r * 0.35), (x + r * 0.8, y + r * 0.35), (x + r * 0.2, y + r * 0.2)], "#e07f8e", seed + 14, opacity=0.6)
+    rr = rng(seed + 15)
+    for k in range(9):
+        sx = x - r * 0.8 + rr.random() * r * 1.5
+        sy = y - r * 0.7 + rr.random() * r * 0.9
+        out += ink([(sx, sy), (sx + r * 0.12, sy - r * 0.08), (sx + r * 0.2, sy + r * 0.05), (sx + r * 0.32, sy - r * 0.02)], 3, seed + 16 + k, INK, opacity=0.55)
+    out += ink([(x - r * 0.5, y + r * 0.15), (x - r * 0.1, y - r * 0.02), (x + r * 0.35, y + r * 0.12)], 4, seed + 30, INK, opacity=0.7)
+    if arrow:
+        out += ink([(cbx + r * 0.5, cby + r * 0.1), (cbx + r * 1.0, cby - r * 0.3)], 8, seed + 31, "#2b3f8f", taper=False)
+        out += ink([(cbx + r * 0.62, cby + r * 0.0), (cbx + r * 0.5, cby + r * 0.1), (cbx + r * 0.62, cby + r * 0.2)], 8, seed + 32, "#2b3f8f", taper=False)
+    return out
+
+
+def stopwatch(x, y, r, seed, hand=0.4, face="#f6f0dc", rim="#c8ccd6", wedge=None):
+    """Chunky stopwatch; `hand` is the fraction of a turn; `wedge` shades 0..wedge of the dial in red."""
+    out = blob(rect_pts(x - r * 0.18, y - r * 1.32, r * 0.36, r * 0.3, 1), rim, 4, seed)
+    out += blob(ellipse_pts(x, y - r * 1.38, r * 0.2, r * 0.1, 10, seed + 1), "#e8743a", 3, seed + 2)
+    out += blob(ellipse_pts(x, y, r * 1.08, r * 1.08, 20, seed + 3), rim, 6, seed + 4)
+    out += blob(ellipse_pts(x, y, r * 0.9, r * 0.9, 20, seed + 5), face, 4, seed + 6)
+    if wedge:
+        pts = [(x, y)] + [(x + math.sin(2 * math.pi * wedge * k / 10) * r * 0.86, y - math.cos(2 * math.pi * wedge * k / 10) * r * 0.86) for k in range(11)]
+        out += poly(pts, "#e84a5a", seed + 7, opacity=0.6)
+    for k in range(12):
+        a = 2 * math.pi * k / 12
+        out += ink([(x + math.sin(a) * r * 0.72, y - math.cos(a) * r * 0.72), (x + math.sin(a) * r * 0.84, y - math.cos(a) * r * 0.84)], 4, seed + 10 + k, INK)
+    a = 2 * math.pi * hand
+    out += ink([(x, y), (x + math.sin(a) * r * 0.7, y - math.cos(a) * r * 0.7)], 7, seed + 30, "#d43a4a")
+    out += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r * 0.08:.0f}" fill="{INK}"/>'
+    out += glint(x - r * 0.45, y - r * 0.45, r * 0.16)
+    return out
+
+
+def armchair(x, y, seed, cover="#c0392b", dark="#8a2420", w=520):
+    """Squashy wingback armchair, front view; (x, y) = floor line under its centre."""
+    out = blob([(x - w * 0.5, y - 40), (x - w * 0.52, y - 640), (x - w * 0.3, y - 700), (x + w * 0.3, y - 700), (x + w * 0.52, y - 640), (x + w * 0.5, y - 40)], cover, 6, seed)
+    out += poly([(x + w * 0.1, y - 700), (x + w * 0.52, y - 640), (x + w * 0.5, y - 40), (x + w * 0.2, y - 40)], dark, seed + 1, opacity=0.6)
+    for side in (-1, 1):
+        out += blob(ellipse_pts(x + side * w * 0.46, y - 330, w * 0.14, 150, 12, seed + 2 + side), cover if side < 0 else dark, 5, seed + 4 + side)
+    out += blob([(x - w * 0.36, y - 300), (x + w * 0.36, y - 300), (x + w * 0.38, y - 160), (x - w * 0.38, y - 160)], "#e0584a", 5, seed + 6)
+    out += dots(x - w * 0.4, y - 620, x + w * 0.4, y - 360, 12, seed + 7, 5, "#f4c95e", 0.9)
+    for side in (-1, 1):
+        out += blob(rect_pts(x + side * w * 0.38 - 18, y - 50, 36, 50, 1), "#3a2418", 3, seed + 8 + side)
     return out
