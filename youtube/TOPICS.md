@@ -71,4 +71,4 @@ Covered by ep01-ep20: stroke, heart attack, leg cramps, knuckle cracking, hiccup
 - done: ep52-bruise - What really happens when you get a bruise? (colour changes)
 - todo: Why do you get a sugar crash?
 - todo: Why do your eyes water when you yawn?
-- todo: Why do you get sleep paralysis? (it has a name)
+- in progress: ep54-sleep-paralysis - Why do you get sleep paralysis? (it has a name)
