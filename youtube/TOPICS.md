@@ -1,6 +1,9 @@
 # Sketch Clinic topic backlog
 
 Status: `todo`, `in progress: epNN-slug`, or `done: epNN-slug`.
+Two streams, alternated: [curiosity] (everyday body questions, the list below) and [history] (medical-history facts, section at the end). Also check `cel/STORIES.md` (cel-style history stories) so a story is never told twice.
+
+## [curiosity]
 
 Covered by ep01-ep20: stroke, heart attack, leg cramps, knuckle cracking, hiccups, eye twitch, brain freeze, head rush, nosebleed, foot asleep, stomach growl, sneeze, frostbite, mouth ulcer, bee sting, choking, heat illness, button battery, ear popping, contagious yawn.
 
@@ -72,3 +75,39 @@ Covered by ep01-ep20: stroke, heart attack, leg cramps, knuckle cracking, hiccup
 - todo: Why do you get a sugar crash?
 - todo: Why do your eyes water when you yawn?
 - done: ep54-sleep-paralysis - Why do you get sleep paralysis? (it has a name)
+
+## [history]
+
+Research facts first (2–3 reputable sources in the episode JSON `sources`). Already told as cel stories: Semmelweis (h001), Forssmann (h002).
+
+- in progress: ep56-stethoscope - [history] Laennec rolls paper into the first stethoscope (1816) - because he was too embarrassed to put his ear on a patient's chest
+- todo: [history] John Snow and the Broad Street pump handle (1854 cholera)
+- todo: [history] Edward Jenner, cowpox and James Phipps (1796) - the first vaccine
+- todo: [history] Fleming's contaminated petri dish and penicillin (1928)
+- todo: [history] The first public ether operation, Massachusetts General Hospital (1846)
+- todo: [history] Röntgen's X-ray of his wife's hand (1895)
+- todo: [history] Banting and Best's insulin; first patient Leonard Thompson (1922)
+- todo: [history] Phineas Gage and the tamping iron (1848)
+- todo: [history] Barry Marshall drinks H. pylori to prove ulcers are bacterial (1984)
+- todo: [history] Joseph Lister and carbolic acid antisepsis (1867)
+- todo: [history] James Lind's scurvy trial with citrus (1747)
+- todo: [history] Lady Mary Wortley Montagu and smallpox inoculation (1721)
+- todo: [history] William Halsted's rubber gloves - made for a nurse's hands (1890)
+- todo: [history] Ambroise Paré stops pouring boiling oil on gunshot wounds (1537)
+- todo: [history] Florence Nightingale's statistics and the rose diagram (1858)
+- todo: [history] Jonas Salk: "Could you patent the sun?" (1955)
+- todo: [history] The iron lung (Drinker and Shaw, 1928)
+- todo: [history] Ronald Ross proves mosquitoes spread malaria (1897)
+- todo: [history] The first successful kidney transplant, identical twins (1954)
+- todo: [history] Christiaan Barnard's first human heart transplant (1967)
+- todo: [history] Hippocrates never said "first, do no harm" in the Oath (the myth)
+- todo: [history] Why barber poles are red and white (barber-surgeons and bloodletting)
+- todo: [history] Robert Liston, the fastest surgeon (and the disputed "300% mortality" story)
+- todo: [history] Elizabeth Blackwell, first woman to earn an MD in the US (1849)
+- todo: [history] Typhoid Mary - the first known healthy carrier in the US (1907)
+- todo: [history] Landsteiner discovers blood groups (1901)
+- todo: [history] The Radium Girls and radiation safety (1920s)
+- todo: [history] Walter Reed and the yellow fever mosquito volunteers (1900)
+- todo: [history] Einthoven's first ECG - patients put limbs in buckets of salt water (1903)
+- todo: [history] Plague doctor beak masks - what they were really for (17th century)
+- todo: [history] Pierre Fauchard, father of modern dentistry (1728)

@@ -10,7 +10,7 @@ A claim older than 12 h with no episode file may be taken over. Never repeat a s
 - Edward Jenner, cowpox and James Phipps (1796)
 - Barry Marshall drinks H. pylori (1984)
 - The first public ether operation, Massachusetts General (1846)
-- Laennec rolls paper into the first stethoscope (1816)
+- Laennec rolls paper into the first stethoscope (1816) — in progress: ep56-stethoscope (sketch episode, claimed 2026-11-29 14:54 UTC)
 - Phineas Gage and the tamping iron (1848)
 - Banting, Best and the discovery of insulin (1921–22)
 - Joseph Lister and carbolic acid (1865–67)
