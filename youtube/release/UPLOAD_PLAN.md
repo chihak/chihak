@@ -3644,5 +3644,24 @@ Consulte si ça arrive très souvent, ou avec des absences, des odeurs ou goûts
 ```
 - Tags: `デジャヴ, デジャブ, 既視感, デジャヴ 原因, 脳, 記憶, 側頭葉, 体の不思議, 脳の雑学, sketch clinic`
 
+### h001-semmelweis — English
+- File: `h001-semmelweis/h001-semmelweis-en.mp4`
+- Video language: English
+- Subtitles file: `h001-semmelweis/h001-semmelweis-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `He Was Locked Up For Telling Doctors To Wash Their Hands #Shorts`
+- Description:
+```
+In 1847 Ignaz Semmelweis showed that doctors' unwashed hands were killing new mothers in Vienna — and the medical world never forgave him.
+
+Sources: Best M, Neuhauser D. Ignaz Semmelweis and the birth of infection control. Qual Saf Health Care 2004;13:233-4 (https://doi.org/10.1136/qhc.13.3.233) · Encyclopaedia Britannica, "Ignaz Semmelweis" (https://www.britannica.com/biography/Ignaz-Semmelweis)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#medicalhistory #semmelweis #handwashing #history #shorts
+```
+- Tags: `Semmelweis, medical history, history of medicine, handwashing, childbed fever, germ theory, Vienna 1847, doctor story, animated history, sketch clinic`
+- Custom thumbnail: `h001-semmelweis/h001-semmelweis-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).
