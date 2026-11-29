@@ -3496,5 +3496,81 @@ Consulte si le sifflement dure plus de quelques jours, touche une seule oreille 
 ```
 - Tags: `耳鳴り, ライブ 耳鳴り, 耳がキーンとする, 音響性難聴, ヘッドホン難聴, 難聴, 有毛細胞, 蝸牛, 体の雑学, sketch clinic`
 
+### ep54-sleep-paralysis — English
+- File: `ep54-sleep-paralysis/ep54-sleep-paralysis-en.mp4`
+- Video language: English
+- Subtitles file: `ep54-sleep-paralysis/ep54-sleep-paralysis-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `Why Can't You Move When You Wake Up? (It Has a Name) #Shorts`
+- Description:
+```
+You wake up with your eyes open, but you can't move or speak. It has a name: sleep paralysis.
+During dream sleep (REM sleep), your brain switches off most of your muscles so you don't act out your dreams. Sometimes your mind wakes up before that switch turns back on: you're aware, but your body is still asleep. Dream images can leak into waking life, so some people sense a presence in the room, feel pressure on the chest, or hear strange sounds.
+It's scary but harmless. You can still breathe, and it usually passes within seconds to a couple of minutes.
+It's common. Triggers include not getting enough sleep, an irregular sleep schedule, jet lag or shift work, stress, and sleeping on your back.
+What helps: keep a regular bedtime, get enough sleep, and wind down before bed. During an episode, try to stay calm and remind yourself it will pass.
+See a doctor if it happens often, makes you afraid to go to sleep, or you feel very sleepy during the day - it can be a sign of a sleep condition such as narcolepsy.
+Educational only - not medical advice. If you have symptoms, see a healthcare professional.
+
+#sleepparalysis #sleep #bodyfacts #health #Shorts
+```
+- Tags: `sleep paralysis, why can't I move when I wake up, REM sleep, REM atonia, sleep paralysis explained, sleep, narcolepsy, why does my body do that, body facts, sketch clinic`
+
+### ep54-sleep-paralysis — Spanish  *(Phase 2 — only if the user asks)*
+- File: `ep54-sleep-paralysis/ep54-sleep-paralysis-es.mp4`
+- Video language: Spanish
+- Subtitles file: `ep54-sleep-paralysis/ep54-sleep-paralysis-es.srt` (Subtitles → Add language: Spanish → Upload file → With timing)
+- Title: `¿Por qué no puedes moverte al despertar? (Tiene nombre) #Shorts`
+- Description:
+```
+Despiertas con los ojos abiertos, pero no puedes moverte ni hablar. Tiene nombre: parálisis del sueño.
+Durante el sueño REM (cuando soñamos), el cerebro desconecta casi todos los músculos para que no actúes tus sueños. A veces la mente despierta antes de que ese interruptor se reactive: estás consciente, pero el cuerpo sigue dormido. Las imágenes del sueño pueden colarse en la vigilia, y algunas personas sienten una presencia en la habitación, presión en el pecho u oyen ruidos extraños.
+Da miedo, pero es inofensivo. Sigues respirando, y suele pasar en unos segundos o un par de minutos.
+Es común. Influyen dormir poco, los horarios de sueño irregulares, el jet lag o los turnos, el estrés y dormir boca arriba.
+Qué ayuda: acostarte a la misma hora, dormir lo suficiente y relajarte antes de dormir. Durante un episodio, intenta mantener la calma: pasará.
+Ve al médico si ocurre a menudo, te da miedo dormirte o tienes mucho sueño durante el día: puede ser señal de un trastorno del sueño como la narcolepsia.
+Solo con fines educativos: no es consejo médico. Si tienes síntomas, consulta a un profesional de la salud.
+
+#paralisisdelsueño #sueño #cuerpohumano #salud #Shorts
+```
+- Tags: `parálisis del sueño, por qué no me puedo mover al despertar, sueño REM, atonía REM, parálisis del sueño explicada, sueño, narcolepsia, cuerpo humano, curiosidades del cuerpo, sketch clinic`
+
+### ep54-sleep-paralysis — French  *(Phase 2 — only if the user asks)*
+- File: `ep54-sleep-paralysis/ep54-sleep-paralysis-fr.mp4`
+- Video language: French
+- Subtitles file: `ep54-sleep-paralysis/ep54-sleep-paralysis-fr.srt` (Subtitles → Add language: French → Upload file → With timing)
+- Title: `Pourquoi tu ne peux pas bouger au réveil ? (Ça a un nom) #Shorts`
+- Description:
+```
+Tu te réveilles les yeux ouverts, mais tu ne peux ni bouger ni parler. Ça a un nom : la paralysie du sommeil.
+Pendant le sommeil paradoxal (REM), quand on rêve, le cerveau coupe la plupart des muscles pour que tu ne vives pas tes rêves. Parfois, l'esprit se réveille avant que cet interrupteur se rallume : tu es conscient, mais le corps dort encore. Des images de rêve peuvent déborder sur l'éveil : certaines personnes sentent une présence dans la pièce, une pression sur la poitrine, ou entendent des bruits bizarres.
+C'est effrayant mais sans danger. Tu respires toujours, et ça passe en général en quelques secondes à deux minutes.
+C'est fréquent. Facteurs : manque de sommeil, horaires irréguliers, décalage horaire ou travail de nuit, stress, et dormir sur le dos.
+Ce qui aide : un coucher régulier, assez de sommeil, et se détendre avant le lit. Pendant un épisode, essaie de rester calme : ça va passer.
+Consulte si ça arrive souvent, si tu as peur de t'endormir, ou si tu es très somnolent la journée : ça peut signaler un trouble du sommeil comme la narcolepsie.
+À but éducatif uniquement, ce n'est pas un avis médical. En cas de symptômes, consulte un professionnel de santé.
+
+#paralysiedusommeil #sommeil #corpshumain #santé #Shorts
+```
+- Tags: `paralysie du sommeil, pourquoi je ne peux pas bouger au réveil, sommeil paradoxal, atonie musculaire, paralysie du sommeil explication, sommeil, narcolepsie, corps humain, le saviez-vous, sketch clinic`
+
+### ep54-sleep-paralysis — Japanese  *(Phase 2 — only if the user asks)*
+- File: `ep54-sleep-paralysis/ep54-sleep-paralysis-ja.mp4`
+- Video language: Japanese
+- Subtitles file: `ep54-sleep-paralysis/ep54-sleep-paralysis-ja.srt` (Subtitles → Add language: Japanese → Upload file → With timing)
+- Title: `起きたのに体が動かないのはなぜ？（名前があります） #Shorts`
+- Description:
+```
+目は覚めたのに、体が動かない、声も出ない。これには名前があります：睡眠麻痺（いわゆる金縛り）。
+夢を見るレム睡眠中、脳はほとんどの筋肉のスイッチを切り、夢の通りに体が動かないようにしています。ときどき、そのスイッチが戻る前に意識だけが目覚めてしまうことがあります。意識はあるのに、体はまだ眠ったまま。夢の映像が現実に混ざり、部屋に誰かいる感じ、胸の圧迫感、変な音などを感じることもあります。
+怖いけれど害はありません。呼吸はできていて、ふつう数秒〜数分でおさまります。
+よくあることです。睡眠不足、不規則な睡眠リズム、時差ぼけや夜勤、ストレス、あおむけ寝がきっかけになります。
+対策：決まった時間に寝る、十分に眠る、寝る前にリラックスする。起きたときは、落ち着いて「すぐ終わる」と思い出しましょう。
+よく起こる、眠るのが怖くなる、日中ひどく眠いときは受診を。ナルコレプシーなど睡眠の病気のサインのこともあります。
+教育目的の情報であり、医療アドバイスではありません。症状がある場合は医療機関を受診してください。
+
+#金縛り #睡眠麻痺 #体の雑学 #健康 #Shorts
+```
+- Tags: `金縛り, 睡眠麻痺, 起きたら体が動かない, レム睡眠, 金縛り 原因, 睡眠, ナルコレプシー, 体の不思議, 体の雑学, sketch clinic`
+
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).

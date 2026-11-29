@@ -1,0 +1,59 @@
+1
+00:00:00,250 --> 00:00:02,100
+Tu te réveilles, les yeux ouverts...
+
+2
+00:00:02,100 --> 00:00:03,950
+mais tu ne peux ni bouger ni parler.
+
+3
+00:00:03,950 --> 00:00:05,903
+Ça a un nom : la paralysie du sommeil.
+
+4
+00:00:06,600 --> 00:00:12,680
+Pendant le sommeil paradoxal (REM), le cerveau coupe la plupart des muscles pour que tu ne vives pas tes rêves.
+
+5
+00:00:13,380 --> 00:00:16,713
+Parfois, l'esprit se réveille avant que l'interrupteur se rallume.
+
+6
+00:00:16,713 --> 00:00:18,884
+Tu es conscient, mais le corps dort encore.
+
+7
+00:00:19,880 --> 00:00:26,621
+Des images de rêve peuvent déborder sur l'éveil : une présence dans la pièce, une pression sur la poitrine, des bruits bizarres.
+
+8
+00:00:27,320 --> 00:00:29,012
+C'est effrayant mais sans danger.
+
+9
+00:00:29,012 --> 00:00:33,165
+Tu respires toujours, et ça passe en général en quelques secondes à deux minutes.
+
+10
+00:00:33,870 --> 00:00:34,816
+C'est fréquent.
+
+11
+00:00:34,816 --> 00:00:40,867
+Facteurs : manque de sommeil, horaires irréguliers, décalage horaire, stress, dormir sur le dos.
+
+12
+00:00:41,570 --> 00:00:46,020
+Ce qui aide : un coucher régulier, assez de sommeil, et se détendre avant le lit.
+
+13
+00:00:46,020 --> 00:00:47,778
+Pendant un épisode, reste calme.
+
+14
+00:00:48,480 --> 00:00:53,443
+Consulte si ça arrive souvent, si tu as peur de dormir, ou si tu es très somnolent le jour.
+
+15
+00:00:53,443 --> 00:00:55,243
+Ça peut signaler une narcolepsie.
