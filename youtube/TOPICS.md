@@ -46,7 +46,7 @@ Covered by ep01-ep20: stroke, heart attack, leg cramps, knuckle cracking, hiccup
 - todo: Why do onions make you cry? (syn-propanethial-S-oxide)
 - todo: Why do you get a headache from ice cream vs. hunger headache?
 - done: ep53-ear-ringing - Why do your ears ring after a concert? (tinnitus, noise damage)
-- todo: Why does your nose run in the cold?
+- in progress: ep57-cold-runny-nose - Why does your nose run in the cold?
 - done: ep46-sun-sneeze - Why do you sneeze when you look at the sun? (photic sneeze reflex - it has a name)
 - todo: Why do you get pins and needles in your hands at night?
 - todo: Why does your mouth water before you vomit?
