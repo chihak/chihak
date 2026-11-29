@@ -1,0 +1,51 @@
+1
+00:00:00,250 --> 00:00:02,767
+Le stéthoscope est né d'un moment gênant.
+
+2
+00:00:03,470 --> 00:00:04,272
+Paris, 1816.
+
+3
+00:00:04,272 --> 00:00:08,483
+Le docteur René Laennec examine une jeune femme malade du cœur.
+
+4
+00:00:09,180 --> 00:00:12,269
+À l'époque, on écoutait en collant l'oreille sur la poitrine.
+
+5
+00:00:12,269 --> 00:00:14,193
+Avec elle, il trouvait ça inconvenant.
+
+6
+00:00:15,180 --> 00:00:17,314
+Alors il a roulé du papier en tube serré...
+
+7
+00:00:17,314 --> 00:00:19,745
+et a entendu son cœur plus clairement que jamais.
+
+8
+00:00:21,180 --> 00:00:27,025
+Il passe à un tube en bois et le baptise d'après le grec : stethos, poitrine, et skopein, examiner.
+
+9
+00:00:27,730 --> 00:00:32,741
+Son livre de 1819 apprend à entendre les maladies des poumons, comme la tuberculose.
+
+10
+00:00:32,741 --> 00:00:34,471
+Mais voici le plus étrange...
+
+11
+00:00:35,170 --> 00:00:42,466
+Laennec lui-même est mort de la tuberculose en 1826, à 45 ans : la maladie que son tube aidait à entendre.
+
+12
+00:00:43,170 --> 00:00:46,612
+Les stéthoscopes à deux embouts arrivent vers 1850.
+
+13
+00:00:46,612 --> 00:00:49,783
+Mais tout a commencé avec un rouleau de papier.

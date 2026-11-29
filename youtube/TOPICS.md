@@ -80,7 +80,7 @@ Covered by ep01-ep20: stroke, heart attack, leg cramps, knuckle cracking, hiccup
 
 Research facts first (2–3 reputable sources in the episode JSON `sources`). Already told as cel stories: Semmelweis (h001), Forssmann (h002).
 
-- in progress: ep56-stethoscope - [history] Laennec rolls paper into the first stethoscope (1816) - because he was too embarrassed to put his ear on a patient's chest
+- done: ep56-stethoscope - [history] Laennec rolls paper into the first stethoscope (1816) - because he was too embarrassed to put his ear on a patient's chest
 - todo: [history] John Snow and the Broad Street pump handle (1854 cholera)
 - todo: [history] Edward Jenner, cowpox and James Phipps (1796) - the first vaccine
 - todo: [history] Fleming's contaminated petri dish and penicillin (1928)

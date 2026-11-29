@@ -3644,6 +3644,78 @@ Consulte si ça arrive très souvent, ou avec des absences, des odeurs ou goûts
 ```
 - Tags: `デジャヴ, デジャブ, 既視感, デジャヴ 原因, 脳, 記憶, 側頭葉, 体の不思議, 脳の雑学, sketch clinic`
 
+### ep56-stethoscope — English
+- File: `ep56-stethoscope/ep56-stethoscope-en.mp4`
+- Video language: English
+- Subtitles file: `ep56-stethoscope/ep56-stethoscope-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `The Doctor Who Invented the Stethoscope to Avoid an Awkward Moment #Shorts`
+- Description:
+```
+In 1816, at the Necker Hospital in Paris, Dr René Laennec was examining a young woman with heart trouble. Doctors then listened by pressing an ear directly on the patient's chest, and he felt that would be improper.
+So he rolled paper into a tight tube, put one end on her chest and the other to his ear, and heard her heart more clearly than he ever had with his bare ear.
+He went on to make a hollow wooden tube and named it the stethoscope, from the Greek stethos (chest) and skopein (to examine). His 1819 book, De l'auscultation médiate, taught doctors to recognise heart and lung diseases such as tuberculosis by sound.
+The twist: Laennec himself died of tuberculosis in 1826, aged 45. Two-earpiece stethoscopes arrived in the 1850s.
+Sources: https://www.britannica.com/biography/Rene-Laennec ; https://www.lindahall.org/rene-theophile-hyacinthe-laennec ; https://collection.sciencemuseum.org.uk/objects/co90986/laennecs-stethoscope-stethoscope-monaural-stethoscope
+Educational only - not medical advice. If you have symptoms, see a healthcare professional.
+
+#stethoscope #medicalhistory #history #doctor #Shorts
+```
+- Tags: `stethoscope, history of the stethoscope, Laennec, René Laennec, medical history, history of medicine, who invented the stethoscope, tuberculosis, doctor facts, sketch clinic`
+
+### ep56-stethoscope — Spanish  *(Phase 2 — only if the user asks)*
+- File: `ep56-stethoscope/ep56-stethoscope-es.mp4`
+- Video language: Spanish
+- Subtitles file: `ep56-stethoscope/ep56-stethoscope-es.srt` (Subtitles → Add language: Spanish → Upload file → With timing)
+- Title: `El médico que inventó el estetoscopio por un momento incómodo #Shorts`
+- Description:
+```
+En 1816, en el Hospital Necker de París, el doctor René Laennec examinaba a una joven con problemas de corazón. Entonces los médicos escuchaban apoyando la oreja directamente en el pecho, y a él le pareció indecoroso.
+Así que enrolló papel en un tubo apretado, puso un extremo en su pecho y el otro en su oído, y oyó su corazón más claro que nunca.
+Después hizo un tubo hueco de madera y lo llamó estetoscopio, del griego stethos (pecho) y skopein (examinar). Su libro de 1819, De l'auscultation médiate, enseñó a reconocer por el sonido enfermedades del corazón y del pulmón como la tuberculosis.
+El giro: el propio Laennec murió de tuberculosis en 1826, con 45 años. Los estetoscopios de dos auriculares llegaron en la década de 1850.
+Fuentes: https://www.britannica.com/biography/Rene-Laennec ; https://www.lindahall.org/rene-theophile-hyacinthe-laennec ; https://collection.sciencemuseum.org.uk/objects/co90986/laennecs-stethoscope-stethoscope-monaural-stethoscope
+Solo con fines educativos: no es consejo médico. Si tienes síntomas, consulta a un profesional de la salud.
+
+#estetoscopio #historiadelamedicina #historia #medicina #Shorts
+```
+- Tags: `estetoscopio, historia del estetoscopio, Laennec, René Laennec, historia de la medicina, quién inventó el estetoscopio, tuberculosis, curiosidades médicas, medicina, sketch clinic`
+
+### ep56-stethoscope — French  *(Phase 2 — only if the user asks)*
+- File: `ep56-stethoscope/ep56-stethoscope-fr.mp4`
+- Video language: French
+- Subtitles file: `ep56-stethoscope/ep56-stethoscope-fr.srt` (Subtitles → Add language: French → Upload file → With timing)
+- Title: `Le médecin qui a inventé le stéthoscope par gêne #Shorts`
+- Description:
+```
+En 1816, à l'hôpital Necker de Paris, le docteur René Laennec examine une jeune femme malade du cœur. À l'époque, on écoutait en collant l'oreille directement sur la poitrine, et il trouvait ça inconvenant.
+Alors il roule du papier en tube serré, pose un bout sur sa poitrine et l'autre à son oreille, et entend son cœur plus clairement que jamais.
+Il fabrique ensuite un tube creux en bois et le baptise stéthoscope, du grec stethos (poitrine) et skopein (examiner). Son livre de 1819, De l'auscultation médiate, apprend aux médecins à reconnaître au son les maladies du cœur et des poumons, comme la tuberculose.
+Le plus étrange : Laennec lui-même est mort de la tuberculose en 1826, à 45 ans. Les stéthoscopes à deux embouts arrivent dans les années 1850.
+Sources : https://www.britannica.com/biography/Rene-Laennec ; https://www.lindahall.org/rene-theophile-hyacinthe-laennec ; https://collection.sciencemuseum.org.uk/objects/co90986/laennecs-stethoscope-stethoscope-monaural-stethoscope
+À but éducatif uniquement, ce n'est pas un avis médical. En cas de symptômes, consulte un professionnel de santé.
+
+#stéthoscope #histoiredelamédecine #histoire #médecine #Shorts
+```
+- Tags: `stéthoscope, histoire du stéthoscope, Laennec, René Laennec, histoire de la médecine, qui a inventé le stéthoscope, tuberculose, hôpital Necker, le saviez-vous, sketch clinic`
+
+### ep56-stethoscope — Japanese  *(Phase 2 — only if the user asks)*
+- File: `ep56-stethoscope/ep56-stethoscope-ja.mp4`
+- Video language: Japanese
+- Subtitles file: `ep56-stethoscope/ep56-stethoscope-ja.srt` (Subtitles → Add language: Japanese → Upload file → With timing)
+- Title: `聴診器を発明した医師、きっかけは「気まずさ」だった #Shorts`
+- Description:
+```
+1816年、パリのネッケル病院。医師ルネ・ラエネックは、心臓の悪い若い女性を診察していました。当時は患者の胸に直接耳を当てて音を聴くのが普通でしたが、彼はそれを不適切だと感じました。
+そこで紙を固く丸めて筒にし、片方を胸に、もう片方を耳に当てると、心臓の音がそれまでよりはっきり聞こえたのです。
+その後、木製の筒に改良し、ギリシャ語の「胸（stethos）」と「調べる（skopein）」から「ステトスコープ（聴診器）」と名づけました。1819年の著書『間接聴診法』で、結核など心臓や肺の病気を音で聴き分ける方法を広めました。
+皮肉なことに、ラエネック自身も1826年、45歳で結核により亡くなりました。両耳で聴く聴診器が登場したのは1850年代です。
+出典: https://www.britannica.com/biography/Rene-Laennec ; https://www.lindahall.org/rene-theophile-hyacinthe-laennec ; https://collection.sciencemuseum.org.uk/objects/co90986/laennecs-stethoscope-stethoscope-monaural-stethoscope
+教育目的の情報であり、医療アドバイスではありません。症状がある場合は医療機関を受診してください。
+
+#聴診器 #医学の歴史 #歴史 #雑学 #Shorts
+```
+- Tags: `聴診器, 聴診器の歴史, ラエネック, 医学の歴史, 医療の歴史, 聴診器 発明, 結核, 雑学, 歴史, sketch clinic`
+
 ### h001-semmelweis — English
 - File: `h001-semmelweis/h001-semmelweis-en.mp4`
 - Video language: English

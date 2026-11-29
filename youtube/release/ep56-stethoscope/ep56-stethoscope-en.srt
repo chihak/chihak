@@ -1,0 +1,51 @@
+1
+00:00:00,250 --> 00:00:02,895
+The stethoscope was born from an awkward moment.
+
+2
+00:00:03,600 --> 00:00:04,607
+Paris, 1816.
+
+3
+00:00:04,607 --> 00:00:09,893
+Dr René Laennec was examining a young woman with heart trouble.
+
+4
+00:00:10,590 --> 00:00:14,062
+Back then, doctors listened by pressing an ear to the chest.
+
+5
+00:00:14,062 --> 00:00:16,030
+With her, he felt it was improper.
+
+6
+00:00:16,730 --> 00:00:18,790
+So he rolled paper into a tight tube...
+
+7
+00:00:18,790 --> 00:00:21,061
+and heard her heart more clearly than ever.
+
+8
+00:00:22,730 --> 00:00:28,298
+He switched to a wooden tube and named it from Greek: stethos, chest, plus skopein, to examine.
+
+9
+00:00:29,000 --> 00:00:34,129
+His 1819 book taught doctors to hear lung diseases like tuberculosis.
+
+10
+00:00:34,129 --> 00:00:36,211
+But here's the weird part...
+
+11
+00:00:36,910 --> 00:00:45,358
+Laennec himself died of tuberculosis in 1826, at just 45: the disease his tube helped doctors hear.
+
+12
+00:00:46,060 --> 00:00:49,254
+Two-earpiece stethoscopes came in the 1850s.
+
+13
+00:00:49,254 --> 00:00:52,012
+But it all began with a roll of paper.
