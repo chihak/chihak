@@ -47,7 +47,7 @@ Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C
 ## [B] Medical curiosities
 - [B] What happens if you never sleep? — curiosity: very high (top everyday search; Randy Gardner 1964 as the character)
 - [B] Why can't you tickle yourself? — curiosity: very high (classic kids'/adults' question; cerebellum prediction) — done: h004-tickle [stream B]
-- [B] What happens when you hold your pee? — curiosity: high (bladder stretch, when to worry)
+- [B] What happens when you hold your pee? — curiosity: high (bladder stretch, when to worry; Tycho Brahe 1601 as the character) — in progress: h010-holdpee [stream B]
 - [B] Why do we get goosebumps? — curiosity: high (covered as sketch ep; only with a new story angle)
 - [B] What happens if you swallow gum? — curiosity: very high (myth: 7 years) — done: h007-gum [stream B]
 - [B] Why do we dream? — curiosity: very high
