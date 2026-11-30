@@ -3955,5 +3955,25 @@ Educational only — not medical advice. If you have symptoms, see a healthcare 
 - Custom thumbnail: `h005-marshall/h005-marshall-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
 - Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
 
+### h006-hiccups — English
+- File: `h006-hiccups/h006-hiccups-en.mp4`
+- Video language: English
+- Subtitles file: `h006-hiccups/h006-hiccups-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `He Hiccuped for 68 Years Straight #Shorts`
+- Description:
+```
+In 1922 Iowa farmer Charles Osborne lifted a 350-pound hog, fell, and started hiccuping — about 40 times a minute at first, later about 20. Doctors never found a cure; one thought the fall had burst a tiny blood vessel in his brain, but that was never proven.
+The hiccups finally stopped in 1990 after an estimated 430 million, the longest attack Guinness World Records has recorded. Most hiccups stop on their own within minutes; see a doctor if yours last more than 48 hours.
+
+Sources: Guinness World Records, "Longest attack of hiccups" (https://www.guinnessworldrecords.com/world-records/longest-attack-of-hiccups) · Guinness World Records news, July 2023 (https://www.guinnessworldrecords.com/news/2023/7/extreme-measures-person-with-68-year-attack-of-hiccups-took-to-try-and-stop-them-754877) · Smithsonian Magazine, "The Curious Case of Charles Osborne, Who Hiccuped for 68 Years Straight" (https://www.smithsonianmag.com/history/the-curious-case-of-charles-osborne-who-hiccuped-for-68-years-straight-180980232/) · Little Village, "Lifting a heavy hog led to 68 years of hiccups" (https://littlevillagemag.com/peak-iowa-longest-hiccups/) · NHS, Hiccups (https://www.nhs.uk/conditions/hiccups/) · Mayo Clinic, Hiccups (https://www.mayoclinic.org/diseases-conditions/hiccups/symptoms-causes/syc-20352613)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#hiccups #strangemedicalcases #medicalhistory #guinnessworldrecords #shorts
+```
+- Tags: `Charles Osborne, hiccups, longest hiccups, 68 years of hiccups, Guinness World Records, diaphragm, strange medical cases, medical history, why do we hiccup, animated story, sketch clinic`
+- Custom thumbnail: `h006-hiccups/h006-hiccups-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Strange Medical Cases** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).

@@ -7,7 +7,7 @@ Streams (rotate; never the same stream twice in a row):
 - [B] Medical curiosities (with curiosity note) — series "Why Does My Body Do That?"
 - [C] Astonishing medical episodes (documented cases, respectful) — series "Strange Medical Cases"
 
-Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C], h004-tickle [B], h005-marshall [A]
+Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C], h004-tickle [B], h005-marshall [A], h006-hiccups [C]
 
 ## [A] Medical history
 - [A] Ignaz Semmelweis and hand-washing — done: h001-semmelweis [stream A]
@@ -65,7 +65,7 @@ Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C
 - [C] Phineas Gage survives an iron rod through his skull (1848) — done: h003-gage [stream C]
 - [C] Typhoid Mary (Mary Mallon) (respectfully)
 - [C] Alexis St. Martin's stomach window and William Beaumont (1822)
-- [C] Charles Osborne's 68 years of hiccups (1922–1990) — in progress: h006-hiccups [stream C]
+- [C] Charles Osborne's 68 years of hiccups (1922–1990) — done: h006-hiccups [stream C]
 - [C] Joy Milne, who could smell Parkinson's
 - [C] Roy Sullivan, struck by lightning seven times
 - [C] Henry Molaison (H.M.) and memory

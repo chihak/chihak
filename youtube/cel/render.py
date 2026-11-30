@@ -298,6 +298,12 @@ class Stage:
         shake = act.get("shake", 0)
         sx = shake * math.sin(t_abs * 53) if shake else 0
         sy = shake * math.cos(t_abs * 47) if shake else 0
+        hic = act.get("hic", 0)      # hiccup jolt every `hic` seconds (h006): a sharp hop that decays fast
+        if hic:
+            ph = ((lt + (hash(cid) % 10) * 0.05) % hic) / 0.18
+            j = math.exp(-ph * 3.0) * math.sin(min(ph, 1.0) * math.pi) if ph < 3 else 0.0
+            sy -= 34 * s * j
+            breath *= 1 + 0.03 * j
         flip = -1 if act.get("flip") else 1
         tilt = act.get("tilt", 0.0) * math.sin(lt * 2.2) + act.get("lean", 0.0)
         depth = act.get("depth", 1.0)

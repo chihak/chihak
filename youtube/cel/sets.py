@@ -45,6 +45,16 @@ PALETTES = {
     "hall": dict(wall="#1f5a46", wall_lit="#f0c860", floor="#5a2a2a", floor_lit="#d89a5a", sky="#d8e8d0", moon="#fff7e0", trim="#123a2c", wood="#6a3020"),
     # gala: prize-ceremony stage, royal blue and gold (h005)
     "gala": dict(wall="#24307a", wall_lit="#ffd86a", floor="#7a1a2a", floor_lit="#f0a060", sky="#e8e0ff", moon="#fff7e0", trim="#141c4a", wood="#5a2418"),
+    # barn: 1920s Iowa barn, oxblood boards, straw-gold light (h006)
+    "barn": dict(wall="#7a2a26", wall_lit="#ffd27a", floor="#5a3a2a", floor_lit="#e8b860", sky="#ffe8b0", moon="#fff7e0", trim="#4a1816", wood="#a0602a"),
+    # prairie: open farmland, gold corn, violet dusk shadows (h006)
+    "prairie": dict(wall="#6a5aa0", wall_lit="#ffd86a", floor="#b08a2a", floor_lit="#f4d070", sky="#f6b48a", moon="#fff1cf", trim="#463a78", wood="#8a3a2a"),
+    # surgery: 1920s doctor's office, olive walls, cream lamplight, rust trim (h006)
+    "surgery": dict(wall="#5a6a3a", wall_lit="#f6e4b0", floor="#3a2c2a", floor_lit="#d8a870", sky="#dfe8c8", moon="#fff7e0", trim="#8a3a1e", wood="#6a3a24"),
+    # porch: farmhouse porch, robin's-egg boards, lemon sun (h006)
+    "porch": dict(wall="#4aa0b0", wall_lit="#fff0a0", floor="#8a5a3a", floor_lit="#f0c070", sky="#c8ecf4", moon="#fff7e0", trim="#2a6470", wood="#a0582e"),
+    # kitchen: 1980s farmhouse kitchen, mint walls, peach light, cherry trim (h006)
+    "kitchen": dict(wall="#7ac0a0", wall_lit="#ffd0a8", floor="#a04a4a", floor_lit="#f0a080", sky="#e0f4ff", moon="#fff7e0", trim="#3a7a62", wood="#b0703a"),
     "ward": dict(wall="#5e7f86", wall_lit="#e9dcae", floor="#3e5a63", floor_lit="#d6c38c", sky="#d7e6e0", moon="#fff7e0", trim="#36525a", wood="#8b5a3c"),
 }
 
@@ -897,4 +907,193 @@ def stink_lines(x, y, h, seed, color="#8ab84a", n=3):
         xx = x + (k - (n - 1) / 2) * 36
         pts = [(xx + math.sin(j * 1.4 + k) * 16, y - j * h / 6) for j in range(7)]
         out += ink(pts, 7, seed + k, color, opacity=0.85)
+    return out
+
+
+# ---------------------------------------------------------------- props added for h006 (Charles Osborne's hiccups)
+
+def hog(x, y, s, seed, body="#f4a0a8", dark="#d0707e", flip=False, lifted=False):
+    """Fat cartoon farm hog, side view, snout to the right (flip=True: left). (x, y) = ground under its belly.
+    lifted=True draws it with its trotters dangling (being hoisted)."""
+    f = -1 if flip else 1
+    def P(px, py):
+        return (x + f * px * s, y + py * s)
+    out = ""
+    leg_dy = 70 if lifted else 0
+    for k, lx in enumerate((-150, -80, 90, 150)):
+        out += blob([P(lx - 22, -60), P(lx + 22, -60), P(lx + 20, 10 + leg_dy), P(lx - 20, 10 + leg_dy)], dark, 4, seed + k)
+        out += blob([P(lx - 22, 0 + leg_dy), P(lx + 22, 0 + leg_dy), P(lx + 22, 22 + leg_dy), P(lx - 22, 22 + leg_dy)], "#5a2a30", 3, seed + 10 + k)
+    out += blob([P(*q) for q in ellipse_pts(0, -150, 240, 130, 18, 0, 0.0)], body, 6, seed + 20, wobble=0.9)
+    out += poly([P(-60, -270), P(200, -230), P(220, -110), P(-20, -40)], "#ffd0d4", seed + 21, opacity=0.45)
+    out += ticks(x - 200 * s, y - 250 * s, x + 200 * s, y - 60 * s, 12, seed + 22, 12 * s, 2.0, INK, opacity=0.3)
+    # head + snout + ear + eye
+    out += blob([P(*q) for q in ellipse_pts(225, -190, 95, 85, 14, 0, 0.05)], body, 6, seed + 23)
+    out += blob([P(*q) for q in ellipse_pts(310, -170, 38, 44, 12, 0)], "#e88a96", 5, seed + 24)
+    out += blob([P(*q) for q in ellipse_pts(316, -180, 7, 11, 6, 0)], "#5a2a30", 0, seed + 25)
+    out += blob([P(*q) for q in ellipse_pts(304, -158, 7, 11, 6, 0)], "#5a2a30", 0, seed + 26)
+    out += blob([P(190, -260), P(250, -320), P(260, -240)], dark, 4, seed + 27)
+    out += blob([P(*q) for q in ellipse_pts(252, -215, 11, 13, 8, 0)], INK, 0, seed + 28)
+    out += glint(*P(255, -220), 6 * s)
+    # curly tail
+    out += ink([P(-235, -190), P(-280, -230), P(-300, -190), P(-270, -170), P(-262, -210)], 6 * s, seed + 29, INK)
+    return out
+
+
+def _glyph(ch, x, y, h, seed, color, w):
+    """Chunky hand-inked capital letters for sound effects (H, I, C, Z only)."""
+    hw = h * 0.36
+    if ch == "H":
+        return ink([(x - hw, y - h / 2), (x - hw, y + h / 2)], w, seed, color, taper=False) + \
+            ink([(x + hw, y - h / 2), (x + hw, y + h / 2)], w, seed + 1, color, taper=False) + \
+            ink([(x - hw, y), (x + hw, y)], w, seed + 2, color, taper=False)
+    if ch == "I":
+        return ink([(x, y - h / 2), (x, y + h / 2)], w, seed, color, taper=False)
+    if ch == "C":
+        pts = [(x + hw * math.cos(a), y - h / 2 * math.sin(a)) for a in [0.7 + k * 0.48 for k in range(11)]]
+        return ink(pts, w, seed, color, taper=False)
+    if ch == "Z":
+        return ink([(x - hw, y - h / 2), (x + hw, y - h / 2), (x - hw, y + h / 2), (x + hw, y + h / 2)], w, seed, color, taper=False)
+    return ""
+
+
+def sfx(word, x, y, h, seed, color="#1d1a22", w=None, angle=0.0):
+    """A hand-inked sound-effect word (letters from _glyph), centred at (x, y), slightly rotated."""
+    w = w or h * 0.16
+    out = ""
+    step = h * 0.95
+    x0 = x - step * (len(word) - 1) / 2
+    for i, ch in enumerate(word):
+        cx_, cy_ = x0 + i * step, y + (i - (len(word) - 1) / 2) * step * math.sin(angle)
+        out += _glyph(ch, cx_, cy_, h * (1 - 0.06 * ((i + 1) % 2)), seed + i * 5, color, w)
+    return out
+
+
+def hic_burst(x, y, r, seed, fill="#fff04a", text="#d42a3a", crossed=False):
+    """Jagged comic burst with a hand-inked HIC! in it. crossed=True strikes it through with a big red X."""
+    pts = []
+    rr = rng(seed)
+    n = 18
+    for k in range(n):
+        a = 2 * math.pi * k / n
+        rad = r * (1.0 if k % 2 == 0 else 0.68) * rr.uniform(0.9, 1.08)
+        pts.append((x + math.cos(a) * rad * 1.25, y + math.sin(a) * rad * 0.85))
+    out = blob(pts, fill, 6, seed, wobble=0.4)
+    out += sfx("HIC", x - r * 0.2, y, r * 0.52, seed + 10, text, r * 0.12, angle=-0.12)
+    out += ink([(x + r * 0.78, y - r * 0.3), (x + r * 0.76, y + r * 0.1)], r * 0.12, seed + 30, text, taper=False)
+    out += blob(ellipse_pts(x + r * 0.76, y + r * 0.27, r * 0.065, r * 0.065, 8, seed + 31), text, 0, seed + 32)
+    if crossed:
+        out += ink([(x - r * 1.1, y - r * 0.8), (x + r * 1.1, y + r * 0.8)], r * 0.16, seed + 40, "#c0202a", taper=False)
+        out += ink([(x + r * 1.1, y - r * 0.8), (x - r * 1.1, y + r * 0.8)], r * 0.16, seed + 41, "#c0202a", taper=False)
+    return out
+
+
+def hook_beam(x, y, seed, wood="#5a3418", chain_len=340):
+    """Barn cross-beam across the top of the frame with a chain and butcher's hook hanging at x."""
+    out = blob([(-60, y - 50), (1560, y - 70), (1570, y + 40), (-70, y + 60)], wood, 6, seed)
+    out += ticks(0, y - 40, 1500, y + 40, 30, seed + 1, 30, 2.2, INK, angle=0.02, opacity=0.45)
+    for k in range(int(chain_len / 40)):
+        cy_ = y + 40 + k * 40
+        out += blob(ellipse_pts(x, cy_ + 20, 12 if k % 2 else 6, 22, 10, seed + 2 + k), "none", 5, seed + 20 + k, line=True)
+    hy = y + 40 + chain_len
+    out += ink([(x, hy), (x, hy + 70), (x - 10, hy + 120), (x - 50, hy + 120), (x - 60, hy + 80)], 12, seed + 60, "#4a4a52", taper=False)
+    return out
+
+
+def diaphragm_diagram(x, y, r, seed, spasm=False, paper=True):
+    """Textbook chest: two lungs above a dome-shaped diaphragm; spasm=True pulls the dome flat with jolt marks
+    and snaps the vocal cords (a little V at the windpipe top) shut."""
+    out = ""
+    if paper:
+        out += blob([(x - r * 1.6, y - r * 1.65), (x + r * 1.6, y - r * 1.62), (x + r * 1.64, y + r * 1.5), (x - r * 1.62, y + r * 1.55)], "#f4ead2", 5, seed)
+        out += ticks(x - r * 1.5, y - r * 1.5, x + r * 1.5, y + r * 1.4, 22, seed + 1, 18, 2.0, INK, angle=0.4, opacity=0.16)
+    # windpipe
+    out += blob([(x - r * 0.1, y - r * 1.45), (x + r * 0.1, y - r * 1.45), (x + r * 0.1, y - r * 0.55), (x - r * 0.1, y - r * 0.55)], "#e8b0a0", 4, seed + 2)
+    for k in range(5):
+        yy = y - r * 1.35 + k * r * 0.16
+        out += ink([(x - r * 0.1, yy), (x + r * 0.1, yy)], 2.6, seed + 3 + k, INK, opacity=0.6)
+    # vocal cords
+    if spasm:
+        out += ink([(x - r * 0.16, y - r * 1.2), (x + r * 0.16, y - r * 1.2)], 7, seed + 10, "#d42a3a", taper=False)
+        out += spark_burst(x, y - r * 1.2, r * 0.32, seed + 11, color="#ffd166")
+    else:
+        out += ink([(x - r * 0.16, y - r * 1.3), (x, y - r * 1.15), (x + r * 0.16, y - r * 1.3)], 5, seed + 10, INK)
+    # lungs
+    for side in (-1, 1):
+        lp = [(x + side * r * 0.16, y - r * 0.9), (x + side * r * 0.55, y - r * 1.05), (x + side * r * 0.95, y - r * 0.4),
+              (x + side * r * 1.0, y + r * 0.35), (x + side * r * 0.6, y + r * 0.2), (x + side * r * 0.2, y + r * 0.3)]
+        out += blob(lp, "#f2a0b0", 6, seed + 20 + side)
+        out += ink([(x + side * r * 0.12, y - r * 0.6), (x + side * r * 0.4, y - r * 0.3), (x + side * r * 0.55, y)], 3, seed + 24 + side, INK, opacity=0.5)
+    # diaphragm dome
+    dome = 0.15 if spasm else 0.55
+    pts = [(x - r * 1.2, y + r * 0.65)] + [(x + r * 1.2 * math.cos(math.pi - math.pi * k / 10),
+                                            y + r * 0.65 - r * dome * math.sin(math.pi * k / 10)) for k in range(11)]
+    out += ink(pts, r * 0.11, seed + 30, "#c0392b", taper=False)
+    if spasm:
+        for k in range(3):
+            xx = x - r * 0.7 + k * r * 0.7
+            out += ink([(xx, y + r * 0.85), (xx, y + r * 1.25)], 9, seed + 40 + k, "#2b3f8f", taper=False)
+            out += ink([(xx - r * 0.1, y + r * 0.98), (xx, y + r * 0.85), (xx + r * 0.1, y + r * 0.98)], 9, seed + 45 + k, "#2b3f8f", taper=False)
+    return out
+
+
+def suitcase(x, y, w, seed, body="#8a4a2a", strap="#3a2418"):
+    """Battered travelling case held by its handle at (x, y) (handle top centre)."""
+    h = w * 0.68
+    out = ink([(x - w * 0.15, y + 30), (x - w * 0.12, y), (x + w * 0.12, y), (x + w * 0.15, y + 30)], 9, seed, INK, taper=False)
+    out += blob(rect_pts(x - w / 2, y + 30, w, h, 2), body, 6, seed + 1)
+    for dx in (-0.28, 0.28):
+        out += blob(rect_pts(x + w * dx - 14, y + 30, 28, h, 1), strap, 3, seed + 2 + int(dx * 10))
+    out += blob(ellipse_pts(x - w * 0.18, y + 30 + h * 0.4, w * 0.1, w * 0.07, 10, seed + 5), "#f4e0a0", 3, seed + 6)
+    out += ticks(x - w * 0.45, y + 50, x + w * 0.45, y + h, 10, seed + 7, 14, 2.0, INK, opacity=0.4)
+    return out
+
+
+def mailbox(x, y, seed, body="#c8ccd6", flag="#d42a3a", post="#6a3a24"):
+    """Rural tin mailbox on a post, door open; (x, y) = foot of the post."""
+    out = blob(rect_pts(x - 22, y - 520, 44, 520, 1), post, 5, seed)
+    out += blob([(x - 160, y - 520), (x + 160, y - 520), (x + 160, y - 640), (x + 120, y - 700), (x - 120, y - 700), (x - 160, y - 640)], body, 6, seed + 1)
+    out += blob(ellipse_pts(x - 160, y - 610, 30, 90, 10, seed + 2), "#1d1a22", 4, seed + 3)
+    out += ink([(x + 120, y - 640), (x + 120, y - 780)], 9, seed + 4, INK, taper=False)
+    out += blob(rect_pts(x + 120, y - 780, 80, 50, 1), flag, 4, seed + 5)
+    out += glint(x - 60, y - 670, 14)
+    return out
+
+
+def tally_marks(x, y, groups, seed, h=120, color="#f4ead2"):
+    """Chalk tally marks scratched on a wall: `groups` bundles of five."""
+    out = ""
+    for g in range(groups):
+        gx = x + (g % 5) * h * 1.15
+        gy = y + (g // 5) * h * 1.4
+        for k in range(4):
+            out += ink([(gx + k * h * 0.2, gy), (gx + k * h * 0.2 + 4, gy + h)], h * 0.06, seed + g * 10 + k, color)
+        out += ink([(gx - h * 0.12, gy + h * 0.75), (gx + h * 0.75, gy + h * 0.2)], h * 0.06, seed + g * 10 + 6, color)
+    return out
+
+
+def photo_wall(x, y, n, seed, frame="#c89a3a"):
+    """A row of small framed family snapshots (abstract: coloured ovals, no faces)."""
+    out = ""
+    rr = rng(seed)
+    cols = ("#f2a882", "#d9a07a", "#f6c0a0", "#c88a62", "#eaa07c")
+    for i in range(n):
+        px, py = x + (i % 4) * 150 + rr.uniform(-8, 8), y + (i // 4) * 170 + rr.uniform(-8, 8)
+        out += blob(rect_pts(px, py, 120, 140, 1), frame, 5, seed + i)
+        out += blob(rect_pts(px + 14, py + 14, 92, 112, 1), "#e8e0c8", 3, seed + 20 + i)
+        out += blob(ellipse_pts(px + 60, py + 62, 24, 28, 10, seed + 40 + i), cols[i % len(cols)], 3, seed + 60 + i)
+        out += blob([(px + 22, py + 126), (px + 60, py + 92), (px + 98, py + 126)], ("#3a6fb0", "#c0392b", "#3a8a5a", "#e8b83a")[i % 4], 3, seed + 80 + i)
+    return out
+
+
+def record_book(x, y, w, seed, cover="#e8b83a", band="#1d1a22"):
+    """A fat gold record book standing upright, a dark band with a star across the cover."""
+    h = w * 1.35
+    out = blob(rect_pts(x - w / 2 + w * 0.08, y - h + 10, w, h, 2), "#8a6a1e", 5, seed)
+    out += blob(rect_pts(x - w / 2, y - h, w, h, 2), cover, 6, seed + 1)
+    out += blob(rect_pts(x - w / 2, y - h * 0.62, w, h * 0.22, 1), band, 3, seed + 2)
+    star = [(x + w * 0.28 * math.cos(-math.pi / 2 + k * math.pi / 5) * (1 if k % 2 == 0 else 0.45),
+             y - h * 0.51 + w * 0.28 * math.sin(-math.pi / 2 + k * math.pi / 5) * (1 if k % 2 == 0 else 0.45)) for k in range(10)]
+    out += blob(star, "#fff4b0", 3, seed + 3, wobble=0.3)
+    out += ticks(x - w * 0.45, y - h * 0.95, x + w * 0.45, y - h * 0.7, 6, seed + 4, 20, 3, "#8a6a1e", angle=0.0, opacity=0.6)
+    out += glint(x - w * 0.3, y - h * 0.85, w * 0.08)
     return out
