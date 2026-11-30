@@ -4165,5 +4165,24 @@ Educational only — not medical advice. If you have symptoms, see a healthcare 
 - Custom thumbnail: `h008-snow/h008-snow-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
 - Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
 
+### h009-rogozov — English
+- File: `h009-rogozov/h009-rogozov-en.mp4`
+- Video language: English
+- Subtitles file: `h009-rogozov/h009-rogozov-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `He Cut Out His Own Appendix in Antarctica #Shorts`
+- Description:
+```
+In 1961 Leonid Rogozov, 27, was the only doctor at a new Soviet base in Antarctica when he got appendicitis. No plane could reach him, so under local anaesthetic, with two colleagues holding a mirror, a lamp and the instruments, he removed his own appendix in nearly two hours and was back at work within two weeks.
+
+Sources: Rogozov V, Bermel N. Auto-appendectomy in the Antarctic: case report. BMJ 2009;339:b4965 (https://doi.org/10.1136/bmj.b4965) · Rogozov LI. Self-operation. Soviet Antarctic Expedition Information Bulletin 1964;4:223-224 · LITFL, Leonid Rogozov (https://litfl.com/leonid-rogozov/) · South Pole Station history, That self-appendectomy (https://www.southpolestation.com/trivia/igy1/appendix.html)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#medicalhistory #antarctica #appendicitis #surgery #shorts
+```
+- Tags: `Leonid Rogozov, self surgery, appendectomy, appendicitis, Antarctica 1961, Novolazarevskaya, strange medical cases, medical history, animated history, sketch clinic`
+- Custom thumbnail: `h009-rogozov/h009-rogozov-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Strange Medical Cases** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).

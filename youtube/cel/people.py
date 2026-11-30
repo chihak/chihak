@@ -282,6 +282,26 @@ def head_svg(c, expr="neutral"):
             out += blob([(cx - rx * (1.02 - k * 0.12), y0 + 34), (cx - rx * (0.9 - k * 0.14), y0 - 22), (cx + rx * (0.9 - k * 0.14), y0 - 30),
                          (cx + rx * (1.02 - k * 0.12), y0 + 26), (cx, y0 + 18)], "#f4eedf" if k % 2 else "#e6dcc6", 4, s + 143 + k)
         out += dash_rows(cx - rx * 0.6, cy - ry * 1.05, cx + rx * 0.6, cy - ry * 0.55, 4, s + 148, 10, 14, 2.0, INK, 0.3)
+    elif hat == "ushanka":
+        # fur trapper hat with ear flaps (h009); hat_color = cloth crown, hat_fur = fur trim
+        hc2, fur = c["hat_color"], c.get("hat_fur", "#e8dcc4")
+        out += blob([(cx - rx * 0.9, cy - ry * 0.5), (cx - rx * 0.78, cy - ry * 1.18), (cx, cy - ry * 1.32), (cx + rx * 0.78, cy - ry * 1.18),
+                     (cx + rx * 0.9, cy - ry * 0.5)], hc2, 5, s + 170)
+        for side in (-1, 1):
+            out += blob([(cx + side * rx * 0.8, cy - ry * 0.55), (cx + side * rx * 1.2, cy - ry * 0.5), (cx + side * rx * 1.22, cy + ry * 0.35),
+                         (cx + side * rx * 1.05, cy + ry * 0.45), (cx + side * rx * 0.92, cy - ry * 0.1)], fur, 5, s + 171 + side)
+            out += ticks(cx + side * rx * 0.95, cy - ry * 0.4, cx + side * rx * 1.18, cy + ry * 0.3, 8, s + 173 + side, 12, 2.0, INK, opacity=0.4)
+        out += blob([(cx - rx * 1.05, cy - ry * 0.72), (cx - rx * 0.6, cy - ry * 1.0), (cx + rx * 0.6, cy - ry * 1.02), (cx + rx * 1.05, cy - ry * 0.74),
+                     (cx + rx * 0.95, cy - ry * 0.5), (cx - rx * 0.95, cy - ry * 0.48)], fur, 5, s + 175)
+        out += ticks(cx - rx * 0.9, cy - ry * 0.95, cx + rx * 0.9, cy - ry * 0.55, 22, s + 176, 12, 2.0, INK, opacity=0.4)
+        out += glint(cx - rx * 0.35, cy - ry * 1.12, 12)
+    elif hat == "surgcap":
+        # plain cotton surgeon's cap (h009)
+        hc2 = c["hat_color"]
+        out += blob([(cx - rx * 1.0, cy - ry * 0.45), (cx - rx * 0.85, cy - ry * 1.08), (cx, cy - ry * 1.22), (cx + rx * 0.85, cy - ry * 1.08),
+                     (cx + rx * 1.0, cy - ry * 0.45), (cx, cy - ry * 0.58)], hc2, 5, s + 177)
+        out += ink([(cx - rx * 0.98, cy - ry * 0.55), (cx, cy - ry * 0.68), (cx + rx * 0.98, cy - ry * 0.55)], 4, s + 178, INK, opacity=0.5)
+        out += dash_rows(cx - rx * 0.7, cy - ry * 1.05, cx + rx * 0.7, cy - ry * 0.75, 2, s + 179, 10, 14, 2.0, INK, 0.3)
     # tear for grief
     if expr == "grief":
         out += blob(ellipse_pts(cx - 52, ey + 40, 7, 11, 8, s + 140), "#9fd0ff", 2, s + 141)
@@ -336,6 +356,11 @@ def body_svg(c, pose="stand"):
     out += blob(shirt, c["shirt"], 4, s + 12)
     if c["pattern"] == "plaid":
         out += plaid(cx - 60, top + 10, cx + 60, hip - 70, s + 13, 26, c["pattern_color"], 0.5, 2.5)
+    elif c["pattern"] == "stripes":
+        # horizontal sailor stripes on the shirt front (h009)
+        for k in range(int((hip - 90 - top) / 34)):
+            yy = top + 22 + k * 34
+            out += ink([(cx - 58, yy), (cx, yy + 3), (cx + 58, yy)], 9, s + 600 + k, c["pattern_color"], taper=False, opacity=0.9)
     out += dots(cx - 6, top + 60, cx + 6, hip - 80, 4, s + 14, 6, INK, 0.9)
     # lapels
     for side in (-1, 1):

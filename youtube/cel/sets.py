@@ -72,6 +72,10 @@ PALETTES = {
     "workhouse": dict(wall="#74789a", wall_lit="#ece6c4", floor="#46485a", floor_lit="#c8bea0", sky="#d8e0ec", moon="#fff7e0", trim="#36384e", wood="#6a4a3a"),
     "brewery": dict(wall="#a8622a", wall_lit="#ffd890", floor="#4a2a1a", floor_lit="#e0a060", sky="#ffe8b8", moon="#fff7e0", trim="#5a2a10", wood="#8a4a20"),
     "hampstead": dict(wall="#7f90d0", wall_lit="#fff0c8", floor="#6a3a5a", floor_lit="#f0b0a0", sky="#d8f0ff", moon="#fff7e0", trim="#46568e", wood="#8a4a3a"),
+    # h009 (Rogozov, Antarctica 1961)
+    "polarhut": dict(wall="#2f5a8a", wall_lit="#ffd890", floor="#5a3a2a", floor_lit="#e8b070", sky="#16224e", moon="#eaf4ff", trim="#1c3458", wood="#8a5a34"),
+    "polarop": dict(wall="#3a8080", wall_lit="#fff4c8", floor="#3a3044", floor_lit="#d8b080", sky="#142040", moon="#eaf4ff", trim="#1f4a4a", wood="#6a4a3a"),
+    "polar": dict(wall="#9ab4dc", wall_lit="#ffffff", floor="#d6e4f4", floor_lit="#ffffff", sky="#4a5a9a", moon="#f0f4ff", trim="#6a7eb4", wood="#6a3a2a"),
     "ward": dict(wall="#5e7f86", wall_lit="#e9dcae", floor="#3e5a63", floor_lit="#d6c38c", sky="#d7e6e0", moon="#fff7e0", trim="#36525a", wood="#8b5a3c"),
 }
 
@@ -1441,4 +1445,168 @@ def well_diagram(x, y, w, seed, leak=True, paper="#f2e6c8"):
         out += ink([(cx_ + w * 0.14, cy_ - h * 0.02), (sx - w * 0.16, cy_ + h * 0.2)], 7, seed + 30, "#d42a3a")
         ax, ay = sx - w * 0.16, cy_ + h * 0.2
         out += blob([(ax + 8, ay + 8), (ax - 34, ay - 4), (ax - 10, ay - 30)], "#d42a3a", 2, seed + 31)
+    return out
+
+
+# ---------------------------------------------------------------- props added for h009 (self-appendectomy, Antarctica 1961)
+
+def polar_hut(x, y, w, seed, body="#c8402a", lit="#e86a4a", roof_snow="#f6faff", windows_lit=True):
+    """A low prefab polar station hut seen from outside: red walls, snow piled on the roof, lit windows, a radio mast.
+    (x, y) = bottom-left corner on the snow."""
+    h = w * 0.42
+    out = ink([(x + w * 0.82, y - h), (x + w * 0.86, y - h - w * 0.7)], 8, seed, INK, taper=False)
+    for k in (-1, 1):
+        out += ink([(x + w * 0.86, y - h - w * 0.7), (x + w * 0.86 + k * w * 0.18, y - h)], 2.4, seed + 1 + k, INK, taper=False, opacity=0.7)
+    out += blob(rect_pts(x, y - h, w, h, 2), body, 6, seed + 3)
+    out += poly([(x + w * 0.55, y - h), (x + w, y - h), (x + w, y)], lit, seed + 4, opacity=0.6)
+    out += dash_rows(x + 10, y - h + 20, x + w - 10, y - 10, 6, seed + 5, 40, 30, 2.0, INK, 0.3)
+    for k in range(3):
+        wx = x + w * (0.12 + k * 0.3)
+        out += blob(rect_pts(wx, y - h * 0.72, w * 0.14, h * 0.34, 1), "#ffd86a" if windows_lit else "#1b2250", 4, seed + 6 + k)
+        if windows_lit:
+            out += glint(wx + w * 0.04, y - h * 0.62, 10)
+    out += blob([(x - 30, y - h + 10), (x + w * 0.2, y - h - 46), (x + w * 0.6, y - h - 30), (x + w + 30, y - h - 50), (x + w + 40, y - h + 14)],
+                roof_snow, 5, seed + 10, wobble=1.6)
+    out += blob([(x - 60, y + 10), (x - 20, y - h * 0.4), (x + w * 0.1, y - h * 0.2), (x + w * 0.15, y + 10)], roof_snow, 5, seed + 11, wobble=1.8)
+    return out
+
+
+def snow_drift(y, seed, color="#f2f7ff", shade="#b8cbe8"):
+    """Lumpy snow bank along the bottom of the set (front layer)."""
+    r = rng(seed)
+    pts = [(-60, 2460)]
+    for i in range(9):
+        pts.append((-60 + i * 210, y - r.uniform(0, 90)))
+    pts.append((1560, 2460))
+    out = blob(pts, color, 6, seed, wobble=1.6)
+    for i in range(5):
+        x0 = 100 + i * 300
+        out += poly([(x0, y + 20), (x0 + 160, y + 10), (x0 + 220, y + 120), (x0 + 40, y + 140)], shade, seed + 1 + i, opacity=0.5)
+    return out
+
+
+def radio_set(x, y, seed, body="#4a5a4a", face="#d8d0b0"):
+    """A boxy valve radio transceiver with dials and a hand microphone on a cord. (x, y) = bottom-centre on a desk."""
+    w, h = 420, 260
+    out = blob(rect_pts(x - w / 2, y - h, w, h, 2), body, 6, seed)
+    out += poly([(x + w * 0.1, y - h), (x + w / 2, y - h), (x + w / 2, y)], "#2e3a2e", seed + 1, opacity=0.5)
+    out += blob(rect_pts(x - w * 0.42, y - h * 0.86, w * 0.5, h * 0.32, 1), face, 4, seed + 2)
+    for k in range(7):
+        out += ink([(x - w * 0.38 + k * 26, y - h * 0.82), (x - w * 0.38 + k * 26, y - h * 0.62)], 2.4, seed + 3 + k, INK, opacity=0.6)
+    out += ink([(x - w * 0.2, y - h * 0.85), (x - w * 0.12, y - h * 0.58)], 4, seed + 12, "#d42a3a", taper=False)
+    for k in range(3):
+        cx_ = x - w * 0.3 + k * w * 0.22
+        out += blob(ellipse_pts(cx_, y - h * 0.3, 30, 30, 12, seed + 20 + k), "#1d1a22", 4, seed + 23 + k)
+        out += ink([(cx_, y - h * 0.3), (cx_ + 14, y - h * 0.3 - 20)], 3, seed + 26 + k, "#f4ead2", taper=False)
+    out += blob(ellipse_pts(x + w * 0.32, y - h * 0.6, 22, 22, 10, seed + 30), "#ffd166", 3, seed + 31)
+    out += glint(x + w * 0.3, y - h * 0.63, 10)
+    out += ink([(x + w * 0.45, y - h * 0.3), (x + w * 0.62, y - h * 0.1), (x + w * 0.7, y - 40)], 4, seed + 32, INK, taper=False)
+    out += blob(ellipse_pts(x + w * 0.72, y - 50, 30, 46, 10, seed + 33, 0, -0.3), "#2a2a2e", 4, seed + 34)
+    return out
+
+
+def polar_map(x, y, w, seed, paper="#f2e6c8", land="#e8f0fa", line="#d42a3a"):
+    """Pinned map of Antarctica: a lumpy white continent on blue sea, a red dot for the new base, a black dot for the
+    nearest station far along the coast, and a long dashed red line between them. (x, y) = top-centre."""
+    h = w * 0.8
+    out = blob(rect_pts(x - w / 2, y, w, h, 2), paper, 6, seed)
+    out += poly(rect_pts(x - w * 0.44, y + h * 0.06, w * 0.88, h * 0.88, 1), "#8ab4d8", seed + 1)
+    r = rng(seed)
+    cx, cy = x, y + h * 0.5
+    pts = []
+    for k in range(16):
+        a = 2 * math.pi * k / 16
+        rad = w * 0.3 * r.uniform(0.82, 1.08) * (1.15 if 2.4 < a < 3.6 else 1.0)
+        pts.append((cx + math.cos(a) * rad, cy + math.sin(a) * rad * 0.85))
+    out += blob(pts, land, 5, seed + 2, wobble=1.4)
+    nx, ny = cx - w * 0.02, cy - w * 0.25 * 0.85      # base on the Atlantic-side coast (top)
+    mx, my = cx + w * 0.27, cy + w * 0.08            # nearest station far round the coast (right)
+    path = [(nx, ny), (cx + w * 0.16, cy - w * 0.2), (cx + w * 0.26, cy - w * 0.08), (mx, my)]
+    from kit import catmull
+    sm = catmull(path, 8)
+    for i in range(0, len(sm) - 1, 2):
+        out += ink([sm[i], sm[i + 1]], 7, seed + 10 + i, line, taper=False)
+    out += blob(ellipse_pts(nx, ny, 18, 18, 10, seed + 50), line, 4, seed + 51)
+    out += blob(ellipse_pts(mx, my, 14, 14, 10, seed + 52), INK, 3, seed + 53)
+    for px in (x - w * 0.46, x + w * 0.46):
+        out += blob(ellipse_pts(px, y + 18, 12, 12, 8, seed + 60 + int(px)), "#d42a3a", 3, seed + 61)
+    return out
+
+
+def hand_mirror(x, y, r, seed, frame="#c8a050", glass="#cfe6f4", angle=0.0, reflect=""):
+    """Round mirror on a short handle, glass with a hard diagonal sheen. reflect = optional SVG drawn inside."""
+    c, s = math.cos(angle), math.sin(angle)
+    hx, hy = x + s * r * 1.9, y + c * r * 1.9
+    out = ink([(x + s * r, y + c * r), (hx, hy)], r * 0.22, seed, frame, taper=False)
+    out += blob(ellipse_pts(x, y, r * 1.1, r * 1.1, 18, seed + 1), frame, 6, seed + 2)
+    out += blob(ellipse_pts(x, y, r * 0.92, r * 0.92, 18, seed + 3), glass, 4, seed + 4)
+    out += reflect
+    out += poly([(x - r * 0.6, y - r * 0.5), (x - r * 0.2, y - r * 0.85), (x + r * 0.55, y + r * 0.55), (x + r * 0.15, y + r * 0.8)],
+                "#ffffff", seed + 5, opacity=0.3)
+    out += glint(x - r * 0.45, y - r * 0.45, r * 0.16)
+    return out
+
+
+def arrow(x0, y0, x1, y1, w, seed, color="#d42a3a"):
+    """A fat hand-inked arrow from (x0, y0) to (x1, y1)."""
+    a = math.atan2(y1 - y0, x1 - x0)
+    hl = w * 3.2
+    bx, by = x1 - math.cos(a) * hl, y1 - math.sin(a) * hl
+    out = ink([(x0, y0), (bx, by)], w, seed, color, taper=False)
+    px, py = -math.sin(a) * hl * 0.7, math.cos(a) * hl * 0.7
+    out += blob([(x1, y1), (bx + px, by + py), (bx - px, by - py)], color, 4, seed + 1)
+    return out
+
+
+def appendix_diagram(x, y, r, seed, inflamed=True, paper=True, cut=False):
+    """Textbook front view of the gut (gut_diagram, mirrored so the patient's right is on the viewer's left) with the
+    appendix hanging from the start of the large intestine: swollen red with heat marks if inflamed. cut=True lifts the
+    appendix away to the side, leaving a dashed outline where it was. No gore."""
+    out = ""
+    if paper:
+        out += blob([(x - r * 1.55, y - r * 2.05), (x + r * 1.55, y - r * 2.1), (x + r * 1.6, y + r * 1.95), (x - r * 1.58, y + r * 1.9)], "#f4ead2", 6, seed)
+        out += ticks(x - r * 1.45, y - r * 1.95, x + r * 1.45, y + r * 1.8, 26, seed + 1, 18, 2.0, INK, angle=0.4, opacity=0.14)
+    out += f'<g transform="translate({2 * x:.1f},0) scale(-1,1)">' + gut_diagram(x, y, r, seed + 2, paper=False) + '</g>'
+    ax, ay = x - r * 0.95, y + r * 1.02
+    app = [(ax, ay), (ax + r * 0.04, ay + r * 0.22), (ax + r * 0.16, ay + r * 0.4), (ax + r * 0.32, ay + r * 0.46)]
+    app_col = "#d42a3a" if inflamed else "#f2a090"
+    w = r * (0.13 if inflamed else 0.08)
+    if cut:
+        for i in range(len(app) - 1):
+            out += ink([app[i], app[i + 1]], 4, seed + 30 + i, INK, taper=False, opacity=0.5)
+        lifted = [(px - r * 0.45, py + r * 0.3) for px, py in app]
+        out += _tube(lifted, w, seed + 34, app_col, "#ff9a9a")
+        lx, ly = lifted[2]
+        out += speed_lines(lx + r * 0.35, ly - r * 0.25, lx + r * 0.08, ly - r * 0.04, 3, seed + 36, r * 0.1, "#1d1a22")
+    else:
+        out += _tube(app, w, seed + 34, app_col, "#ff9a9a")
+        if inflamed:
+            px, py = ax + r * 0.15, ay + r * 0.28
+            for k in range(7):
+                a = 0.4 + k * 0.5
+                out += ink([(px + math.cos(a) * r * 0.3, py + math.sin(a) * r * 0.28), (px + math.cos(a) * r * 0.46, py + math.sin(a) * r * 0.42)],
+                           r * 0.04, seed + 40 + k, "#ff7a2a", taper=False)
+    return out
+
+
+def drape_cot(x, y, w, seed, sheet="#eef4f2", frame="#5a6a74"):
+    """Front of an iron cot with a white sheet hanging down: drawn over a seated actor so only the upper body shows.
+    (x, y) = left end of the sheet top edge."""
+    out = ink([(x + 30, y + 40), (x + 30, y + 420)], 12, seed, frame, taper=False)
+    out += ink([(x + w - 30, y + 40), (x + w - 30, y + 420)], 12, seed + 1, frame, taper=False)
+    out += blob([(x, y), (x + w * 0.5, y - 12), (x + w, y + 4), (x + w + 20, y + 300), (x + w * 0.5, y + 320), (x - 20, y + 296)], sheet, 6, seed + 2)
+    for k in range(5):
+        fx = x + w * (0.12 + k * 0.19)
+        out += ink([(fx, y + 30), (fx + 10, y + 160), (fx - 6, y + 290)], 3, seed + 3 + k, INK, opacity=0.35)
+    out += poly([(x + w * 0.55, y), (x + w, y + 4), (x + w + 20, y + 300), (x + w * 0.7, y + 310)], "#c4d0d4", seed + 9, opacity=0.6)
+    return out
+
+
+def kidney_dish(x, y, w, seed, metal="#c9d2d6"):
+    """Steel kidney-shaped dish on a surface."""
+    pts = [(x - w / 2, y), (x - w * 0.3, y - w * 0.22), (x, y - w * 0.12), (x + w * 0.3, y - w * 0.24), (x + w / 2, y - w * 0.02),
+           (x + w * 0.3, y + w * 0.14), (x, y + w * 0.08), (x - w * 0.3, y + w * 0.14)]
+    out = blob(pts, metal, 5, seed)
+    out += poly([(x + w * 0.05, y - w * 0.1), (x + w * 0.45, y - w * 0.04), (x + w * 0.3, y + w * 0.12)], "#8a969c", seed + 1, opacity=0.5)
+    out += glint(x - w * 0.25, y - w * 0.08, w * 0.05)
     return out

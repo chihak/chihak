@@ -360,6 +360,23 @@ class Stage:
                 y = (r.uniform(0, H) + t * 1400) % H
                 x = x0 - (y * 0.25)
                 d.line([x, y, x - 10, y + 40], fill=(200, 210, 255, 110), width=3)
+        elif kind == "snow":
+            # blizzard (h009): big soft flakes driven hard sideways, with a few long streaks
+            for i in range(110):
+                x0, y0, sp = r.uniform(0, W + 600), r.uniform(0, H), r.uniform(500, 1100)
+                x = (x0 - t * sp) % (W + 600) - 300
+                y = (y0 + t * sp * 0.35 + math.sin(t * 3 + i) * 20) % H
+                rr = 3 + (i % 4) * 2
+                d.ellipse([x - rr, y - rr, x + rr, y + rr], fill=(250, 252, 255, 150 + (i % 3) * 30))
+                if i % 6 == 0:
+                    d.line([x, y, x + 60, y - 20], fill=(240, 246, 255, 90), width=3)
+        elif kind == "flurry":
+            # gentle snow seen through/near a window (h009)
+            for i in range(50):
+                x0, y0, sp = r.uniform(0, W), r.uniform(0, H), r.uniform(60, 160)
+                x = (x0 + math.sin(t * 1.1 + i) * 40 - t * 50) % W
+                y = (y0 + t * sp) % H
+                d.ellipse([x - 4, y - 4, x + 4, y + 4], fill=(245, 250, 255, 140))
         elif kind == "smoke":
             for i in range(10):
                 y = (H * 0.7 - t * 40 - i * 120) % H
