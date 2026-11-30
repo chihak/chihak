@@ -65,7 +65,7 @@ Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C
 - [C] Phineas Gage survives an iron rod through his skull (1848) — done: h003-gage [stream C]
 - [C] Typhoid Mary (Mary Mallon) (respectfully)
 - [C] Alexis St. Martin's stomach window and William Beaumont (1822)
-- [C] Charles Osborne's 68 years of hiccups (1922–1990)
+- [C] Charles Osborne's 68 years of hiccups (1922–1990) — in progress: h006-hiccups [stream C]
 - [C] Joy Milne, who could smell Parkinson's
 - [C] Roy Sullivan, struck by lightning seven times
 - [C] Henry Molaison (H.M.) and memory
