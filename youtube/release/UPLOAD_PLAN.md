@@ -3975,5 +3975,24 @@ Educational only — not medical advice. If you have symptoms, see a healthcare 
 - Custom thumbnail: `h006-hiccups/h006-hiccups-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
 - Playlist: **Strange Medical Cases** (create it if missing; also add to **All Sketch Clinic Shorts**)
 
+### h007-gum — English
+- File: `h007-gum/h007-gum-en.mp4`
+- Video language: English
+- Subtitles file: `h007-gum/h007-gum-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `What Happens If You Swallow Gum? (Not 7 Years) #Shorts`
+- Description:
+```
+Pip swallows his gum and Grandpa says it will stay inside him for seven years. It won't: the rubbery gum base can't be digested, but your gut squeezes it along and it usually comes out within a few days. The real risk is rare: in 1998, doctors described three children whose daily swallowed gum, plus constipation, built up into a blockage.
+
+Sources: Mayo Clinic, Swallowing gum: Is it harmful? (https://www.mayoclinic.org/digestive-system/expert-answers/faq-20058446) · Mayo Clinic Minute, Does gum get stuck in your stomach? (https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-does-gum-get-stuck-in-your-stomach/) · Scientific American, Fact or Fiction?: Chewing Gum Takes Seven Years to Digest (https://www.scientificamerican.com/article/fact-or-fiction-chewing-gum-takes-seven-years-to-digest/) · Milov DE et al. Chewing gum bezoars of the gastrointestinal tract. Pediatrics 1998;102(2):e22 (https://doi.org/10.1542/peds.102.2.e22) · Nemours KidsHealth, Swallowed gum (https://kidshealth.org/en/parents/swallowed-gum.html) · NHS, Bowel obstruction (https://www.nhs.uk/conditions/intestinal-obstruction/)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#gum #digestion #mythbusting #whydoesmybodydothat #shorts
+```
+- Tags: `what happens if you swallow gum, swallowing gum, does gum stay 7 years, chewing gum myth, digestion, gut, body facts, why does my body do that, animated science, sketch clinic`
+- Custom thumbnail: `h007-gum/h007-gum-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Why Does My Body Do That?** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).

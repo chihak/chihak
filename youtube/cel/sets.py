@@ -55,6 +55,14 @@ PALETTES = {
     "porch": dict(wall="#4aa0b0", wall_lit="#fff0a0", floor="#8a5a3a", floor_lit="#f0c070", sky="#c8ecf4", moon="#fff7e0", trim="#2a6470", wood="#a0582e"),
     # kitchen: 1980s farmhouse kitchen, mint walls, peach light, cherry trim (h006)
     "kitchen": dict(wall="#7ac0a0", wall_lit="#ffd0a8", floor="#a04a4a", floor_lit="#f0a080", sky="#e0f4ff", moon="#fff7e0", trim="#3a7a62", wood="#b0703a"),
+    # den: grandpa's living room, bubblegum-pink walls, butter light, navy floor (h007)
+    "den": dict(wall="#d8608e", wall_lit="#fff0b8", floor="#2f4f86", floor_lit="#f2c27a", sky="#c8f0ff", moon="#fff7e0", trim="#8a2a5a", wood="#6a3a4a"),
+    # moonroom: a kid's bedroom at night, deep indigo with mint moonlight (h007)
+    "moonroom": dict(wall="#2e2a6a", wall_lit="#a8f0d0", floor="#4a2a5a", floor_lit="#c8a0e0", sky="#141040", moon="#f6ffe8", trim="#18163e", wood="#7a4a6a"),
+    # gutwall: explainer wall, deep teal with apricot light (h007)
+    "gutwall": dict(wall="#1f6a64", wall_lit="#ffd8a0", floor="#173f4a", floor_lit="#e8a87a", sky="#d0f0e8", moon="#fff7e0", trim="#0f3a36", wood="#6a3a2a"),
+    # clinic98: late-1990s paediatric clinic, sky-blue walls, lemon light, plum floor (h007)
+    "clinic98": dict(wall="#78b4dc", wall_lit="#fff6c0", floor="#5a3a6a", floor_lit="#e8b890", sky="#e8f8ff", moon="#fff7e0", trim="#2a5a8a", wood="#8a4a2a"),
     "ward": dict(wall="#5e7f86", wall_lit="#e9dcae", floor="#3e5a63", floor_lit="#d6c38c", sky="#d7e6e0", moon="#fff7e0", trim="#36525a", wood="#8b5a3c"),
 }
 
@@ -1096,4 +1104,151 @@ def record_book(x, y, w, seed, cover="#e8b83a", band="#1d1a22"):
     out += blob(star, "#fff4b0", 3, seed + 3, wobble=0.3)
     out += ticks(x - w * 0.45, y - h * 0.95, x + w * 0.45, y - h * 0.7, 6, seed + 4, 20, 3, "#8a6a1e", angle=0.0, opacity=0.6)
     out += glint(x - w * 0.3, y - h * 0.85, w * 0.08)
+    return out
+
+
+# ---------------------------------------------------------------- props added for h007 (swallowed gum)
+
+GUM = "#ff7fb6"
+GUM_DARK = "#d84a8a"
+
+
+def gum_wad(x, y, r, seed, color=GUM, dark=GUM_DARK):
+    """A chewed lump of bubblegum: lumpy pink blob with fold lines and a glint."""
+    out = blob(ellipse_pts(x, y, r, r * 0.82, 12, seed, 0.18), color, max(3, r * 0.09), seed + 1)
+    out += ink([(x - r * 0.5, y - r * 0.1), (x - r * 0.1, y + r * 0.15), (x + r * 0.35, y - r * 0.05)], max(2, r * 0.07), seed + 2, dark, opacity=0.8)
+    out += ink([(x - r * 0.2, y + r * 0.45), (x + r * 0.3, y + r * 0.38)], max(2, r * 0.06), seed + 3, dark, opacity=0.7)
+    out += glint(x - r * 0.4, y - r * 0.4, r * 0.22)
+    return out
+
+
+def gum_bubble(x, y, r, seed, color=GUM):
+    """A big blown bubble (x, y = centre), thin ink rim, a soft inner ring and a highlight."""
+    out = blob(ellipse_pts(x, y, r, r * 0.95, 20, seed), color, 5, seed + 1, wobble=0.5)
+    out += blob(ellipse_pts(x + r * 0.08, y + r * 0.08, r * 0.8, r * 0.75, 18, seed + 2), "#ffa8d0", 0, seed + 3, opacity=0.6)
+    out += ink([(x - r * 0.6, y - r * 0.2), (x - r * 0.45, y - r * 0.55), (x - r * 0.15, y - r * 0.72)], r * 0.07, seed + 4, "#fff4fa", opacity=0.9)
+    out += glint(x - r * 0.45, y - r * 0.5, r * 0.14)
+    return out
+
+
+def gum_pack(x, y, seed, angle=-0.15, s=1.0, body="#2ab0a0", band="#fff04a"):
+    """A pack of stick gum with one stick poking out; (x, y) = centre."""
+    c, sn = math.cos(angle), math.sin(angle)
+    def T(px, py):
+        return (x + (px * c - py * sn) * s, y + (px * sn + py * c) * s)
+    out = blob([T(-60, -150), T(60, -150), T(60, -95), T(-60, -95)], "#f6f0e4", 4, seed)
+    out += blob([T(-60, -130), T(60, -130), T(60, -110), T(-60, -110)], GUM, 0, seed + 1)
+    out += blob([T(-90, -110), T(90, -110), T(90, 150), T(-90, 150)], body, 6, seed + 2)
+    out += blob([T(-90, -10), T(90, -10), T(90, 50), T(-90, 50)], band, 3, seed + 3)
+    out += blob(ellipse_pts(*T(0, 20), 34 * s, 22 * s, 12, seed + 4), GUM, 3, seed + 5)
+    out += poly([T(20, -110), T(90, -110), T(90, 150), T(60, 150)], "#ffffff", seed + 6, opacity=0.18)
+    out += glint(*T(-60, -80), 12 * s)
+    return out
+
+
+def _tube(path, w, seed, color, hi="#ffffff"):
+    out = ink(path, w + 12, seed, INK, taper=False, wobble=0.4)
+    out += ink(path, w, seed + 1, color, taper=False, wobble=0.3)
+    out += ink([(px - w * 0.18, py - w * 0.18) for px, py in path], w * 0.18, seed + 2, hi, taper=False, wobble=0.3, opacity=0.45)
+    return out
+
+
+def _along(path, t):
+    segs = [(path[i], path[i + 1], math.dist(path[i], path[i + 1])) for i in range(len(path) - 1)]
+    total = sum(L for _, _, L in segs)
+    d = max(0.0, min(1.0, t)) * total
+    for a, b, L in segs:
+        if d <= L:
+            f = d / L if L else 0
+            return (a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f)
+        d -= L
+    return path[-1]
+
+
+def gut_diagram(x, y, r, seed, gum=None, plug=False, paper=True, arrows=False):
+    """Textbook gut on paper: oesophagus, stomach, coiled small intestine framed by the large intestine.
+    gum = 0..1 places a pink gum lump along the route (mouth -> stomach -> small intestine -> large intestine -> exit),
+    or an explicit (x, y) tuple.
+    plug=True draws a big gum-and-stool plug lodged in the lower large intestine (no gore). arrows adds squeeze marks."""
+    out = ""
+    if paper:
+        out += blob([(x - r * 1.55, y - r * 2.05), (x + r * 1.55, y - r * 2.1), (x + r * 1.6, y + r * 1.95), (x - r * 1.58, y + r * 1.9)], "#f4ead2", 6, seed)
+        out += ticks(x - r * 1.45, y - r * 1.95, x + r * 1.45, y + r * 1.8, 26, seed + 1, 18, 2.0, INK, angle=0.4, opacity=0.14)
+    oes = [(x - r * 0.25, y - r * 1.95), (x - r * 0.22, y - r * 1.6), (x - r * 0.2, y - r * 1.3)]
+    large = [(x + r * 0.95, y + r * 0.95), (x + r * 1.0, y + r * 0.3), (x + r * 0.98, y - r * 0.4), (x + r * 0.85, y - r * 0.62),
+             (x, y - r * 0.6), (x - r * 0.85, y - r * 0.62), (x - r * 0.98, y - r * 0.4), (x - r * 1.0, y + r * 0.4),
+             (x - r * 0.95, y + r * 1.05), (x - r * 0.6, y + r * 1.3), (x - r * 0.15, y + r * 1.35), (x - r * 0.05, y + r * 1.75)]
+    small = [(x + r * 0.45, y - r * 1.0), (x + r * 0.6, y - r * 0.75), (x + r * 0.55, y - r * 0.35)]
+    rows = [-0.3, -0.05, 0.2, 0.45, 0.7]
+    for i, ry in enumerate(rows):
+        xs = (0.6, -0.6) if i % 2 == 0 else (-0.6, 0.6)
+        small += [(x + r * xs[0], y + r * ry), (x + r * xs[1], y + r * ry)]
+    small += [(x + r * 0.6, y + r * 0.9), (x + r * 0.95, y + r * 0.95)]
+    out += _tube(large, r * 0.2, seed + 10, "#e89070", "#ffd0b0")
+    out += _tube(small, r * 0.1, seed + 20, "#f6a8b0", "#ffe0e4")
+    # stomach (J-shaped bag), drawn over the top of the coils
+    st = [(x - r * 0.28, y - r * 1.35), (x + r * 0.05, y - r * 1.42), (x + r * 0.45, y - r * 1.3), (x + r * 0.62, y - r * 1.02),
+          (x + r * 0.5, y - r * 0.86), (x + r * 0.1, y - r * 0.8), (x - r * 0.35, y - r * 0.92), (x - r * 0.48, y - r * 1.15)]
+    out += blob(st, "#f2a0a8", 6, seed + 30)
+    out += poly([(x + r * 0.15, y - r * 1.4), (x + r * 0.6, y - r * 1.05), (x + r * 0.45, y - r * 0.86), (x + r * 0.1, y - r * 0.82)], "#e07f8e", seed + 31, opacity=0.5)
+    for k in range(3):
+        yy = y - r * (1.25 - k * 0.13)
+        out += ink([(x - r * 0.3, yy), (x, yy - r * 0.04), (x + r * 0.35, yy + r * 0.02)], 3, seed + 32 + k, INK, opacity=0.4)
+    out += _tube(oes, r * 0.11, seed + 40, "#e98a8a", "#ffd0d0")
+    if arrows:
+        for k, (ax, ay) in enumerate(((0.6, -0.17), (-0.6, 0.33), (-1.0, 0.0), (1.0, 0.6))):
+            px, py = x + r * ax, y + r * ay
+            out += ink([(px - r * 0.12, py - r * 0.08), (px, py), (px - r * 0.12, py + r * 0.08)], r * 0.035, seed + 50 + k, "#2b3f8f", taper=False)
+    if plug:
+        px, py = x - r * 0.97, y + r * 0.75
+        out += blob(ellipse_pts(px, py, r * 0.2, r * 0.32, 14, seed + 60, 0.2), "#9a6a4a", 5, seed + 61)
+        out += gum_wad(px + r * 0.02, py - r * 0.05, r * 0.15, seed + 62)
+        out += gum_wad(px - r * 0.04, py + r * 0.17, r * 0.1, seed + 63)
+        for k in range(4):
+            a = -0.6 + k * 0.4
+            out += ink([(px + r * 0.28 * math.cos(a) + r * 0.05, py + r * 0.4 * math.sin(a)),
+                        (px + r * 0.42 * math.cos(a) + r * 0.05, py + r * 0.55 * math.sin(a))], r * 0.04, seed + 64 + k, "#d42a3a", taper=False)
+    if gum is not None:
+        route = oes + [(x, y - r * 1.12), (x + r * 0.4, y - r * 1.05)] + small[1:] + large + [(x - r * 0.05, y + r * 1.95)]
+        gx, gy = _along(route, gum) if not isinstance(gum, tuple) else gum
+        out += gum_wad(gx, gy, r * 0.14, seed + 70)
+    return out
+
+
+def calendar(x, y, w, seed, crossed=3, header="#d42a3a", gum_day=None):
+    """A wall calendar page: ring binding, red header band, 7 day boxes (4 + 3).
+    The first `crossed` days get a red X; gum_day puts a little pink gum lump in that box."""
+    h = w * 1.15
+    out = blob(rect_pts(x - w / 2, y, w, h, 2), "#f8f2e2", 6, seed)
+    out += blob(rect_pts(x - w / 2, y, w, h * 0.2, 1), header, 4, seed + 1)
+    for k in range(5):
+        rx = x - w * 0.36 + k * w * 0.18
+        out += blob(ellipse_pts(rx, y + 4, w * 0.025, w * 0.045, 8, seed + 2 + k), "#c8ccd6", 3, seed + 10 + k)
+    out += dash_rows(x - w * 0.4, y + h * 0.06, x + w * 0.4, y + h * 0.14, 1, seed + 20, w * 0.08, w * 0.05, 5, "#fff4d0", 0.9)
+    bw = w * 0.2
+    for i in range(7):
+        col, row = (i % 4, i // 4)
+        bx = x - w * 0.44 + col * (bw + w * 0.03) + (bw * 0.6 if row else 0)
+        by = y + h * 0.26 + row * (bw * 1.25)
+        out += blob(rect_pts(bx, by, bw, bw * 1.05, 1), "#ffffff", 3.5, seed + 30 + i)
+        if i < crossed:
+            out += ink([(bx + bw * 0.15, by + bw * 0.15), (bx + bw * 0.85, by + bw * 0.9)], bw * 0.12, seed + 40 + i, "#d42a3a", taper=False)
+            out += ink([(bx + bw * 0.85, by + bw * 0.15), (bx + bw * 0.15, by + bw * 0.9)], bw * 0.12, seed + 50 + i, "#d42a3a", taper=False)
+        if gum_day == i:
+            out += gum_wad(bx + bw * 0.5, by + bw * 0.55, bw * 0.3, seed + 60)
+    return out
+
+
+def gum_pile(x, y, n, seed, plate="#e8eef4"):
+    """A plate heaped with n chewed gum lumps; (x, y) = plate centre."""
+    out = blob(ellipse_pts(x, y + 30, 230, 60, 18, seed), "#9aa4b4", 5, seed + 1)
+    out += blob(ellipse_pts(x, y + 18, 220, 55, 18, seed + 2), plate, 5, seed + 3)
+    rr = rng(seed + 4)
+    for k in range(n):
+        row = 0 if k < 4 else (1 if k < 7 else 2)
+        idx = k - (0, 4, 7)[row]
+        cnt = (4, 3, 2)[row]
+        gx = x + (idx - (cnt - 1) / 2) * 90 + rr.uniform(-10, 10)
+        gy = y - row * 62 + rr.uniform(-6, 6)
+        out += gum_wad(gx, gy, 52, seed + 10 + k * 3)
     return out

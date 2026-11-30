@@ -7,7 +7,7 @@ Streams (rotate; never the same stream twice in a row):
 - [B] Medical curiosities (with curiosity note) — series "Why Does My Body Do That?"
 - [C] Astonishing medical episodes (documented cases, respectful) — series "Strange Medical Cases"
 
-Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C], h004-tickle [B], h005-marshall [A], h006-hiccups [C]
+Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C], h004-tickle [B], h005-marshall [A], h006-hiccups [C], h007-gum [B]
 
 ## [A] Medical history
 - [A] Ignaz Semmelweis and hand-washing — done: h001-semmelweis [stream A]
@@ -49,7 +49,7 @@ Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C
 - [B] Why can't you tickle yourself? — curiosity: very high (classic kids'/adults' question; cerebellum prediction) — done: h004-tickle [stream B]
 - [B] What happens when you hold your pee? — curiosity: high (bladder stretch, when to worry)
 - [B] Why do we get goosebumps? — curiosity: high (covered as sketch ep; only with a new story angle)
-- [B] What happens if you swallow gum? — curiosity: very high (myth: 7 years) — in progress: h007-gum [stream B]
+- [B] What happens if you swallow gum? — curiosity: very high (myth: 7 years) — done: h007-gum [stream B]
 - [B] Why do we dream? — curiosity: very high
 - [B] What happens if you crack your knuckles for 60 years? (Donald Unger's one-hand experiment, Ig Nobel 2009) — curiosity: high (our top Short topic)
 - [B] Why does your stomach drop on a rollercoaster? — curiosity: medium-high
