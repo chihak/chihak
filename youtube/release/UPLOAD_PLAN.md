@@ -3860,6 +3860,82 @@ Consulte si elles reviennent souvent, s'aggravent, durent longtemps ou si tu as 
 ```
 - Tags: `脈がとぶ, 期外収縮, 動悸, 不整脈, 心臓, 心臓の健康, 脈が飛ぶ 原因, 体の雑学, 健康, sketch clinic`
 
+### ep59-jenner-vaccine — English
+- File: `ep59-jenner-vaccine/ep59-jenner-vaccine-en.mp4`
+- Video language: English
+- Subtitles file: `ep59-jenner-vaccine/ep59-jenner-vaccine-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `The First Vaccine Was Tested on an 8-Year-Old Boy #Shorts`
+- Description:
+```
+On 14 May 1796, in Berkeley, England, country doctor Edward Jenner tested a farm belief: milkmaids who caught mild cowpox seemed protected from deadly smallpox.
+He took fluid from a cowpox sore on the hand of milkmaid Sarah Nelmes and scratched it into the arm of 8-year-old James Phipps. James had a mild fever and recovered.
+In July 1796, Jenner deliberately exposed him to smallpox material. James never developed the disease. An experiment like this on a child would never be allowed today.
+The Royal Society turned down his first report, so in 1798 Jenner published it himself, and vaccination spread worldwide within a few years. Jenner was not the first to try cowpox (farmer Benjamin Jesty did in 1774), but he was the first to test it and publish the evidence.
+The word vaccine comes from Latin vacca, cow. In 1980, the World Health Assembly declared smallpox eradicated.
+Sources: https://www.nlm.nih.gov/exhibition/smallpox/sp_vaccination.html ; https://historyofvaccines.org/history/edward-jenner-frs-frcpe/timeline/ ; https://www.who.int/health-topics/smallpox
+Educational only - not medical advice. If you have symptoms, see a healthcare professional.
+
+#vaccine #medicalhistory #history #smallpox #Shorts
+```
+- Tags: `first vaccine, Edward Jenner, smallpox, cowpox, history of vaccines, medical history, history of medicine, James Phipps, vaccine history, sketch clinic`
+
+### ep59-jenner-vaccine — Spanish  *(Phase 2 — only if the user asks)*
+- File: `ep59-jenner-vaccine/ep59-jenner-vaccine-es.mp4`
+- Video language: Spanish
+- Subtitles file: `ep59-jenner-vaccine/ep59-jenner-vaccine-es.srt` (Subtitles → Add language: Spanish → Upload file → With timing)
+- Title: `La primera vacuna se probó en un niño de 8 años #Shorts`
+- Description:
+```
+El 14 de mayo de 1796, en Berkeley (Inglaterra), el médico rural Edward Jenner puso a prueba una creencia de los granjeros: las lecheras que pillaban la leve viruela bovina parecían protegidas de la mortal viruela.
+Tomó líquido de una llaga en la mano de la lechera Sarah Nelmes y lo raspó en el brazo de James Phipps, de 8 años. James tuvo algo de fiebre y se recuperó.
+En julio de 1796, Jenner lo expuso a propósito a material de viruela. James nunca enfermó. Hoy un experimento así con un niño no estaría permitido.
+La Royal Society rechazó su primer informe, así que en 1798 Jenner lo publicó por su cuenta, y la vacunación se extendió por el mundo en pocos años. No fue el primero en usar la viruela bovina (el granjero Benjamin Jesty lo hizo en 1774), pero sí el primero en probarlo y publicar las pruebas.
+La palabra vacuna viene del latín vacca, vaca. En 1980, la Asamblea Mundial de la Salud declaró erradicada la viruela.
+Fuentes: https://www.nlm.nih.gov/exhibition/smallpox/sp_vaccination.html ; https://historyofvaccines.org/history/edward-jenner-frs-frcpe/timeline/ ; https://www.who.int/health-topics/smallpox
+Solo con fines educativos: no es consejo médico. Si tienes síntomas, consulta a un profesional de la salud.
+
+#vacuna #historiadelamedicina #historia #viruela #Shorts
+```
+- Tags: `primera vacuna, Edward Jenner, viruela, viruela bovina, historia de las vacunas, historia de la medicina, James Phipps, curiosidades médicas, medicina, sketch clinic`
+
+### ep59-jenner-vaccine — French  *(Phase 2 — only if the user asks)*
+- File: `ep59-jenner-vaccine/ep59-jenner-vaccine-fr.mp4`
+- Video language: French
+- Subtitles file: `ep59-jenner-vaccine/ep59-jenner-vaccine-fr.srt` (Subtitles → Add language: French → Upload file → With timing)
+- Title: `Le premier vaccin a été testé sur un garçon de 8 ans #Shorts`
+- Description:
+```
+Le 14 mai 1796, à Berkeley (Angleterre), le médecin de campagne Edward Jenner teste une croyance de fermiers : les trayeuses qui attrapaient la vaccine (variole de la vache), bénigne, semblaient protégées de la terrible variole.
+Il prélève le liquide d'une pustule sur la main de la trayeuse Sarah Nelmes et l'insère par une égratignure dans le bras de James Phipps, 8 ans. James a un peu de fièvre, puis se rétablit.
+En juillet 1796, Jenner l'expose volontairement à de la matière variolique. James ne tombe jamais malade. Une telle expérience sur un enfant serait interdite aujourd'hui.
+La Royal Society refuse son premier rapport : Jenner le publie lui-même en 1798, et la vaccination se répand dans le monde en quelques années. Il n'était pas le premier à utiliser la vaccine (le fermier Benjamin Jesty l'avait fait en 1774), mais le premier à la tester et à publier les preuves.
+Le mot vaccin vient du latin vacca, vache. En 1980, l'Assemblée mondiale de la santé a déclaré la variole éradiquée.
+Sources : https://www.nlm.nih.gov/exhibition/smallpox/sp_vaccination.html ; https://historyofvaccines.org/history/edward-jenner-frs-frcpe/timeline/ ; https://www.who.int/health-topics/smallpox
+À but éducatif uniquement, ce n'est pas un avis médical. En cas de symptômes, consulte un professionnel de santé.
+
+#vaccin #histoiredelamédecine #histoire #variole #Shorts
+```
+- Tags: `premier vaccin, Edward Jenner, variole, vaccine, histoire des vaccins, histoire de la médecine, James Phipps, le saviez-vous, médecine, sketch clinic`
+
+### ep59-jenner-vaccine — Japanese  *(Phase 2 — only if the user asks)*
+- File: `ep59-jenner-vaccine/ep59-jenner-vaccine-ja.mp4`
+- Video language: Japanese
+- Subtitles file: `ep59-jenner-vaccine/ep59-jenner-vaccine-ja.srt` (Subtitles → Add language: Japanese → Upload file → With timing)
+- Title: `世界初のワクチンは8歳の少年で試された #Shorts`
+- Description:
+```
+1796年5月14日、イギリスのバークレー。田舎の医師エドワード・ジェンナーは、農民の言い伝えを確かめようとしました。「牛から軽い牛痘にかかった乳しぼりの女性は、恐ろしい天然痘にかからない」。
+彼は乳しぼりのサラ・ネルムズの手の水ぶくれから液をとり、8歳のジェームズ・フィップスの腕に小さな傷をつけて入れました。少年は少し熱が出ましたが回復しました。
+同じ年の7月、ジェンナーはわざと天然痘の膿を接種しましたが、少年は発病しませんでした。子どもでのこうした実験は、今なら決して許されません。
+王立協会は最初の報告を受け入れなかったため、ジェンナーは1798年に自費で出版。種痘は数年のうちに世界へ広まりました。牛痘を最初に試したのは彼ではありません（1774年に農夫ベンジャミン・ジェスティが実施）が、実験で確かめて証拠を発表したのはジェンナーが最初です。
+「ワクチン」はラテン語の vacca（牛）が語源。1980年、世界保健総会は天然痘の根絶を宣言しました。
+出典: https://www.nlm.nih.gov/exhibition/smallpox/sp_vaccination.html ; https://historyofvaccines.org/history/edward-jenner-frs-frcpe/timeline/ ; https://www.who.int/health-topics/smallpox
+教育目的の情報であり、医療アドバイスではありません。症状がある場合は医療機関を受診してください。
+
+#ワクチン #医学の歴史 #歴史 #天然痘 #Shorts
+```
+- Tags: `ワクチン, ジェンナー, 天然痘, 牛痘, 種痘, ワクチンの歴史, 医学の歴史, 雑学, 歴史, sketch clinic`
+
 ### h001-semmelweis — English
 - File: `h001-semmelweis/h001-semmelweis-en.mp4`
 - Video language: English

@@ -1,0 +1,55 @@
+1
+00:00:00,250 --> 00:00:03,407
+Le premier vaccin a été testé sur un garçon de 8 ans.
+
+2
+00:00:04,110 --> 00:00:05,304
+Angleterre, 1796.
+
+3
+00:00:05,304 --> 00:00:10,851
+Le médecin de campagne Edward Jenner entend une drôle d'idée chez les fermiers.
+
+4
+00:00:11,550 --> 00:00:16,115
+Les trayeuses qui attrapaient la vaccine, bénigne, semblaient protégées de la terrible variole.
+
+5
+00:00:17,550 --> 00:00:21,885
+Il prélève le liquide d'une pustule sur la main de la trayeuse Sarah Nelmes...
+
+6
+00:00:21,885 --> 00:00:24,163
+et l'insère dans le bras de James Phipps.
+
+7
+00:00:24,860 --> 00:00:27,751
+James a eu un peu de fièvre, puis s'est rétabli.
+
+8
+00:00:27,751 --> 00:00:29,617
+Mais voici le plus effrayant...
+
+9
+00:00:31,360 --> 00:00:34,561
+En juillet, Jenner l'expose exprès à la vraie variole.
+
+10
+00:00:34,561 --> 00:00:36,459
+James n'est jamais tombé malade.
+
+11
+00:00:37,860 --> 00:00:41,501
+Aujourd'hui, un tel test sur un enfant serait interdit.
+
+12
+00:00:41,501 --> 00:00:45,540
+Mais son livre de 1798 a répandu l'idée dans le monde entier.
+
+13
+00:00:46,240 --> 00:00:48,681
+Vaccin vient du latin vacca : vache.
+
+14
+00:00:48,681 --> 00:00:51,936
+Et en 1980, la variole a été déclarée éradiquée.
