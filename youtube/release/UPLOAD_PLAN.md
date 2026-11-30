@@ -4012,8 +4012,158 @@ Consulte vite si un bébé de moins de 3 mois a 38 °C ou plus, ou si une fièvr
 ```
 - Tags: `熱なのに寒気, 悪寒, 寒気, 発熱, 視床下部, 体温, 熱 ふるえ 原因, 体の雑学, 健康, sketch clinic`
 
-## Not ready yet
-These episodes are still being produced and will be added to this plan later: h001-semmelweis, h002-forssmann, h003-gage, h004-tickle, h005-marshall, h006-hiccups, h007-gum, h008-snow
+### h001-semmelweis — English
+- File: `h001-semmelweis/h001-semmelweis-en.mp4`
+- Video language: English
+- Subtitles file: `h001-semmelweis/h001-semmelweis-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `He Was Locked Up For Telling Doctors To Wash Their Hands #Shorts`
+- Description:
+```
+In 1847 Ignaz Semmelweis showed that doctors' unwashed hands were killing new mothers in Vienna — and the medical world never forgave him.
+
+Sources: Best M, Neuhauser D. Ignaz Semmelweis and the birth of infection control. Qual Saf Health Care 2004;13:233-4 (https://doi.org/10.1136/qhc.13.3.233) · Encyclopaedia Britannica, "Ignaz Semmelweis" (https://www.britannica.com/biography/Ignaz-Semmelweis)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#medicalhistory #semmelweis #handwashing #history #shorts
+```
+- Tags: `Semmelweis, medical history, history of medicine, handwashing, childbed fever, germ theory, Vienna 1847, doctor story, animated history, sketch clinic`
+- Custom thumbnail: `h001-semmelweis/h001-semmelweis-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
+### h002-forssmann — English
+- File: `h002-forssmann/h002-forssmann-en.mp4`
+- Video language: English
+- Subtitles file: `h002-forssmann/h002-forssmann-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `He Pushed a Tube Into His Own Heart, and Got Pushed Out #Shorts`
+- Description:
+```
+In 1929 a 25-year-old trainee surgeon, Werner Forssmann, fed a catheter through a vein in his own arm into his heart and walked to the X-ray room to prove it. He was dismissed by the surgical elite, then shared the 1956 Nobel Prize. (Accounts of the nurse's role differ; we follow Forssmann's own later account.)
+
+Sources: Nobel Prize, "Werner Forssmann – Biographical" (https://www.nobelprize.org/prizes/medicine/1956/forssmann/biographical/) · Humboldt-Universität zu Berlin, Nobel laureates: Werner Forssmann (https://www.hu-berlin.de/en/about/history/nobel-laureates/forssmann) · Werner Forssmann and catheterization of the heart, 1929. Ann Thorac Surg 1990;49(3):497-9 (https://doi.org/10.1016/0003-4975(90)90272-8) · Encyclopaedia Britannica, "Werner Forssmann" (https://www.britannica.com/biography/Werner-Forssmann)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#medicalhistory #forssmann #cardiology #history #shorts
+```
+- Tags: `Werner Forssmann, cardiac catheterization, medical history, history of medicine, self-experiment, Nobel Prize 1956, heart catheter, 1929, animated history, sketch clinic`
+- Custom thumbnail: `h002-forssmann/h002-forssmann-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
+### h003-gage — English
+- File: `h003-gage/h003-gage-en.mp4`
+- Video language: English
+- Subtitles file: `h003-gage/h003-gage-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `How a Man Survived an Iron Rod Through His Skull #Shorts`
+- Description:
+```
+In 1848 a blast sent a 13-pound iron rod through the head of Vermont railway foreman Phineas Gage, and he survived. Textbooks remember him as the man who lost his personality; historians later showed he spent about seven years driving stagecoaches in Chile, a sign of real recovery.
+
+Sources: Encyclopaedia Britannica, "Phineas Gage" (https://www.britannica.com/print/article/1940849) · Harvard Countway Library / Warren Anatomical Museum (https://asklib.hms.harvard.edu/faq/153359) · Harlow JM 1848 case report, reprinted in J Neuropsychiatry Clin Neurosci 1999;11(2) (https://neuro.psychiatryonline.org/doi/10.1176/jnp.11.2.280) · Macmillan M, Lena ML. Rehabilitating Phineas Gage. Neuropsychol Rehabil 2010;20(5):641-58 (https://doi.org/10.1080/09602011003760527)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#phineasgage #neuroscience #medicalhistory #brain #shorts
+```
+- Tags: `Phineas Gage, tamping iron, brain injury, frontal lobe, neuroscience history, strange medical cases, medical history, 1848, animated history, sketch clinic`
+- Custom thumbnail: `h003-gage/h003-gage-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Strange Medical Cases** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
+### h004-tickle — English
+- File: `h004-tickle/h004-tickle-en.mp4`
+- Video language: English
+- Subtitles file: `h004-tickle/h004-tickle-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `Why Can't You Tickle Yourself? (Robots Tested It) #Shorts`
+- Description:
+```
+Otto is the most ticklish man on his street, but his own fingers do nothing. Your cerebellum predicts the feeling of your own touch and the brain turns it down. In a 1999 UCL experiment, adding a delay of a fifth of a second to a robot-delivered self-touch made it feel more ticklish.
+
+Sources: Blakemore SJ, Wolpert DM, Frith CD. Central cancellation of self-produced tickle sensation. Nat Neurosci 1998;1(7):635-640 (https://doi.org/10.1038/2870) · Blakemore SJ, Frith CD, Wolpert DM. Spatio-temporal prediction modulates the perception of self-produced stimuli. J Cogn Neurosci 1999;11(5):551-559 (https://doi.org/10.1162/089892999563607) · Blakemore SJ, Wolpert D, Frith C. Why can't you tickle yourself? Neuroreport 2000;11(11):R11-16 (https://pubmed.ncbi.nlm.nih.gov/10943682/) · UCL News (https://www.ucl.ac.uk/news/headlines/2016/sep/why-cant-i-tickle-myself) · NHS, Pins and needles (https://www.nhs.uk/conditions/pins-and-needles/)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#tickle #brain #neuroscience #whydoesmybodydothat #shorts
+```
+- Tags: `why can't you tickle yourself, tickling, tickle, cerebellum, brain, neuroscience, body facts, why does my body do that, animated science, sketch clinic`
+- Custom thumbnail: `h004-tickle/h004-tickle-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Why Does My Body Do That?** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
+### h005-marshall — English
+- File: `h005-marshall/h005-marshall-en.mp4`
+- Video language: English
+- Subtitles file: `h005-marshall/h005-marshall-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `He Drank Bacteria to Prove Doctors Wrong #Shorts`
+- Description:
+```
+In July 1984, Perth doctor Barry Marshall drank a broth of the spiral bacterium now called Helicobacter pylori to show it could attack a healthy stomach. Ten days later a scope found gastritis and the bacteria. He never got an ulcer, but the idea held up, and he shared the 2005 Nobel Prize with pathologist Robin Warren.
+
+Sources: Marshall BJ, Armstrong JA, McGechie DB, Glancy RJ. Attempt to fulfil Koch's postulates for pyloric Campylobacter. Med J Aust 1985;142(8):436-439 (https://doi.org/10.5694/j.1326-5377.1985.tb113443.x) · Nobel Prize in Physiology or Medicine 2005 (https://www.nobelprize.org/prizes/medicine/2005/summary/) · Lasker Foundation, "Gut feeling" (https://laskerfoundation.org/gut-feeling/) · The Scientist, "Testing the most curious subject — oneself" (https://www.the-scientist.com/testing-the-most-curious-subject----oneself-58213) · Med J Aust 2005;183(11), "The 2005 Nobel Prize in physiology or medicine" (https://www.mja.com.au/journal/2005/183/11/2005-nobel-prize-physiology-or-medicine)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#medicalhistory #hpylori #ulcer #nobelprize #shorts
+```
+- Tags: `Barry Marshall, Helicobacter pylori, H. pylori, stomach ulcer, gastritis, self-experiment, medical history, Nobel Prize 2005, Robin Warren, animated history, sketch clinic`
+- Custom thumbnail: `h005-marshall/h005-marshall-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
+### h006-hiccups — English
+- File: `h006-hiccups/h006-hiccups-en.mp4`
+- Video language: English
+- Subtitles file: `h006-hiccups/h006-hiccups-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `He Hiccuped for 68 Years Straight #Shorts`
+- Description:
+```
+In 1922 Iowa farmer Charles Osborne lifted a 350-pound hog, fell, and started hiccuping — about 40 times a minute at first, later about 20. Doctors never found a cure; one thought the fall had burst a tiny blood vessel in his brain, but that was never proven.
+The hiccups finally stopped in 1990 after an estimated 430 million, the longest attack Guinness World Records has recorded. Most hiccups stop on their own within minutes; see a doctor if yours last more than 48 hours.
+
+Sources: Guinness World Records, "Longest attack of hiccups" (https://www.guinnessworldrecords.com/world-records/longest-attack-of-hiccups) · Guinness World Records news, July 2023 (https://www.guinnessworldrecords.com/news/2023/7/extreme-measures-person-with-68-year-attack-of-hiccups-took-to-try-and-stop-them-754877) · Smithsonian Magazine, "The Curious Case of Charles Osborne, Who Hiccuped for 68 Years Straight" (https://www.smithsonianmag.com/history/the-curious-case-of-charles-osborne-who-hiccuped-for-68-years-straight-180980232/) · Little Village, "Lifting a heavy hog led to 68 years of hiccups" (https://littlevillagemag.com/peak-iowa-longest-hiccups/) · NHS, Hiccups (https://www.nhs.uk/conditions/hiccups/) · Mayo Clinic, Hiccups (https://www.mayoclinic.org/diseases-conditions/hiccups/symptoms-causes/syc-20352613)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#hiccups #strangemedicalcases #medicalhistory #guinnessworldrecords #shorts
+```
+- Tags: `Charles Osborne, hiccups, longest hiccups, 68 years of hiccups, Guinness World Records, diaphragm, strange medical cases, medical history, why do we hiccup, animated story, sketch clinic`
+- Custom thumbnail: `h006-hiccups/h006-hiccups-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Strange Medical Cases** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
+### h007-gum — English
+- File: `h007-gum/h007-gum-en.mp4`
+- Video language: English
+- Subtitles file: `h007-gum/h007-gum-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `What Happens If You Swallow Gum? (Not 7 Years) #Shorts`
+- Description:
+```
+Pip swallows his gum and Grandpa says it will stay inside him for seven years. It won't: the rubbery gum base can't be digested, but your gut squeezes it along and it usually comes out within a few days. The real risk is rare: in 1998, doctors described three children whose daily swallowed gum, plus constipation, built up into a blockage.
+
+Sources: Mayo Clinic, Swallowing gum: Is it harmful? (https://www.mayoclinic.org/digestive-system/expert-answers/faq-20058446) · Mayo Clinic Minute, Does gum get stuck in your stomach? (https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-does-gum-get-stuck-in-your-stomach/) · Scientific American, Fact or Fiction?: Chewing Gum Takes Seven Years to Digest (https://www.scientificamerican.com/article/fact-or-fiction-chewing-gum-takes-seven-years-to-digest/) · Milov DE et al. Chewing gum bezoars of the gastrointestinal tract. Pediatrics 1998;102(2):e22 (https://doi.org/10.1542/peds.102.2.e22) · Nemours KidsHealth, Swallowed gum (https://kidshealth.org/en/parents/swallowed-gum.html) · NHS, Bowel obstruction (https://www.nhs.uk/conditions/intestinal-obstruction/)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#gum #digestion #mythbusting #whydoesmybodydothat #shorts
+```
+- Tags: `what happens if you swallow gum, swallowing gum, does gum stay 7 years, chewing gum myth, digestion, gut, body facts, why does my body do that, animated science, sketch clinic`
+- Custom thumbnail: `h007-gum/h007-gum-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Why Does My Body Do That?** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
+### h008-snow — English
+- File: `h008-snow/h008-snow-en.mp4`
+- Video language: English
+- Subtitles file: `h008-snow/h008-snow-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `How a Map Found the Pump That Was Killing Soho #Shorts`
+- Description:
+```
+In 1854 cholera killed more than 500 people around Broad Street, Soho, in ten days. While most doctors blamed bad air, John Snow traced the deaths to one water pump, and the parish took its handle off on 8 September. The outbreak was already fading by then, as Snow himself said, and officials rejected his theory at first.
+
+Sources: Snow J. On the Mode of Communication of Cholera, 2nd ed., 1855 (https://epi-snow.ph.ucla.edu/) · Brody H et al. Map-making and myth-making in Broad Street. Lancet 2000;356:64-68 (https://doi.org/10.1016/S0140-6736(00)02442-9) · CDC MMWR 2004;53(34), 150th anniversary of John Snow and the pump handle (https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5334a1.htm) · MSU John Snow Archive, Snow & the pump handle (https://johnsnow.matrix.msu.edu/broadstpump/snow-the-pump-handle/) · Chave SPW. Henry Whitehead and cholera in Broad Street. Med Hist 1958;2:92-108 (https://doi.org/10.1017/S0025727300023504) · Paneth N. Epidemiology 2004;15:514-516 (https://doi.org/10.1097/01.ede.0000135915.94799.00)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#medicalhistory #johnsnow #cholera #epidemiology #shorts
+```
+- Tags: `John Snow, Broad Street pump, cholera, 1854 cholera outbreak, epidemiology, miasma theory, Soho London, public health history, medical history, animated history, sketch clinic`
+- Custom thumbnail: `h008-snow/h008-snow-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
 
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).
