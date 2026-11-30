@@ -1,0 +1,55 @@
+1
+00:00:00,250 --> 00:00:01,992
+Ton cœur n'a pas sauté un battement.
+
+2
+00:00:01,992 --> 00:00:02,959
+Il a battu trop tôt.
+
+3
+00:00:03,660 --> 00:00:09,121
+Normalement, un petit stimulateur naturel s'active, et ton cœur bat à un rythme régulier.
+
+4
+00:00:09,820 --> 00:00:12,042
+Parfois, un autre endroit s'active trop tôt.
+
+5
+00:00:12,042 --> 00:00:14,769
+C'est une extrasystole, et presque tout le monde en a.
+
+6
+00:00:16,320 --> 00:00:17,510
+Mais le plus étrange...
+
+7
+00:00:17,510 --> 00:00:19,476
+tu sens rarement ce battement précoce.
+
+8
+00:00:19,476 --> 00:00:20,821
+Tu sens la pause qui suit.
+
+9
+00:00:22,820 --> 00:00:27,812
+Pendant la pause, ton cœur se remplit de plus de sang, et le battement suivant arrive comme un gros coup.
+
+10
+00:00:28,820 --> 00:00:32,766
+Déclencheurs fréquents : caféine, alcool, manque de sommeil et stress.
+
+11
+00:00:32,766 --> 00:00:34,964
+La plupart du temps, c'est sans danger.
+
+12
+00:00:35,660 --> 00:00:40,439
+Consulte si elles reviennent souvent, s'aggravent, durent longtemps ou si tu as une maladie cardiaque.
+
+13
+00:00:42,160 --> 00:00:45,318
+Avec une douleur thoracique, un essoufflement ou un malaise ?
+
+14
+00:00:45,318 --> 00:00:46,405
+Appelle les urgences.

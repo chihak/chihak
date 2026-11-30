@@ -3788,6 +3788,78 @@ Consulte si ton nez coule plus de 3 semaines, avec une forte fièvre ou une doul
 ```
 - Tags: `鼻水, 寒いと鼻水, 寒冷性鼻炎, スキーヤーの鼻, 冬の健康, 結露, 粘液, 体の雑学, 健康, sketch clinic`
 
+### ep58-heart-skip — English
+- File: `ep58-heart-skip/ep58-heart-skip-en.mp4`
+- Video language: English
+- Subtitles file: `ep58-heart-skip/ep58-heart-skip-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `Your Heart Didn't Skip a Beat. It Beat Too Early. #Shorts`
+- Description:
+```
+Your heart didn't skip a beat. It beat too early.
+Normally a tiny natural pacemaker in your heart fires and sets a steady rhythm. Sometimes another spot fires early instead. It's called an ectopic beat, and almost everyone has them.
+The weird part: you rarely feel the early beat itself. You feel the pause after it, and then a big thump, because the heart has filled with extra blood during the pause.
+Common triggers include caffeine, alcohol, poor sleep, stress and nicotine. Most of the time ectopic beats are harmless.
+See a doctor if they keep happening, get worse, last a long time, or you have a heart condition. If palpitations come with chest pain, shortness of breath, dizziness or fainting, call emergency services.
+Educational only - not medical advice. If you have symptoms, see a healthcare professional.
+
+#heart #palpitations #bodyfacts #howthebodyworks #Shorts
+```
+- Tags: `heart skips a beat, why does my heart skip a beat, ectopic beats, heart palpitations, premature beats, PVC, heart rhythm, heart health, body facts, sketch clinic`
+
+### ep58-heart-skip — Spanish  *(Phase 2 — only if the user asks)*
+- File: `ep58-heart-skip/ep58-heart-skip-es.mp4`
+- Video language: Spanish
+- Subtitles file: `ep58-heart-skip/ep58-heart-skip-es.srt` (Subtitles → Add language: Spanish → Upload file → With timing)
+- Title: `Tu corazón no se saltó un latido: latió antes de tiempo #Shorts`
+- Description:
+```
+Tu corazón no se saltó un latido. Latió antes de tiempo.
+Normalmente, un pequeño marcapasos natural del corazón se activa y marca un ritmo constante. A veces, otro punto se activa antes. Se llama latido ectópico, y casi todo el mundo los tiene.
+Lo curioso: casi nunca notas el latido temprano. Notas la pausa que viene después y luego un golpe fuerte, porque el corazón se llenó de más sangre durante la pausa.
+Desencadenantes comunes: cafeína, alcohol, dormir mal, estrés y nicotina. Casi siempre son inofensivos.
+Ve al médico si se repiten, empeoran, duran mucho o tienes una enfermedad del corazón. Si las palpitaciones vienen con dolor en el pecho, falta de aire, mareo o desmayo, llama a emergencias.
+Solo con fines educativos: no es consejo médico. Si tienes síntomas, consulta a un profesional de la salud.
+
+#corazón #palpitaciones #cuerpohumano #salud #Shorts
+```
+- Tags: `el corazón se salta un latido, latido ectópico, palpitaciones, extrasístoles, ritmo cardíaco, corazón, salud del corazón, cuerpo humano, salud, sketch clinic`
+
+### ep58-heart-skip — French  *(Phase 2 — only if the user asks)*
+- File: `ep58-heart-skip/ep58-heart-skip-fr.mp4`
+- Video language: French
+- Subtitles file: `ep58-heart-skip/ep58-heart-skip-fr.srt` (Subtitles → Add language: French → Upload file → With timing)
+- Title: `Ton cœur n'a pas sauté un battement : il a battu trop tôt #Shorts`
+- Description:
+```
+Ton cœur n'a pas sauté un battement. Il a battu trop tôt.
+Normalement, un petit stimulateur naturel dans ton cœur s'active et donne un rythme régulier. Parfois, un autre endroit s'active trop tôt. C'est une extrasystole, et presque tout le monde en a.
+Le plus étrange : tu sens rarement le battement précoce lui-même. Tu sens la pause qui suit, puis un gros coup, car le cœur s'est rempli de plus de sang pendant la pause.
+Déclencheurs fréquents : caféine, alcool, manque de sommeil, stress et nicotine. La plupart du temps, c'est sans danger.
+Consulte si elles reviennent souvent, s'aggravent, durent longtemps ou si tu as une maladie cardiaque. Si les palpitations s'accompagnent d'une douleur thoracique, d'un essoufflement, de vertiges ou d'un malaise, appelle les urgences.
+À but éducatif uniquement, ce n'est pas un avis médical. En cas de symptômes, consulte un professionnel de santé.
+
+#cœur #palpitations #corpshumain #santé #Shorts
+```
+- Tags: `cœur qui saute un battement, extrasystole, palpitations, rythme cardiaque, cœur, santé du cœur, battement précoce, corps humain, santé, sketch clinic`
+
+### ep58-heart-skip — Japanese  *(Phase 2 — only if the user asks)*
+- File: `ep58-heart-skip/ep58-heart-skip-ja.mp4`
+- Video language: Japanese
+- Subtitles file: `ep58-heart-skip/ep58-heart-skip-ja.srt` (Subtitles → Add language: Japanese → Upload file → With timing)
+- Title: `脈がとんだ？実は「早く打った」だけ #Shorts`
+- Description:
+```
+脈がとんだ？実は心臓は早く打っただけ。
+ふだんは心臓の小さな天然のペースメーカーが電気を出し、一定のリズムをつくります。ときどき別の場所が早めに電気を出すことがあり、これを期外収縮と呼びます。ほとんどの人に起きます。
+不思議なのは、早い拍動そのものはほとんど感じないこと。感じるのはそのあとの「間」と、続くドクンという強い拍動です。間のあいだに心臓へ血がたっぷりたまるためです。
+よくある引き金はカフェイン、お酒、寝不足、ストレス、たばこ。たいていは心配いりません。
+何度も起きる、悪化する、長く続く、心臓の持病がある場合は受診を。胸の痛み、息苦しさ、めまい、失神をともなう場合はすぐ救急車を呼んでください。
+教育目的の情報であり、医療アドバイスではありません。症状がある場合は医療機関を受診してください。
+
+#心臓 #動悸 #体の雑学 #健康 #Shorts
+```
+- Tags: `脈がとぶ, 期外収縮, 動悸, 不整脈, 心臓, 心臓の健康, 脈が飛ぶ 原因, 体の雑学, 健康, sketch clinic`
+
 ### h001-semmelweis — English
 - File: `h001-semmelweis/h001-semmelweis-en.mp4`
 - Video language: English

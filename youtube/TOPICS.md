@@ -67,7 +67,7 @@ Covered by ep01-ep20: stroke, heart attack, leg cramps, knuckle cracking, hiccup
 - todo: Why does asparagus make your pee smell?
 - done: ep50-nail-spots - Why do you get a white spot on your nails? (leukonychia - it has a name)
 - done: ep51-burp - What really happens when you burp?
-- in progress: ep58-heart-skip - Why does your heart skip a beat? (ectopic beats; red flags)
+- done: ep58-heart-skip - Why does your heart skip a beat? (ectopic beats; red flags)
 - todo: Why do you get a runny nose when you cry?
 - todo: Why do you yawn when you're not tired?
 - todo: Why do your feet smell? (bacteria and sweat)
