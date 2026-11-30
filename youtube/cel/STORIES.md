@@ -15,7 +15,7 @@ Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C
 - [A] Robert Liston's "300% mortality" amputation (disputed — say so)
 - [A] John Snow and the Broad Street pump (1854)
 - [A] Edward Jenner, cowpox and James Phipps (1796)
-- [A] Barry Marshall drinks H. pylori (1984)
+- [A] Barry Marshall drinks H. pylori (1984) — in progress: h005-marshall [stream A]
 - [A] The first public ether operation, Massachusetts General (1846)
 - [A] Laennec rolls paper into the first stethoscope (1816) — done: ep56-stethoscope (sketch episode)
 - [A] Banting, Best and the discovery of insulin (1921–22)
