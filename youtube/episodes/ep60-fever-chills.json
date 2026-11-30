@@ -1,0 +1,292 @@
+{
+  "id": "ep60-fever-chills",
+  "title": {
+    "en": "Why Do You *Shiver* With a Fever?",
+    "es": "¿Por qué *tiemblas* con fiebre?",
+    "fr": "Pourquoi on *grelotte* avec de la fièvre ?",
+    "ja": "熱なのに*寒気*がするワケ"
+  },
+  "coverTime": 2.6,
+  "scenes": [
+    {
+      "dur": 3,
+      "caption": {
+        "en": "You're burning up with fever... so why are you *freezing*?",
+        "es": "Ardes de fiebre... ¿por qué estás *temblando de frío*?",
+        "fr": "Tu brûles de fièvre… alors pourquoi tu *grelottes* ?",
+        "ja": "熱があるのに、なぜ*寒い*の？"
+      },
+      "svg": "<path class='d' data-s='0.1' data-d='0.5' fill='none' stroke='#3a86c8' stroke-width='10' stroke-linecap='round' stroke-linejoin='round' d='M 190 530 L 190 670 M 129 565 L 251 635 M 129 635 L 251 565'/><circle class='p' data-s='0' data-d='0.4' cx='540' cy='610' r='120' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='9' /><circle class='p' data-s='0.2' data-d='0.2' cx='480' cy='650' r='22' fill='#e63946' stroke='none' stroke-width='0' opacity='0.55'/><circle class='p' data-s='0.2' data-d='0.2' cx='600' cy='650' r='22' fill='#e63946' stroke='none' stroke-width='0' opacity='0.55'/><path class='d' data-s='0.25' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 470 595 L 510 578 M 610 595 L 570 578'/><path class='p' data-s='0.3' data-d='0.2' fill='#ffffff' stroke='#1d1d1d' stroke-width='7' stroke-linejoin='round' d='M 495 665 L 585 665 L 585 705 L 495 705 Z'/><path class='d' data-s='0.35' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 495 685 L 510 675 L 525 695 L 540 675 L 555 695 L 570 675 L 585 685'/><path class='p' data-s='0.3' data-d='0.4' fill='#3a86c8' stroke='#1d1d1d' stroke-width='9' stroke-linejoin='round' d='M 340 985 Q 320 760 540 745 Q 760 760 740 985 Z'/><path class='d' data-s='0.5' data-d='0.3' fill='none' stroke='#2a5d8f' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 450 800 Q 470 890 445 965 M 630 800 Q 610 890 635 965'/><path class='d' data-s='0.6' data-d='0.4' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 380 540 Q 360 575 380 610 Q 400 645 380 680 M 340 560 Q 320 595 340 630 M 700 540 Q 720 575 700 610 Q 680 645 700 680 M 740 560 Q 760 595 740 630'/><path class='p' data-s='0.2' data-d='0.4' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8' stroke-linejoin='round' d='M 860 840 L 860 550 Q 860 520 890 520 Q 920 520 920 550 L 920 840'/><circle class='p' data-s='0.5' data-d='0.3' cx='890' cy='877' r='45' fill='#e63946' stroke='#1d1d1d' stroke-width='8' /><path class='f' data-s='0.7' data-d='0.6' data-o='1' opacity='0' fill='#e63946' d='M 877 845 L 877 560 L 903 560 L 903 845 Z'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1105,
+          "size": 92,
+          "color": "#1d1d1d",
+          "s": 0.15,
+          "t": {
+            "en": "HOT, BUT",
+            "es": "ARDES, PERO",
+            "fr": "BRÛLANT, MAIS",
+            "ja": "熱いのに"
+          }
+        },
+        {
+          "x": 540,
+          "y": 1235,
+          "size": 130,
+          "color": "#e63946",
+          "s": 0.4,
+          "t": {
+            "en": "FREEZING?",
+            "es": "¿CON FRÍO?",
+            "fr": "GELÉ ?",
+            "ja": "寒い？"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "Your brain has a *thermostat*, the hypothalamus. It keeps you near *37°C*.",
+        "es": "Tu cerebro tiene un *termostato*: el hipotálamo. Te mantiene cerca de *37 °C*.",
+        "fr": "Ton cerveau a un *thermostat*, l'hypothalamus. Il te garde vers *37 °C*.",
+        "ja": "脳には*体温の調節役*、視床下部があります。体温を*37℃前後*に保ちます。"
+      },
+      "svg": "<circle class='p' data-s='0' data-d='0.4' cx='380' cy='760' r='230' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='9' /><path class='p' data-s='0.3' data-d='0.5' fill='#f4a3b4' stroke='#1d1d1d' stroke-width='8' stroke-linejoin='round' d='M 230 740 Q 210 620 300 590 Q 340 530 420 560 Q 490 530 530 600 Q 590 640 560 720 Q 570 790 500 800 Q 450 840 380 810 Q 300 830 260 790 Q 215 780 230 740 Z'/><path class='d' data-s='0.6' data-d='0.4' fill='none' stroke='#1d1d1d' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' d='M 300 650 Q 330 690 300 730 M 400 610 Q 430 660 400 700 M 480 650 Q 500 700 470 740'/><circle class='p' data-s='0.9' data-d='0.3' cx='430' cy='790' r='22' fill='#e63946' stroke='#1d1d1d' stroke-width='6' /><path class='d' data-s='1.1' data-d='0.4' fill='none' stroke='#e63946' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='4 22' d='M 455 790 Q 560 760 640 720'/><circle class='p' data-s='1.2' data-d='0.4' cx='810' cy='700' r='140' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9' /><path class='d' data-s='1.5' data-d='0.4' fill='none' stroke='#1d1d1d' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 702 762 L 728 748 M 687 678 L 716 684 M 730 604 L 749 627 M 810 575 L 810 605 M 890 604 L 871 627 M 933 678 L 904 684 M 918 762 L 892 748'/><path class='d' data-s='1.6' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' d='M 810 700 L 810 615'/><circle class='p' data-s='1.6' data-d='0.1' cx='810' cy='700' r='16' fill='#1d1d1d' stroke='#1d1d1d' stroke-width='5' />",
+      "texts": [
+        {
+          "x": 810,
+          "y": 930,
+          "size": 72,
+          "color": "#1d1d1d",
+          "s": 1.8,
+          "t": {
+            "en": "37°C",
+            "es": "37 °C",
+            "fr": "37 °C",
+            "ja": "37℃"
+          }
+        },
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 92,
+          "color": "#e63946",
+          "s": 1.4,
+          "t": {
+            "en": "BRAIN THERMOSTAT",
+            "es": "TERMOSTATO CEREBRAL",
+            "fr": "THERMOSTAT DU CERVEAU",
+            "ja": "脳のサーモスタット"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "Fighting an infection, your immune system tells it to *turn the heat up*, say to *39°C*.",
+        "es": "Al combatir una infección, tu sistema inmune le ordena *subir la temperatura*, por ejemplo a *39 °C*.",
+        "fr": "Face à une infection, ton système immunitaire lui demande de *monter le chauffage*, disons à *39 °C*.",
+        "ja": "感染と戦うとき、免疫が*設定温度を上げる*よう指示します。たとえば*39℃*に。"
+      },
+      "svg": "<path class='d' data-s='0.2' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 245 600 L 268 600 M 232 632 L 248 648 M 200 645 L 200 668 M 168 632 L 152 648 M 155 600 L 132 600 M 168 568 L 152 552 M 200 555 L 200 532 M 232 568 L 248 552'/><circle class='p' data-s='0' data-d='0.3' cx='200' cy='600' r='45' fill='#2a9d8f' stroke='#1d1d1d' stroke-width='8' /><circle class='p' data-s='0.3' data-d='0.1' cx='186' cy='592' r='7' fill='#1d1d1d' stroke='none' stroke-width='0' /><circle class='p' data-s='0.3' data-d='0.1' cx='214' cy='592' r='7' fill='#1d1d1d' stroke='none' stroke-width='0' /><path class='d' data-s='0.4' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 335 820 L 358 820 M 322 852 L 338 868 M 290 865 L 290 888 M 258 852 L 242 868 M 245 820 L 222 820 M 258 788 L 242 772 M 290 775 L 290 752 M 322 788 L 338 772'/><circle class='p' data-s='0.2' data-d='0.3' cx='290' cy='820' r='45' fill='#2a9d8f' stroke='#1d1d1d' stroke-width='8' /><circle class='p' data-s='0.5' data-d='0.1' cx='276' cy='812' r='7' fill='#1d1d1d' stroke='none' stroke-width='0' /><circle class='p' data-s='0.5' data-d='0.1' cx='304' cy='812' r='7' fill='#1d1d1d' stroke='none' stroke-width='0' /><path class='d' data-s='0.6000000000000001' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 215 1000 L 238 1000 M 202 1032 L 218 1048 M 170 1045 L 170 1068 M 138 1032 L 122 1048 M 125 1000 L 102 1000 M 138 968 L 122 952 M 170 955 L 170 932 M 202 968 L 218 952'/><circle class='p' data-s='0.4' data-d='0.3' cx='170' cy='1000' r='45' fill='#2a9d8f' stroke='#1d1d1d' stroke-width='8' /><circle class='p' data-s='0.7' data-d='0.1' cx='156' cy='992' r='7' fill='#1d1d1d' stroke='none' stroke-width='0' /><circle class='p' data-s='0.7' data-d='0.1' cx='184' cy='992' r='7' fill='#1d1d1d' stroke='none' stroke-width='0' /><path class='d' data-s='0.7' data-d='0.5' fill='none' stroke='#e63946' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='4 22' d='M 280 600 Q 380 620 470 680 M 370 830 Q 420 800 470 780 M 250 990 Q 380 960 480 880'/><circle class='p' data-s='0.3' data-d='0.4' cx='700' cy='760' r='170' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9' /><path class='d' data-s='0.6' data-d='0.4' fill='none' stroke='#1d1d1d' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 566 838 L 592 822 M 547 733 L 577 738 M 600 641 L 620 664 M 700 605 L 700 635 M 800 641 L 780 664 M 853 733 L 823 738 M 834 838 L 808 822'/><path class='d' data-s='0.6' data-d='0.3' fill='none' stroke='#adb5bd' stroke-width='10' stroke-linecap='round' stroke-linejoin='round' d='M 700 760 L 700 645'/><circle class='p' data-s='0.6' data-d='0.1' cx='700' cy='760' r='16' fill='#adb5bd' stroke='#1d1d1d' stroke-width='5' /><path class='d' data-s='1.4' data-d='0.3' fill='none' stroke='#e63946' stroke-width='13' stroke-linecap='round' stroke-linejoin='round' d='M 700 760 L 788 686'/><circle class='p' data-s='1.4' data-d='0.1' cx='700' cy='760' r='16' fill='#e63946' stroke='#1d1d1d' stroke-width='5' /><path class='d' data-s='1.2' data-d='0.4' fill='none' stroke='#e63946' stroke-width='9' stroke-linecap='round' stroke-linejoin='round' d='M 700 560 Q 820 560 860 640'/><path class='d' data-s='1.5' data-d='0.2' fill='none' stroke='#e63946' stroke-width='9' stroke-linecap='round' stroke-linejoin='round' d='M 830 615 L 862 645 L 880 605'/>",
+      "texts": [
+        {
+          "x": 700,
+          "y": 1020,
+          "size": 80,
+          "color": "#e63946",
+          "s": 1.8,
+          "t": {
+            "en": "39°C",
+            "es": "39 °C",
+            "fr": "39 °C",
+            "ja": "39℃"
+          }
+        },
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 1.4,
+          "t": {
+            "en": "SETTING: UP",
+            "es": "AJUSTE: ARRIBA",
+            "fr": "RÉGLAGE : HAUT",
+            "ja": "設定アップ"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "But here's the weird part... your body is still at *37°C*, so your brain thinks you're *too cold*.",
+        "es": "Pero lo curioso... tu cuerpo sigue a *37 °C*, así que el cerebro cree que tienes *demasiado frío*.",
+        "fr": "Mais le plus étrange… ton corps est encore à *37 °C*, donc ton cerveau croit que tu as *trop froid*.",
+        "ja": "でも不思議なのは…体はまだ*37℃*。だから脳は*寒すぎる*と勘違いするのです。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8' stroke-linejoin='round' d='M 370 960 L 370 530 Q 370 500 400 500 Q 430 500 430 530 L 430 960'/><circle class='p' data-s='0.3' data-d='0.3' cx='400' cy='1004' r='52' fill='#e63946' stroke='#1d1d1d' stroke-width='8' /><path class='f' data-s='0.5' data-d='0.6' data-o='1' opacity='0' fill='#e63946' d='M 387 965 L 387 780 L 413 780 L 413 965 Z'/><path class='d' data-s='0.7' data-d='0.3' fill='none' stroke='#e63946' stroke-width='10' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='18 14' d='M 330 580 L 470 580'/><path class='d' data-s='1.0' data-d='0.4' fill='none' stroke='#1d1d1d' stroke-width='9' stroke-linecap='round' stroke-linejoin='round' d='M 600 600 L 600 760'/><path class='d' data-s='1.3' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='9' stroke-linecap='round' stroke-linejoin='round' d='M 575 735 L 600 765 L 625 735'/><path class='d' data-s='1.8' data-d='0.5' fill='none' stroke='#3a86c8' stroke-width='9' stroke-linecap='round' stroke-linejoin='round' d='M 860 895 L 860 1005 M 813 923 L 907 977 M 813 977 L 907 923'/>",
+      "texts": [
+        {
+          "x": 660,
+          "y": 600,
+          "size": 70,
+          "color": "#e63946",
+          "s": 0.8,
+          "anchor": "start",
+          "t": {
+            "en": "39°C target",
+            "es": "39 °C meta",
+            "fr": "39 °C visé",
+            "ja": "目標 39℃"
+          }
+        },
+        {
+          "x": 660,
+          "y": 800,
+          "size": 70,
+          "color": "#1d1d1d",
+          "s": 1.2,
+          "anchor": "start",
+          "t": {
+            "en": "37°C now",
+            "es": "37 °C ahora",
+            "fr": "37 °C actuel",
+            "ja": "いま 37℃"
+          }
+        },
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 100,
+          "color": "#e63946",
+          "s": 1.4,
+          "t": {
+            "en": "TOO COLD!",
+            "es": "¡DEMASIADO FRÍO!",
+            "fr": "TROP FROID !",
+            "ja": "寒すぎる！"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "So it makes heat: your muscles *shiver*, you get *goosebumps*, and vessels tighten for *cold hands*.",
+        "es": "Así que fabrica calor: los músculos *tiemblan*, se te pone la *piel de gallina* y los vasos se cierran: *manos frías*.",
+        "fr": "Alors il fabrique de la chaleur : tes muscles *grelottent*, tu as la *chair de poule*, et les vaisseaux se serrent : *mains froides*.",
+        "ja": "そこで熱づくり。筋肉が*ふるえ*、*鳥肌*が立ち、血管が縮んで*手が冷たく*なります。"
+      },
+      "svg": "<ellipse class='p' data-s='0' data-d='0.4' cx='200' cy='660' rx='120' ry='70' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='9'/><path class='d' data-s='0.3' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 150 640 Q 200 600 250 640'/><path class='d' data-s='0.4' data-d='0.4' fill='none' stroke='#1d1d1d' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 55 610 Q 40 660 55 710 M 345 610 Q 360 660 345 710 M 25 625 Q 12 660 25 695 M 375 625 Q 388 660 375 695'/><path class='p' data-s='0.6' data-d='0.4' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='8' stroke-linejoin='round' d='M 450 590 Q 450 570 470 570 L 610 570 Q 630 570 630 590 L 630 730 Q 630 750 610 750 L 470 750 Q 450 750 450 730 Z'/><circle class='p' data-s='0.9' data-d='0.15' cx='490' cy='610' r='10' fill='#e8b087' stroke='#1d1d1d' stroke-width='4' /><circle class='p' data-s='0.9' data-d='0.15' cx='560' cy='620' r='10' fill='#e8b087' stroke='#1d1d1d' stroke-width='4' /><circle class='p' data-s='0.9' data-d='0.15' cx='600' cy='660' r='10' fill='#e8b087' stroke='#1d1d1d' stroke-width='4' /><circle class='p' data-s='0.9' data-d='0.15' cx='500' cy='690' r='10' fill='#e8b087' stroke='#1d1d1d' stroke-width='4' /><circle class='p' data-s='0.9' data-d='0.15' cx='570' cy='710' r='10' fill='#e8b087' stroke='#1d1d1d' stroke-width='4' /><path class='d' data-s='1.0' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 490 600 L 482 572 M 560 610 L 568 580 M 600 650 L 612 622 M 500 680 L 492 652 M 570 700 L 580 672'/><path class='p' data-s='1.1' data-d='0.5' fill='#dfe7ee' stroke='#1d1d1d' stroke-width='8' stroke-linejoin='round' d='M 800 760 L 800 640 Q 800 620 815 620 Q 830 620 830 640 L 830 560 Q 830 540 847 540 Q 864 540 864 560 L 864 620 L 864 550 Q 864 530 881 530 Q 898 530 898 550 L 898 625 L 898 565 Q 898 548 914 548 Q 930 548 930 565 L 930 690 Q 960 640 980 655 Q 990 665 975 690 L 920 790 Q 900 810 860 810 L 840 810 Q 800 800 800 760 Z'/><path class='d' data-s='1.5' data-d='0.5' fill='none' stroke='#3a86c8' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 760 508 L 760 572 M 733 524 L 787 556 M 733 556 L 787 524'/><path class='d' data-s='1.6' data-d='0.5' fill='none' stroke='#e63946' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='4 22' d='M 220 760 Q 330 880 460 920 M 540 780 L 540 870 M 860 830 Q 760 880 620 920'/><path class='p' data-s='1.9' data-d='0.4' fill='#e63946' stroke='#1d1d1d' stroke-width='8' stroke-linejoin='round' d='M 540 1070 Q 460 1060 470 990 Q 480 950 510 920 Q 505 960 530 970 Q 520 920 560 880 Q 570 930 600 950 Q 620 980 610 1020 Q 600 1065 540 1070 Z'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 2.1,
+          "t": {
+            "en": "MAKING HEAT",
+            "es": "FABRICA CALOR",
+            "fr": "PRODUCTION DE CHALEUR",
+            "ja": "熱をつくる"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "When the fever breaks, the setting drops. Now you feel *hot* and start to *sweat*.",
+        "es": "Cuando la fiebre baja, el ajuste desciende. Ahora sientes *calor* y empiezas a *sudar*.",
+        "fr": "Quand la fièvre tombe, le réglage redescend. Là, tu as *chaud* et tu te mets à *transpirer*.",
+        "ja": "熱が下がり始めると設定も下がり、今度は*暑く*なって*汗*をかきます。"
+      },
+      "svg": "<circle class='p' data-s='0' data-d='0.4' cx='470' cy='700' r='150' fill='#f4a3a3' stroke='#1d1d1d' stroke-width='9' /><path class='d' data-s='0.3' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 410 670 Q 425 650 440 670 M 500 670 Q 515 650 530 670'/><path class='d' data-s='0.4' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 420 760 Q 470 790 520 760'/><path class='p' data-s='0.6' data-d='0.3' fill='#8ecae6' stroke='#1d1d1d' stroke-width='6' stroke-linejoin='round' d='M 330 600 Q 308 635 330 648 Q 352 635 330 600 Z'/><path class='p' data-s='0.75' data-d='0.3' fill='#8ecae6' stroke='#1d1d1d' stroke-width='6' stroke-linejoin='round' d='M 620 590 Q 598 625 620 638 Q 642 625 620 590 Z'/><path class='p' data-s='0.8999999999999999' data-d='0.3' fill='#8ecae6' stroke='#1d1d1d' stroke-width='6' stroke-linejoin='round' d='M 300 760 Q 278 795 300 808 Q 322 795 300 760 Z'/><path class='p' data-s='1.0499999999999998' data-d='0.3' fill='#8ecae6' stroke='#1d1d1d' stroke-width='6' stroke-linejoin='round' d='M 640 760 Q 618 795 640 808 Q 662 795 640 760 Z'/><path class='p' data-s='1.2' data-d='0.3' fill='#8ecae6' stroke='#1d1d1d' stroke-width='6' stroke-linejoin='round' d='M 470 520 Q 448 555 470 568 Q 492 555 470 520 Z'/><circle class='p' data-s='0.8' data-d='0.4' cx='820' cy='560' r='110' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9' /><path class='d' data-s='1.1' data-d='0.4' fill='none' stroke='#1d1d1d' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 738 608 L 764 592 M 726 544 L 756 549 M 759 487 L 778 510 M 820 465 L 820 495 M 881 487 L 862 510 M 914 544 L 884 549 M 902 608 L 876 592'/><path class='d' data-s='1.0' data-d='0.3' fill='none' stroke='#adb5bd' stroke-width='9' stroke-linecap='round' stroke-linejoin='round' d='M 820 560 L 862 525'/><circle class='p' data-s='1.0' data-d='0.1' cx='820' cy='560' r='16' fill='#adb5bd' stroke='#1d1d1d' stroke-width='5' /><path class='d' data-s='1.4' data-d='0.3' fill='none' stroke='#e63946' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' d='M 820 560 L 820 505'/><circle class='p' data-s='1.4' data-d='0.1' cx='820' cy='560' r='16' fill='#e63946' stroke='#1d1d1d' stroke-width='5' /><path class='d' data-s='1.6' data-d='0.4' fill='none' stroke='#e63946' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' d='M 820 700 L 820 880'/><path class='d' data-s='1.9' data-d='0.3' fill='none' stroke='#e63946' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' d='M 780 840 L 820 885 L 860 840'/><path class='p' data-s='0.5' data-d='0.4' fill='#3a86c8' stroke='#1d1d1d' stroke-width='9' stroke-linejoin='round' d='M 300 1030 Q 300 860 470 860 Q 640 860 640 1030 Z'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 1.6,
+          "t": {
+            "en": "NOW YOU SWEAT",
+            "es": "AHORA SUDAS",
+            "fr": "ET LÀ, ON TRANSPIRE",
+            "ja": "今度は汗"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "See a doctor fast if a *baby under 3 months* has a fever, or if any fever lasts *over 3 days*.",
+        "es": "Ve al médico pronto si un *bebé de menos de 3 meses* tiene fiebre, o si la fiebre dura *más de 3 días*.",
+        "fr": "Consulte vite si un *bébé de moins de 3 mois* a de la fièvre, ou si une fièvre dure *plus de 3 jours*.",
+        "ja": "*生後3か月未満の赤ちゃん*の発熱や、*3日以上*続く熱は早めに受診を。"
+      },
+      "svg": "<circle class='p' data-s='0' data-d='0.4' cx='320' cy='720' r='130' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='9' /><path class='d' data-s='0.3' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 300 595 Q 320 560 345 590'/><circle class='p' data-s='0.4' data-d='0.1' cx='275' cy='715' r='10' fill='#1d1d1d' stroke='none' stroke-width='0' /><circle class='p' data-s='0.4' data-d='0.1' cx='365' cy='715' r='10' fill='#1d1d1d' stroke='none' stroke-width='0' /><path class='d' data-s='0.5' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 295 775 Q 320 795 345 775'/><circle class='p' data-s='0.5' data-d='0.2' cx='250' cy='755' r='18' fill='#e63946' stroke='none' stroke-width='0' opacity='0.5'/><circle class='p' data-s='0.5' data-d='0.2' cx='390' cy='755' r='18' fill='#e63946' stroke='none' stroke-width='0' opacity='0.5'/><path class='p' data-s='0.6' data-d='0.4' fill='#ffd166' stroke='#1d1d1d' stroke-width='9' stroke-linejoin='round' d='M 170 1040 Q 170 880 320 870 Q 470 880 470 1040 Z'/><path class='p' data-s='1.0' data-d='0.4' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9' stroke-linejoin='round' d='M 620 600 L 960 600 L 960 960 L 620 960 Z'/><path class='p' data-s='1.2' data-d='0.3' fill='#e63946' stroke='#1d1d1d' stroke-width='9' stroke-linejoin='round' d='M 620 600 L 960 600 L 960 680 L 620 680 Z'/><path class='d' data-s='1.4' data-d='0.6' fill='none' stroke='#1d1d1d' stroke-width='9' stroke-linecap='round' stroke-linejoin='round' d='M 670 740 L 730 800 M 730 740 L 670 800 M 760 740 L 820 800 M 820 740 L 760 800 M 850 740 L 910 800 M 910 740 L 850 800'/>",
+      "texts": [
+        {
+          "x": 790,
+          "y": 1030,
+          "size": 60,
+          "color": "#1d1d1d",
+          "s": 2.0,
+          "t": {
+            "en": "3+ DAYS",
+            "es": "3+ DÍAS",
+            "fr": "3+ JOURS",
+            "ja": "3日以上"
+          }
+        },
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 2.0,
+          "t": {
+            "en": "SEE A DOCTOR",
+            "es": "VE AL MÉDICO",
+            "fr": "CONSULTE",
+            "ja": "受診を"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "A *stiff neck*, *confusion*, *trouble breathing* or a *rash that doesn't fade*? Call *emergency services*.",
+        "es": "¿*Rigidez de cuello*, *confusión*, *dificultad para respirar* o una *mancha que no desaparece*? Llama a *emergencias*.",
+        "fr": "*Nuque raide*, *confusion*, *difficulté à respirer* ou *taches qui ne s'effacent pas* ? Appelle les *urgences*.",
+        "ja": "*首のこわばり*、*意識の混乱*、*息苦しさ*、*押しても消えない発疹*があれば、すぐ*救急車*を。"
+      },
+      "svg": "<circle class='p' data-s='0' data-d='0.4' cx='330' cy='620' r='120' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='9'/><circle class='p' data-s='0.3' data-d='0.1' cx='290' cy='610' r='11' fill='#1d1d1d'/><circle class='p' data-s='0.3' data-d='0.1' cx='370' cy='610' r='11' fill='#1d1d1d'/><path class='d' data-s='0.4' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' d='M 290 680 Q 330 655 370 680'/><path class='p' data-s='0.5' data-d='0.4' fill='#3a86c8' stroke='#1d1d1d' stroke-width='9' d='M 170 1080 Q 170 760 330 760 Q 490 760 490 1080 Z'/><path class='d' data-s='0.8' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='14' stroke-linecap='round' d='M 210 960 Q 300 900 360 860'/><path class='p' data-s='1.0' data-d='0.3' fill='#e63946' stroke='#1d1d1d' stroke-width='6' d='M 400 830 L 360 880 L 395 880 L 370 930 L 440 865 L 405 865 L 430 830 Z'/><path class='p' data-s='1.1' data-d='0.4' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9' d='M 660 600 Q 660 570 690 570 L 850 570 Q 880 570 880 600 L 880 1000 Q 880 1030 850 1030 L 690 1030 Q 660 1030 660 1000 Z'/><path class='p' data-s='1.4' data-d='0.4' fill='#e63946' d='M 745 720 L 795 720 L 795 775 L 850 775 L 850 825 L 795 825 L 795 880 L 745 880 L 745 825 L 690 825 L 690 775 L 745 775 Z'/><path class='d' data-s='1.6' data-d='0.4' fill='none' stroke='#e63946' stroke-width='10' stroke-linecap='round' d='M 920 680 Q 950 730 920 780 M 960 650 Q 1000 730 960 810'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 88,
+          "color": "#e63946",
+          "s": 1.4,
+          "t": {
+            "en": "CALL EMERGENCY",
+            "es": "LLAMA A EMERGENCIAS",
+            "fr": "APPELLE LES URGENCES",
+            "ja": "すぐ救急車を"
+          }
+        }
+      ]
+    }
+  ]
+}

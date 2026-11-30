@@ -59,7 +59,7 @@ Covered by ep01-ep20: stroke, heart attack, leg cramps, knuckle cracking, hiccup
 - done: ep49-no-sleep - What really happens when you don't sleep for a night?
 - todo: Why do you get a cold sore? (HSV-1, triggers)
 - todo: Why do your eyes get puffy in the morning?
-- in progress: ep60-fever-chills - Why do you shiver when you have a fever?
+- done: ep60-fever-chills - Why do you shiver when you have a fever?
 - todo: Why do your teeth feel sensitive to cold? (dentin hypersensitivity)
 - done: ep45-neck-cracking - What really happens when you crack your neck/back?
 - todo: Why do you get a dry mouth when nervous?

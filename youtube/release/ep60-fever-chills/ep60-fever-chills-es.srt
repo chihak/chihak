@@ -1,0 +1,51 @@
+1
+00:00:00,250 --> 00:00:01,154
+Ardes de fiebre...
+
+2
+00:00:01,154 --> 00:00:02,810
+¿por qué estás temblando de frío?
+
+3
+00:00:03,510 --> 00:00:06,723
+Tu cerebro tiene un termostato: el hipotálamo.
+
+4
+00:00:06,723 --> 00:00:08,609
+Te mantiene cerca de 37 °C.
+
+5
+00:00:09,510 --> 00:00:15,761
+Al combatir una infección, tu sistema inmune le ordena subir la temperatura, por ejemplo a 39 °C.
+
+6
+00:00:16,460 --> 00:00:17,624
+Pero lo curioso...
+
+7
+00:00:17,624 --> 00:00:22,476
+tu cuerpo sigue a 37 °C, así que el cerebro cree que tienes demasiado frío.
+
+8
+00:00:23,180 --> 00:00:29,132
+Así que fabrica calor: los músculos tiemblan, se te pone la piel de gallina y los vasos se cierran: manos frías.
+
+9
+00:00:29,830 --> 00:00:32,336
+Cuando la fiebre baja, el ajuste desciende.
+
+10
+00:00:32,336 --> 00:00:34,609
+Ahora sientes calor y empiezas a sudar.
+
+11
+00:00:35,830 --> 00:00:41,483
+Ve al médico pronto si un bebé de menos de 3 meses tiene fiebre, o si la fiebre dura más de 3 días.
+
+12
+00:00:42,330 --> 00:00:47,204
+¿Rigidez de cuello, confusión, dificultad para respirar o una mancha que no desaparece?
+
+13
+00:00:47,204 --> 00:00:48,325
+Llama a emergencias.
