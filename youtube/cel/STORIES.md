@@ -70,7 +70,7 @@ Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C
 - [C] Roy Sullivan, struck by lightning seven times
 - [C] Henry Molaison (H.M.) and memory
 - [C] Randy Gardner's 11 days without sleep (1964)
-- [C] Leonid Rogozov removes his own appendix in Antarctica (1961)
+- [C] Leonid Rogozov removes his own appendix in Antarctica (1961) — in progress: h009-rogozov [C]
 - [C] Juliane Koepcke survives a 3 km fall into the rainforest (1971)
 - [C] Anna Bågenholm, cooled to 13.7 °C and revived (1999)
 - [C] Clive Wearing, the man with a seven-second memory
