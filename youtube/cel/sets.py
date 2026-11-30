@@ -63,6 +63,15 @@ PALETTES = {
     "gutwall": dict(wall="#1f6a64", wall_lit="#ffd8a0", floor="#173f4a", floor_lit="#e8a87a", sky="#d0f0e8", moon="#fff7e0", trim="#0f3a36", wood="#6a3a2a"),
     # clinic98: late-1990s paediatric clinic, sky-blue walls, lemon light, plum floor (h007)
     "clinic98": dict(wall="#78b4dc", wall_lit="#fff6c0", floor="#5a3a6a", floor_lit="#e8b890", sky="#e8f8ff", moon="#fff7e0", trim="#2a5a8a", wood="#8a4a2a"),
+    # h008 (John Snow, Broad Street 1854): smoggy ochre Soho, night Soho, terracotta study, green vestry,
+    # slate workhouse, amber brewery, periwinkle Hampstead parlour
+    "soho": dict(wall="#3f7a6a", wall_lit="#ffe08a", floor="#6a4a3e", floor_lit="#e8b070", sky="#e8c27a", moon="#fff1cf", trim="#24483e", wood="#7a3a24"),
+    "sohonight": dict(wall="#2a3a5e", wall_lit="#e8b86a", floor="#2a2a3e", floor_lit="#9a7a6a", sky="#141a32", moon="#fff1cf", trim="#161e3a", wood="#5a3424"),
+    "snowroom": dict(wall="#b8643a", wall_lit="#ffe0a0", floor="#3a2a4a", floor_lit="#d89a70", sky="#f0e4c0", moon="#fff7e0", trim="#6a2a1a", wood="#5a3020"),
+    "vestry": dict(wall="#355e3a", wall_lit="#f0e0a0", floor="#5a2a3a", floor_lit="#d89870", sky="#e0e8c8", moon="#fff7e0", trim="#1e3a1e", wood="#7a4a2a"),
+    "workhouse": dict(wall="#74789a", wall_lit="#ece6c4", floor="#46485a", floor_lit="#c8bea0", sky="#d8e0ec", moon="#fff7e0", trim="#36384e", wood="#6a4a3a"),
+    "brewery": dict(wall="#a8622a", wall_lit="#ffd890", floor="#4a2a1a", floor_lit="#e0a060", sky="#ffe8b8", moon="#fff7e0", trim="#5a2a10", wood="#8a4a20"),
+    "hampstead": dict(wall="#7f90d0", wall_lit="#fff0c8", floor="#6a3a5a", floor_lit="#f0b0a0", sky="#d8f0ff", moon="#fff7e0", trim="#46568e", wood="#8a4a3a"),
     "ward": dict(wall="#5e7f86", wall_lit="#e9dcae", floor="#3e5a63", floor_lit="#d6c38c", sky="#d7e6e0", moon="#fff7e0", trim="#36525a", wood="#8b5a3c"),
 }
 
@@ -1251,4 +1260,185 @@ def gum_pile(x, y, n, seed, plate="#e8eef4"):
         gx = x + (idx - (cnt - 1) / 2) * 90 + rr.uniform(-10, 10)
         gy = y - row * 62 + rr.uniform(-6, 6)
         out += gum_wad(gx, gy, 52, seed + 10 + k * 3)
+    return out
+
+
+# ---------------------------------------------------------------- props added for h008 (John Snow, Broad Street 1854)
+
+def water_pump(x, y, seed, h=700, handle=True, body="#2f4f5a", lit="#6a9aa0", cap="#e8b83a", water=False, loose_handle=False):
+    """Victorian cast-iron street pump. (x, y) = ground under its centre. Handle on the left, spout on the right.
+    handle=False draws only the bare pivot bolt; loose_handle=True lays the removed handle on the ground."""
+    top = y - h
+    out = blob(rect_pts(x - 120, y - 70, 240, 76, 1), "#9a8a7a", 5, seed)                        # stone plinth
+    out += ticks(x - 110, y - 64, x + 110, y - 4, 8, seed + 1, 14, 2.0, INK, opacity=0.4)
+    col = [(x - 72, y - 66), (x + 72, y - 66), (x + 52, top + 150), (x - 52, top + 150)]
+    out += blob(col, body, 6, seed + 2)
+    out += poly([(x + 10, y - 66), (x + 72, y - 66), (x + 52, top + 150), (x + 8, top + 150)], lit, seed + 3, opacity=0.55)
+    for k in (-1, 0, 1):
+        out += ink([(x + k * 34, y - 90), (x + k * 26, top + 175)], 3, seed + 4 + k, INK, opacity=0.45)
+    for yy in (y - 120, top + 190):
+        out += blob(rect_pts(x - 82, yy - 14, 164, 28, 1), body, 4, seed + 8 + int(yy) % 7)
+    out += blob(ellipse_pts(x, top + 140, 100, 60, 14, seed + 10), body, 5, seed + 11)        # dome cap
+    out += blob(ellipse_pts(x, top + 104, 70, 36, 12, seed + 12), cap, 4, seed + 13)
+    out += blob(ellipse_pts(x, top + 64, 26, 26, 10, seed + 14), cap, 4, seed + 15)            # finial
+    out += glint(x + 30, top + 120, 16)
+    # spout (right), bent down
+    sy = y - h * 0.42
+    out += blob([(x + 50, sy - 30), (x + 190, sy - 20), (x + 220, sy + 10), (x + 205, sy + 50), (x + 170, sy + 46),
+                 (x + 170, sy + 18), (x + 50, sy + 20)], body, 5, seed + 16)
+    if water:
+        out += blob([(x + 172, sy + 50), (x + 204, sy + 50), (x + 214, y - 80), (x + 164, y - 80)], "#8fd0ec", 3, seed + 17, opacity=0.85)
+        out += blob(ellipse_pts(x + 190, y - 70, 60, 16, 10, seed + 18), "#8fd0ec", 3, seed + 19, opacity=0.85)
+    # pivot + handle (left)
+    px, py = x - 60, top + 230
+    if handle:
+        hpts = [(px, py), (px - 90, py - 50), (px - 190, py - 60), (px - 270, py - 20)]
+        out += ink(hpts, 30, seed + 20, INK, taper=False, wobble=0.3)
+        out += ink(hpts, 20, seed + 21, body, taper=False, wobble=0.3)
+        out += blob(ellipse_pts(px - 280, py - 16, 30, 30, 10, seed + 22), cap, 4, seed + 23)
+    out += blob(ellipse_pts(px, py, 22, 22, 10, seed + 24), "#c8ccd6", 4, seed + 25)
+    if loose_handle:
+        hp = [(x - 340, y + 40), (x - 260, y + 10), (x - 160, y + 20), (x - 70, y + 50)]
+        out += ink(hp, 30, seed + 26, INK, taper=False, wobble=0.3) + ink(hp, 20, seed + 27, body, taper=False, wobble=0.3)
+        out += blob(ellipse_pts(x - 350, y + 44, 30, 30, 10, seed + 28), cap, 4, seed + 29)
+    return out
+
+
+MAP_PUMP = (0.08, 0.48)   # pump position on dot_map as a fraction of (w, h) from the top-left corner
+
+
+def dot_map(x, y, w, seed, n=70, ring=False, paper="#f2e6c8", bar="#1d1a22", pump_col="#d42a3a"):
+    """Snow-style death map: a paper street plan, black bars clustered on the Broad Street pump (red dot).
+    (x, y) = top centre of the sheet. ring=True circles the cluster in red."""
+    h = w * 1.1
+    x0 = x - w / 2
+    out = blob(rect_pts(x0 + 14, y + 14, w, h, 2), "#000000", 0, seed, line=False, opacity=0.2)
+    out += blob(rect_pts(x0, y, w, h, 2), paper, 6, seed + 1)
+    r = rng(seed + 2)
+    streets = []
+    for k in range(5):                                       # tilted "horizontal" streets
+        yy = y + h * (0.14 + 0.18 * k) + r.uniform(-12, 12)
+        streets.append(((x0 + 20, yy - 30), (x0 + w - 20, yy + 30)))
+    for k in range(5):                                       # "vertical" streets
+        xx = x0 + w * (0.12 + 0.19 * k) + r.uniform(-12, 12)
+        streets.append(((xx + 30, y + 20), (xx - 30, y + h - 20)))
+    for (a, b) in streets:
+        out += ink([a, b], 5, seed + 10 + int(a[0] + a[1]) % 97, "#8a7a5a", taper=False, opacity=0.8)
+    px, py = x0 + w * (0.5 + MAP_PUMP[0]), y + h * MAP_PUMP[1]
+    for k in range(n):
+        d = abs(r.gauss(0, w * 0.13)) + w * 0.02
+        a = r.uniform(0, 2 * math.pi)
+        bx, by = px + math.cos(a) * d, py + math.sin(a) * d * 0.9
+        if x0 + 30 < bx < x0 + w - 40 and y + 30 < by < y + h - 30:
+            out += blob(rect_pts(bx - w * 0.018, by - w * 0.007, w * 0.036, w * 0.014, 1), bar, 0, seed + 100 + k, line=False)
+    out += blob(ellipse_pts(px, py, w * 0.03, w * 0.03, 10, seed + 3), pump_col, 3, seed + 4)
+    if ring:
+        pts = [(px + math.cos(a) * w * 0.24, py + math.sin(a) * w * 0.22) for a in [k * 0.4 for k in range(17)]]
+        out += ink(pts, 9, seed + 5, pump_col, taper=True)
+    return out
+
+
+def map_pump_xy(x, y, w):
+    """Where dot_map(x, y, w) draws the pump dot."""
+    return (x - w / 2 + w * (0.5 + MAP_PUMP[0]), y + w * 1.1 * MAP_PUMP[1])
+
+
+def beer_barrel(x, y, r, seed, wood="#a0602a", dark="#6a3a18", hoop="#3a3a44"):
+    """Upright wooden barrel; (x, y) = ground under its centre, r = half width."""
+    h = r * 2.5
+    pts = [(x - r * 0.82, y), (x - r, y - h * 0.5), (x - r * 0.82, y - h), (x + r * 0.82, y - h), (x + r, y - h * 0.5), (x + r * 0.82, y)]
+    out = blob(pts, wood, 5, seed)
+    out += poly([(x + r * 0.2, y), (x + r * 0.82, y), (x + r, y - h * 0.5), (x + r * 0.82, y - h), (x + r * 0.3, y - h)], dark, seed + 1, opacity=0.45)
+    for k in (-0.5, 0.0, 0.5):
+        out += ink([(x + k * r * 0.9, y - 6), (x + k * r * 1.1, y - h * 0.5), (x + k * r * 0.9, y - h + 6)], 2.5, seed + 2 + int(k * 4), INK, opacity=0.4)
+    for f in (0.14, 0.86):
+        yy = y - h * f
+        ww = r * (0.86 + 0.12 * math.sin(math.pi * f))
+        out += ink([(x - ww, yy), (x, yy + 10), (x + ww, yy)], 14, seed + 10 + int(f * 10), hoop, taper=False)
+    out += blob(ellipse_pts(x, y - h, r * 0.82, r * 0.18, 12, seed + 20), dark, 4, seed + 21)
+    out += glint(x - r * 0.5, y - h * 0.7, r * 0.12)
+    return out
+
+
+def tankard(x, y, s, seed, body="#c8ccd6", beer="#e8a030", foam="#fff8e0"):
+    """Pewter beer tankard with foam; (x, y) = base centre."""
+    w, h = 70 * s, 130 * s
+    out = ink([(x + w * 0.9, y - h * 0.8), (x + w * 1.5, y - h * 0.65), (x + w * 1.5, y - h * 0.3), (x + w * 0.9, y - h * 0.2)], 16 * s, seed, INK, taper=False)
+    out += blob(rect_pts(x - w, y - h, 2 * w, h, 1), body, 5, seed + 1)
+    out += blob(rect_pts(x - w * 0.86, y - h * 0.9, w * 1.72, h * 0.3, 1), beer, 0, seed + 2, line=False, opacity=0.5)
+    out += blob([(x - w * 1.1, y - h), (x - w * 0.6, y - h - 34 * s), (x, y - h - 22 * s), (x + w * 0.6, y - h - 40 * s), (x + w * 1.1, y - h)], foam, 4, seed + 3)
+    out += glint(x - w * 0.5, y - h * 0.6, 12 * s)
+    return out
+
+
+def miasma(x, y, r, seed, color="#9ac84a", swirl="#5a8a2a"):
+    """A drifting cloud of 'bad air': translucent green lumpy cloud with swirl strokes."""
+    out = blob(ellipse_pts(x, y, r * 1.3, r * 0.75, 16, seed, lump=0.25), color, 4, seed + 1, opacity=0.6, wobble=2.0)
+    for k in range(3):
+        a0 = k * 2.1
+        pts = [(x + math.cos(a0 + j * 0.5) * r * (0.2 + j * 0.08), y + math.sin(a0 + j * 0.5) * r * (0.15 + j * 0.05)) for j in range(9)]
+        out += ink(pts, 6, seed + 3 + k, swirl, opacity=0.8)
+    return out
+
+
+def deaths_chart(x, y, w, seed, marker=True, paper="#f2e6c8", bar="#1d1a22", mark="#d42a3a"):
+    """Bar chart of new fatal cases per day, shaped like Snow's own table (28 Aug - 14 Sep 1854): a spike on 1 Sept,
+    already falling well before the handle came off on 8 Sept (marker). No numbers are printed. (x, y) = top centre."""
+    vals = [1, 1, 8, 56, 143, 116, 54, 46, 36, 20, 28, 12, 11, 5, 5, 1, 3, 0]   # Aug 28 .. Sep 14
+    h = w * 0.8
+    x0 = x - w / 2
+    out = blob(rect_pts(x0 + 14, y + 14, w, h, 2), "#000000", 0, seed, line=False, opacity=0.2)
+    out += blob(rect_pts(x0, y, w, h, 2), paper, 6, seed + 1)
+    bx0, by0 = x0 + w * 0.1, y + h * 0.86
+    out += ink([(bx0, y + h * 0.08), (bx0, by0), (x0 + w * 0.94, by0)], 6, seed + 2, INK, taper=False)
+    step = w * 0.82 / len(vals)
+    for i, v in enumerate(vals):
+        bh = (h * 0.72) * v / 143
+        if bh > 1:
+            out += blob(rect_pts(bx0 + i * step + step * 0.15, by0 - bh, step * 0.7, bh, 1), bar, 2, seed + 10 + i)
+    if marker:
+        mx = bx0 + 11 * step + step * 0.5          # 8 September
+        out += ink([(mx, by0 - h * 0.55), (mx, by0 - h * 0.12)], 8, seed + 40, mark)
+        out += blob([(mx - 22, by0 - h * 0.16), (mx + 22, by0 - h * 0.16), (mx, by0 - h * 0.08)], mark, 3, seed + 41)
+        out += blob(ellipse_pts(mx, by0 - h * 0.6, 26, 26, 10, seed + 42), mark, 4, seed + 43)
+    return out
+
+
+def well_diagram(x, y, w, seed, leak=True, paper="#f2e6c8"):
+    """Cut-away of the Broad Street well: the pump at street level, a brick-lined shaft down to the water, and a house
+    cesspool beside it leaking towards the well (brown drips + arrows). (x, y) = top centre of the sheet."""
+    h = w * 1.15
+    x0 = x - w / 2
+    out = blob(rect_pts(x0 + 14, y + 14, w, h, 2), "#000000", 0, seed, line=False, opacity=0.2)
+    out += blob(rect_pts(x0, y, w, h, 2), paper, 6, seed + 1)
+    gy = y + h * 0.3                                                                 # street level
+    out += blob(rect_pts(x0 + 20, gy, w - 40, h * 0.66, 1), "#b8885a", 3, seed + 2)   # soil
+    out += dots(x0 + 30, gy + 20, x0 + w - 30, y + h - 30, 60, seed + 3, 4, "#7a5a3a", 0.7)
+    out += ink([(x0 + 20, gy), (x0 + w - 20, gy)], 7, seed + 4, INK, taper=False)
+    # house front (left) with its basement
+    out += blob(rect_pts(x0 + 40, y + h * 0.06, w * 0.34, h * 0.24, 1), "#8a5a4a", 4, seed + 5)
+    out += blob(rect_pts(x0 + 70, y + h * 0.12, w * 0.08, h * 0.08, 1), "#ffd88a", 3, seed + 6)
+    out += blob(rect_pts(x0 + 70 + w * 0.14, y + h * 0.12, w * 0.08, h * 0.08, 1), "#ffd88a", 3, seed + 7)
+    # cesspool
+    cx_, cy_ = x0 + w * 0.26, gy + h * 0.2
+    out += blob(rect_pts(cx_ - w * 0.12, cy_ - h * 0.08, w * 0.24, h * 0.2, 1), "#6a5a2a", 5, seed + 8)
+    out += blob(rect_pts(cx_ - w * 0.1, cy_ + h * 0.02, w * 0.2, h * 0.08, 1), "#7a6a1e", 0, seed + 9, line=False)
+    # well shaft (right)
+    sx = x0 + w * 0.66
+    for side in (-1, 1):
+        bx = sx + side * w * 0.1
+        out += blob(rect_pts(bx - w * 0.03, gy, w * 0.06, h * 0.6, 1), "#a8402a", 4, seed + 10 + side)
+        out += dash_rows(bx - w * 0.03, gy + 10, bx + w * 0.03, gy + h * 0.6, 12, seed + 12 + side, 14, 10, 2.4, "#f2e6c8", 0.7)
+    out += blob(rect_pts(sx - w * 0.07, gy + h * 0.42, w * 0.14, h * 0.18, 1), "#6ab8e0", 3, seed + 14)
+    out += ink([(sx, gy - 4), (sx, gy + h * 0.5)], 6, seed + 15, "#3a3a44", taper=False)             # pump pipe
+    out += water_pump(sx, gy, seed + 16, h=h * 0.2, handle=True)
+    if leak:
+        for k in range(4):
+            t0 = k / 3.0
+            px = cx_ + w * 0.12 + t0 * (sx - w * 0.13 - cx_ - w * 0.12)
+            py = cy_ + h * 0.04 + t0 * h * 0.22
+            out += blob([(px, py - 14), (px + 10, py + 4), (px, py + 12), (px - 10, py + 4)], "#5a4a1a", 2.5, seed + 20 + k)
+        out += ink([(cx_ + w * 0.14, cy_ - h * 0.02), (sx - w * 0.16, cy_ + h * 0.2)], 7, seed + 30, "#d42a3a")
+        ax, ay = sx - w * 0.16, cy_ + h * 0.2
+        out += blob([(ax + 8, ay + 8), (ax - 34, ay - 4), (ax - 10, ay - 30)], "#d42a3a", 2, seed + 31)
     return out

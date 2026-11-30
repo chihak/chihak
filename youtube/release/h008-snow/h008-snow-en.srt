@@ -1,0 +1,64 @@
+1
+00:00:00,250 --> 00:00:07,994
+Soho, 1854. Cholera kills over five hundred people in ten days, and one doctor blames a water pump.
+
+2
+00:00:08,114 --> 00:00:11,015
+Everyone else blames miasma: poisonous bad air.
+
+3
+00:00:11,135 --> 00:00:13,269
+But Doctor John Snow suspects the water.
+
+4
+00:00:13,389 --> 00:00:15,309
+So he collects the addresses of the dead.
+
+5
+00:00:15,429 --> 00:00:17,882
+The deaths cluster around one pump on Broad Street.
+
+6
+00:00:18,002 --> 00:00:19,645
+Then come the strange exceptions.
+
+7
+00:00:19,765 --> 00:00:25,290
+A nearby workhouse has its own well. Of five hundred and thirty-five people, only five die.
+
+8
+00:00:25,410 --> 00:00:28,674
+Brewery workers drink beer or their own well water. None die.
+
+9
+00:00:28,794 --> 00:00:32,783
+And a widow miles away dies. She had Broad Street water carried to her.
+
+10
+00:00:32,903 --> 00:00:36,381
+On September seventh, Snow takes his evidence to the parish board.
+
+11
+00:00:36,501 --> 00:00:38,506
+The next day, the pump handle comes off.
+
+12
+00:00:38,626 --> 00:00:41,549
+The twist? Deaths were already falling. Snow admitted it.
+
+13
+00:00:41,669 --> 00:00:44,378
+And an official inquiry rejected his water theory.
+
+14
+00:00:44,498 --> 00:00:50,727
+A local curate later traced the likely source: a sick baby's nappy water, tipped into a cesspool by the well.
+
+15
+00:00:50,847 --> 00:00:55,477
+Snow died in 1858, before most doctors believed him.
+
+16
+00:00:55,597 --> 00:00:58,967
+His lesson stuck: to stop a disease, first find where it lives.
+
