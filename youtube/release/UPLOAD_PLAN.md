@@ -4184,5 +4184,24 @@ Educational only — not medical advice. If you have symptoms, see a healthcare 
 - Custom thumbnail: `h009-rogozov/h009-rogozov-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
 - Playlist: **Strange Medical Cases** (create it if missing; also add to **All Sketch Clinic Shorts**)
 
+### h010-holdpee — English
+- File: `h010-holdpee/h010-holdpee-en.mp4`
+- Video language: English
+- Subtitles file: `h010-holdpee/h010-holdpee-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `What Happens If You Hold Your Pee Too Long? #Shorts`
+- Description:
+```
+In 1601 the astronomer Tycho Brahe held his urine through a banquet in Prague rather than leave the table, could barely pee afterwards, and died eleven days later. The "burst bladder" is legend; urinary retention leading to kidney failure is the likely story, and here is what holding it really does to your bladder.
+
+Sources: Kepler's account of Tycho's illness, via LiveScience (https://www.livescience.com/24835-astronomer-tycho-brahe-death.html) and Scientific American (https://www.scientificamerican.com/blog/cocktail-party-physics/cold-case-files-tycho-brahe-not-poisoned-after-all/) · 2010 exhumation mercury results, AP/Phys.org (https://phys.org/news/2010-11-danish-astronomer.pdf) · Wyner LM. Urologic demise of astronomer Tycho Brahe: a cosmic case of urinary retention. Urology 2015 (PMID 26548950) · NIDDK, Urinary Retention (https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes) · Healthdirect, Urinary retention (https://www.healthdirect.gov.au/urinary-retention) · Indiana University Human Physiology, Micturition (https://iu.pressbooks.pub/humanphys/chapter/micturition/)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#bladder #health #tychobrahe #medicalhistory #shorts
+```
+- Tags: `holding your pee, hold urine too long, bladder, urinary retention, Tycho Brahe, Tycho Brahe death, why does my body do that, medical history, animated health, sketch clinic`
+- Custom thumbnail: `h010-holdpee/h010-holdpee-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Why Does My Body Do That?** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).

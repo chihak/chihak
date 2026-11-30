@@ -76,6 +76,10 @@ PALETTES = {
     "polarhut": dict(wall="#2f5a8a", wall_lit="#ffd890", floor="#5a3a2a", floor_lit="#e8b070", sky="#16224e", moon="#eaf4ff", trim="#1c3458", wood="#8a5a34"),
     "polarop": dict(wall="#3a8080", wall_lit="#fff4c8", floor="#3a3044", floor_lit="#d8b080", sky="#142040", moon="#eaf4ff", trim="#1f4a4a", wood="#6a4a3a"),
     "polar": dict(wall="#9ab4dc", wall_lit="#ffffff", floor="#d6e4f4", floor_lit="#ffffff", sky="#4a5a9a", moon="#f0f4ff", trim="#6a7eb4", wood="#6a3a2a"),
+    "banquet": dict(wall="#7a1f3a", wall_lit="#ffcf6a", floor="#3a2a5a", floor_lit="#e8a85a", sky="#1a1840", moon="#fff1cf", trim="#4a0f22", wood="#6a3a1e"),
+    "bedchamber": dict(wall="#2a5a5e", wall_lit="#f4d08a", floor="#4a2a3a", floor_lit="#c89070", sky="#121a3a", moon="#f4f0dc", trim="#163a3e", wood="#5a3020"),
+    "crypt": dict(wall="#5a5470", wall_lit="#c8f0e8", floor="#33304a", floor_lit="#a8d0c8", sky="#d8e4f0", moon="#f6ffe8", trim="#2a2640", wood="#5a4a3a"),
+    "clinic10": dict(wall="#f08a5a", wall_lit="#fff4d0", floor="#3a6a8a", floor_lit="#a8e0e0", sky="#e8f8ff", moon="#fff7e0", trim="#a84a2a", wood="#8a5a3a"),
     "ward": dict(wall="#5e7f86", wall_lit="#e9dcae", floor="#3e5a63", floor_lit="#d6c38c", sky="#d7e6e0", moon="#fff7e0", trim="#36525a", wood="#8b5a3c"),
 }
 
@@ -1609,4 +1613,168 @@ def kidney_dish(x, y, w, seed, metal="#c9d2d6"):
     out = blob(pts, metal, 5, seed)
     out += poly([(x + w * 0.05, y - w * 0.1), (x + w * 0.45, y - w * 0.04), (x + w * 0.3, y + w * 0.12)], "#8a969c", seed + 1, opacity=0.5)
     out += glint(x - w * 0.25, y - w * 0.08, w * 0.05)
+    return out
+
+
+# ---------------------------------------------------------------- h010 (Tycho Brahe / holding your pee)
+
+def goblet(x, y, s, seed, metal="#e8b83a", wine="#8a1a3a"):
+    """Gilded Renaissance goblet; (x, y) = base centre."""
+    out = blob([(x - 46 * s, y), (x + 46 * s, y), (x + 30 * s, y - 16 * s), (x - 30 * s, y - 16 * s)], metal, 4, seed)
+    out += blob(rect_pts(x - 9 * s, y - 80 * s, 18 * s, 66 * s, 1), metal, 4, seed + 1)
+    out += blob(ellipse_pts(x, y - 52 * s, 18 * s, 12 * s, 8, seed + 2), metal, 3, seed + 3)
+    cup = [(x - 58 * s, y - 170 * s), (x + 58 * s, y - 170 * s), (x + 44 * s, y - 108 * s), (x, y - 80 * s), (x - 44 * s, y - 108 * s)]
+    out += blob(cup, metal, 5, seed + 4)
+    out += blob(ellipse_pts(x, y - 168 * s, 52 * s, 10 * s, 10, seed + 5), wine, 3, seed + 6)
+    out += poly([(x + 10 * s, y - 166 * s), (x + 56 * s, y - 168 * s), (x + 42 * s, y - 108 * s), (x + 4 * s, y - 86 * s)], "#a87a1e", seed + 7, opacity=0.5)
+    out += glint(x - 30 * s, y - 140 * s, 12 * s)
+    return out
+
+
+def roast(x, y, s, seed, meat="#b8602a", platter="#d8dce4"):
+    """Roast bird on a pewter platter, with grapes; (x, y) = platter centre."""
+    out = blob(ellipse_pts(x, y, 190 * s, 46 * s, 16, seed), platter, 5, seed + 1)
+    out += blob(ellipse_pts(x, y - 50 * s, 120 * s, 76 * s, 14, seed + 2, 0.1), meat, 5, seed + 3)
+    out += poly([(x + 10 * s, y - 120 * s), (x + 118 * s, y - 60 * s), (x + 80 * s, y - 2 * s), (x + 10 * s, y + 6 * s)], "#7a3a18", seed + 4, opacity=0.5)
+    for side in (-1, 1):
+        out += blob([(x + side * 90 * s, y - 70 * s), (x + side * 160 * s, y - 110 * s), (x + side * 176 * s, y - 92 * s), (x + side * 110 * s, y - 40 * s)],
+                    meat, 4, seed + 5 + side)
+        out += blob(ellipse_pts(x + side * 176 * s, y - 104 * s, 16 * s, 16 * s, 8, seed + 8 + side), "#f6efdc", 3, seed + 9 + side)
+    out += glint(x - 50 * s, y - 90 * s, 16 * s)
+    for k in range(7):
+        gx, gy = x - 150 * s + (k % 4) * 22 * s, y - 12 * s - (k // 4) * 20 * s
+        out += blob(ellipse_pts(gx, gy, 13 * s, 13 * s, 8, seed + 20 + k), "#6a2a7a", 2.5, seed + 30 + k)
+    return out
+
+
+def banquet_table(x, y, w, p, seed, cloth="#f4ecd8", runner="#b8283a", drop=220):
+    """Long candle-lit banquet table with a white cloth, a red runner, food and goblets; (x, y) = top-left of the cloth.
+    drop = how far the cloth hangs down (long enough to hide the legs of actors standing behind it)."""
+    d = drop
+    out = blob([(x, y), (x + w, y - 8), (x + w + 30, y + d), (x - 30, y + d + 8)], cloth, 6, seed)
+    out += poly([(x + w * 0.55, y - 6), (x + w, y - 8), (x + w + 30, y + d), (x + w * 0.6, y + d + 4)], "#d8ccb0", seed + 1, opacity=0.6)
+    for k in range(7):
+        xx = x + 20 + k * (w - 40) / 6
+        out += ink([(xx, y + 60), (xx - 6, y + d)], 3, seed + 2 + k, INK, opacity=0.35)
+    out += blob([(x + w * 0.3, y - 4), (x + w * 0.45, y - 6), (x + w * 0.47, y + d + 6), (x + w * 0.28, y + d + 6)], runner, 4, seed + 10)
+    out += roast(x + w * 0.5, y - 10, 0.75, seed + 20)
+    out += goblet(x + w * 0.14, y - 6, 0.8, seed + 40)
+    out += goblet(x + w * 0.86, y - 8, 0.8, seed + 50)
+    out += candle(x + w * 0.28, y - 4, seed + 60) + candle(x + w * 0.72, y - 6, seed + 61)
+    return out
+
+
+def chamber_pot(x, y, s, seed, body="#eef2f4", rim="#2b5aa8"):
+    """Glazed chamber pot with a blue rim; (x, y) = base centre."""
+    out = ink([(x + 92 * s, y - 120 * s), (x + 150 * s, y - 110 * s), (x + 150 * s, y - 60 * s), (x + 88 * s, y - 50 * s)], 16 * s, seed, INK, taper=False)
+    out += blob([(x - 110 * s, y - 130 * s), (x + 110 * s, y - 130 * s), (x + 96 * s, y - 20 * s), (x + 60 * s, y), (x - 60 * s, y), (x - 96 * s, y - 20 * s)],
+                body, 5, seed + 1)
+    out += blob(ellipse_pts(x, y - 132 * s, 120 * s, 20 * s, 14, seed + 2), rim, 4, seed + 3)
+    out += dash_rows(x - 80 * s, y - 100 * s, x + 80 * s, y - 40 * s, 1, seed + 4, 14 * s, 10 * s, 4 * s, rim, 0.8)
+    out += poly([(x + 20 * s, y - 128 * s), (x + 110 * s, y - 130 * s), (x + 96 * s, y - 20 * s), (x + 50 * s, y)], "#b8c4cc", seed + 5, opacity=0.5)
+    out += glint(x - 60 * s, y - 90 * s, 14 * s)
+    return out
+
+
+def celestial_globe(x, y, r, seed, sphere="#2b3f8f", ring="#e8b83a"):
+    """Brass armillary-style star globe on a stand; (x, y) = sphere centre."""
+    out = blob(rect_pts(x - 14, y + r, 28, r * 0.7, 1), "#8a5a2a", 4, seed)
+    out += blob(ellipse_pts(x, y + r * 1.72, r * 0.6, r * 0.14, 12, seed + 1), "#6a3a1e", 4, seed + 2)
+    out += blob(ellipse_pts(x, y, r, r, 18, seed + 3), sphere, 5, seed + 4)
+    out += poly([(x + r * 0.1, y - r), (x + r, y - r * 0.1), (x + r * 0.6, y + r * 0.8), (x, y + r)], "#1a2a66", seed + 5, opacity=0.6)
+    rr = rng(seed + 6)
+    for k in range(9):
+        a, d = rr.uniform(0, 6.28), rr.uniform(0.1, 0.8) * r
+        out += glint(x + math.cos(a) * d, y + math.sin(a) * d * 0.9, 7 + rr.random() * 6, "#fff6c8")
+    out += ink([(x - r * 1.15, y + r * 0.3), (x, y + r * 0.55), (x + r * 1.15, y - r * 0.3)], 9, seed + 7, ring, taper=False)
+    out += ink([(x - r * 0.25, y - r * 1.12), (x + r * 0.2, y), (x + r * 0.25, y + r * 1.12)], 9, seed + 8, ring, taper=False)
+    out += glint(x - r * 0.45, y - r * 0.45, r * 0.12)
+    return out
+
+
+def bladder_diagram(x, y, r, seed, fill=0.5, sensors=False, swollen=False, blocked=False, kidneys=False, paper=True,
+                    urine="#f2d24a", wall="#f2a0a8"):
+    """Textbook bladder: a balloon-like sac with the two ureters coming in from the top and the urethra out the bottom.
+    fill 0..1 = urine level; swollen = over-stretched (bigger, thinner wall, strain ticks); sensors = little blue stretch
+    sensors in the wall with signal arrows up to the top edge; blocked = a red X at the outlet; kidneys = two kidneys
+    drawn at the top ends of the ureters."""
+    out = ""
+    if paper:
+        out += blob([(x - r * 1.7, y - r * 1.75), (x + r * 1.7, y - r * 1.8), (x + r * 1.74, y + r * 1.6), (x - r * 1.7, y + r * 1.65)], "#f4ead2", 5, seed)
+        out += ticks(x - r * 1.6, y - r * 1.6, x + r * 1.6, y + r * 1.5, 22, seed + 1, 18, 2.0, INK, angle=0.4, opacity=0.16)
+    k = 1.25 if swollen else 1.0
+    if kidneys:
+        for side in (-1, 1):
+            kx, ky = x + side * r * 1.05, y - r * 1.35
+            out += blob(ellipse_pts(kx, ky, r * 0.28, r * 0.4, 14, seed + 2 + side, 0.05), "#b8505a", 4, seed + 3 + side)
+            out += glint(kx - r * 0.08, ky - r * 0.15, r * 0.06)
+    for side in (-1, 1):
+        out += ink([(x + side * r * 1.0, y - r * 1.1), (x + side * r * 0.85, y - r * 0.6), (x + side * r * 0.55 * k, y - r * 0.25)], r * 0.09, seed + 6 + side,
+                   "#e98a8a", taper=False)
+    sac = [(x - r * 0.75 * k, y - r * 0.35 * k), (x - r * 0.4 * k, y - r * 0.8 * k), (x, y - r * 0.88 * k), (x + r * 0.4 * k, y - r * 0.8 * k),
+           (x + r * 0.75 * k, y - r * 0.35 * k), (x + r * 0.7 * k, y + r * 0.3 * k), (x + r * 0.3, y + r * 0.72), (x - r * 0.3, y + r * 0.72),
+           (x - r * 0.7 * k, y + r * 0.3 * k)]
+    out += blob(sac, wall, 8 if not swollen else 5, seed + 10)
+    inner = [(px + (x - px) * 0.12, py + (y - py) * 0.12) for px, py in sac]
+    out += blob(inner, "#fff0e8", 0, seed + 11, line=False)
+    if fill > 0:
+        top = y + r * 0.64 - fill * r * 1.38 * k
+        lvl = [(px, max(py, top)) for px, py in inner]
+        out += blob(lvl, urine, 0, seed + 12, line=False, opacity=0.95)
+        out += ink([(x - r * 0.68 * k, top), (x, top + 4), (x + r * 0.68 * k, top)], 3, seed + 13, "#c8a020", taper=False, opacity=0.7)
+    if swollen:
+        for a in range(8):
+            ang = a / 8 * 6.28
+            px, py = x + math.cos(ang) * r * 0.86 * k, y + math.sin(ang) * r * 0.62 * k
+            out += ink([(px, py), (px + math.cos(ang) * r * 0.16, py + math.sin(ang) * r * 0.16)], 5, seed + 20 + a, "#d42a3a", taper=False)
+    # urethra out the bottom
+    out += ink([(x, y + r * 0.72), (x, y + r * 1.3)], r * 0.1, seed + 30, "#e98a8a", taper=False)
+    if blocked:
+        bx, by = x, y + r * 0.95
+        out += ink([(bx - r * 0.22, by - r * 0.18), (bx + r * 0.22, by + r * 0.18)], r * 0.08, seed + 31, "#d42a3a", taper=False)
+        out += ink([(bx + r * 0.22, by - r * 0.18), (bx - r * 0.22, by + r * 0.18)], r * 0.08, seed + 32, "#d42a3a", taper=False)
+    if sensors:
+        for i, (sx, sy) in enumerate(((-0.62, -0.1), (0.62, -0.1), (-0.35, -0.6), (0.35, -0.6))):
+            px, py = x + sx * r * k, y + sy * r * k
+            out += blob(ellipse_pts(px, py, r * 0.08, r * 0.08, 8, seed + 40 + i), "#3a8ad8", 3, seed + 44 + i)
+        out += ink([(x + r * 0.9, y - r * 0.4), (x + r * 1.25, y - r * 1.0), (x + r * 1.3, y - r * 1.45)], r * 0.06, seed + 50, "#3a8ad8", taper=False)
+        out += ink([(x + r * 1.18, y - r * 1.3), (x + r * 1.3, y - r * 1.48), (x + r * 1.42, y - r * 1.3)], r * 0.06, seed + 51, "#3a8ad8", taper=False)
+    out += glint(x - r * 0.35, y - r * 0.5 * k, r * 0.08)
+    return out
+
+
+def hair_vial(x, y, seed, h=280, liquid="#c8e8f0", strand="#d8b08a"):
+    """Test tube in a little stand holding a strand of beard hair; (x, y) = tube base."""
+    out = blob(rect_pts(x - 70, y - 40, 140, 50, 1), "#6a4a3a", 4, seed)
+    out += blob([(x - 30, y - h), (x + 30, y - h), (x + 30, y - 30), (x, y - 6), (x - 30, y - 30)], "#e8f4f8", 4, seed + 1, opacity=0.9)
+    out += blob([(x - 26, y - h * 0.45), (x + 26, y - h * 0.45), (x + 26, y - 32), (x, y - 12), (x - 26, y - 32)], liquid, 0, seed + 2, line=False)
+    out += ink([(x - 6, y - h * 0.8), (x + 8, y - h * 0.6), (x - 4, y - h * 0.4), (x + 6, y - h * 0.2)], 4, seed + 3, strand)
+    out += glint(x - 14, y - h * 0.7, 10)
+    return out
+
+
+def coffin_lid(x, y, w, seed, wood="#7a5238", lit="#a87a58"):
+    """An old, plain coffin box seen at a slant, lid slid half aside (closed inside; nothing shown); (x, y) = top-left."""
+    h = w * 0.34
+    out = blob([(x, y + h * 0.3), (x + w, y), (x + w * 1.04, y + h), (x + w * 0.04, y + h * 1.3)], wood, 5, seed)
+    out += poly([(x + w * 0.5, y + h * 0.15), (x + w, y), (x + w * 1.04, y + h), (x + w * 0.54, y + h * 1.15)], "#5a3a28", seed + 1, opacity=0.6)
+    out += blob([(x + w * 0.25, y - h * 0.35), (x + w * 1.05, y - h * 0.6), (x + w * 1.1, y - h * 0.3), (x + w * 0.3, y - h * 0.05)], lit, 5, seed + 2)
+    out += ticks(x + w * 0.1, y, x + w * 0.95, y + h, 18, seed + 3, 22, 2.0, INK, angle=-0.2, opacity=0.4)
+    out += ink([(x + w * 0.6, y - h * 0.42), (x + w * 0.6, y - h * 0.18)], 6, seed + 4, "#e8b83a", taper=False)
+    out += ink([(x + w * 0.52, y - h * 0.31), (x + w * 0.68, y - h * 0.32)], 6, seed + 5, "#e8b83a", taper=False)
+    return out
+
+
+def wc_door(x, y, w, h, seed, body="#3a6aa8", sign="#fff4d0", busy=True):
+    """A modern restroom door with a little figure sign and an occupied/red indicator; (x, y) = top-left."""
+    out = blob(rect_pts(x - 16, y - 16, w + 32, h + 16, 2), "#1f3a5a", 5, seed)
+    out += blob(rect_pts(x, y, w, h, 2), body, 5, seed + 1)
+    out += poly([(x + w * 0.6, y), (x + w, y), (x + w, y + h), (x + w * 0.75, y + h)], "#2a4a80", seed + 2, opacity=0.5)
+    sx, sy = x + w / 2, y + h * 0.22
+    out += blob(ellipse_pts(sx, sy, w * 0.2, w * 0.2, 12, seed + 3), sign, 4, seed + 4)
+    out += blob(ellipse_pts(sx, sy - w * 0.08, w * 0.04, w * 0.04, 8, seed + 5), INK, 0, seed + 6)
+    out += blob([(sx - w * 0.06, sy - w * 0.02), (sx + w * 0.06, sy - w * 0.02), (sx + w * 0.07, sy + w * 0.12), (sx - w * 0.07, sy + w * 0.12)], INK, 0, seed + 7)
+    out += blob(rect_pts(x + w * 0.72, y + h * 0.5, w * 0.16, w * 0.08, 1), "#d42a3a" if busy else "#2a9a4a", 3, seed + 8)
+    out += blob(ellipse_pts(x + w * 0.2, y + h * 0.52, 12, 12, 8, seed + 9), "#c8ccd6", 3, seed + 10)
+    out += glint(x + w * 0.2 - 3, y + h * 0.52 - 3, 7)
     return out

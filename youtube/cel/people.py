@@ -207,6 +207,15 @@ def head_svg(c, expr="neutral"):
         out += ink([(cx - 10, ey - 2), (cx, ey - 9), (cx + 10, ey - 2)], 5, s + 166, gcol, taper=False)
         out += glint(cx - 62, ey - 14, 9)
     out += _nose(c, cx, ey + 30, s + 40)
+    if c.get("nose_metal"):
+        # metal nose prosthesis over the bridge (h010, Tycho Brahe): a brass plate with a rivet glint
+        k, ny_ = c["nose_size"], ey + 30
+        mc = c.get("nose_metal_color", "#d8a83a")
+        out += blob([(cx - 15 * k, ny_ - 44 * k), (cx + 9 * k, ny_ - 46 * k), (cx + 16 * k, ny_ + 2 * k), (cx + 6 * k, ny_ + 14 * k),
+                     (cx - 20 * k, ny_ + 10 * k)], mc, 4, s + 44)
+        out += poly([(cx + 2 * k, ny_ - 44 * k), (cx + 9 * k, ny_ - 46 * k), (cx + 16 * k, ny_ + 2 * k), (cx + 6 * k, ny_ + 14 * k)],
+                    "#8a5a1e", s + 45, opacity=0.6)
+        out += glint(cx - 6 * k, ny_ - 22 * k, 10 * k)
     my = ey + 112 + 10 * j
     fac = c["facial"]
     fc = c["facial_color"]
@@ -215,10 +224,13 @@ def head_svg(c, expr="neutral"):
                 (cx + rx * 0.9, cy + 40), (cx + 50, my - 10), (cx - 50, my - 10)]
         out += blob(bpts, fc, 5, s + 50)
         out += ticks(cx - rx * 0.7, cy + 80, cx + rx * 0.7, cy + ry * 1.3, 40, s + 51, 14, 2.6, "#f3e6c8" if fc != "#f3e6c8" else INK, opacity=0.35)
+    if fac == "goatee":
+        # pointed chin beard (h010)
+        out += blob([(cx - 34, my + 26), (cx + 34, my + 26), (cx + 22, cy + ry * 1.18), (cx, cy + ry * 1.42), (cx - 20, cy + ry * 1.2)], fc, 4, s + 53)
     if fac == "stubble":
         out += dots(cx - rx * 0.6, my - 20, cx + rx * 0.6, cy + ry * 0.95, 80, s + 52, 1.6, INK, 0.6)
     out += _mouth(c, expr, cx, my, s + 60, 1.0 + 0.3 * j)
-    if fac in ("mustache", "big_mustache", "beard"):
+    if fac in ("mustache", "big_mustache", "beard", "goatee"):
         k = 1.5 if fac == "big_mustache" else 1.0
         for side in (-1, 1):
             m = [(cx, my - 24), (cx + side * 40 * k, my - 30), (cx + side * 80 * k, my - 6), (cx + side * 96 * k, my + 14 * k),
@@ -295,6 +307,17 @@ def head_svg(c, expr="neutral"):
                      (cx + rx * 0.95, cy - ry * 0.5), (cx - rx * 0.95, cy - ry * 0.48)], fur, 5, s + 175)
         out += ticks(cx - rx * 0.9, cy - ry * 0.95, cx + rx * 0.9, cy - ry * 0.55, 22, s + 176, 12, 2.0, INK, opacity=0.4)
         out += glint(cx - rx * 0.35, cy - ry * 1.12, 12)
+    elif hat == "beret":
+        # floppy Renaissance beret tipped to one side with a long plume (h010); hat_feather = plume colour
+        hc2, fc2 = c["hat_color"], c.get("hat_feather", "#f4f0e6")
+        out += blob([(cx - rx * 1.15, cy - ry * 0.6), (cx - rx * 0.9, cy - ry * 1.12), (cx - rx * 0.1, cy - ry * 1.3), (cx + rx * 0.9, cy - ry * 1.2),
+                     (cx + rx * 1.3, cy - ry * 0.85), (cx + rx * 0.95, cy - ry * 0.62), (cx, cy - ry * 0.7)], hc2, 5, s + 180)
+        out += ink([(cx - rx * 1.0, cy - ry * 0.64), (cx, cy - ry * 0.74), (cx + rx * 1.0, cy - ry * 0.66)], 9, s + 181, "#e8b83a", taper=False)
+        plume = [(cx + rx * 0.55, cy - ry * 1.05), (cx + rx * 1.1, cy - ry * 1.6), (cx + rx * 1.65, cy - ry * 1.55), (cx + rx * 1.35, cy - ry * 1.3),
+                 (cx + rx * 1.6, cy - ry * 1.12), (cx + rx * 1.2, cy - ry * 1.1), (cx + rx * 0.8, cy - ry * 0.92)]
+        out += blob(plume, fc2, 4, s + 182)
+        out += ink([(cx + rx * 0.6, cy - ry * 1.0), (cx + rx * 1.1, cy - ry * 1.3), (cx + rx * 1.55, cy - ry * 1.5)], 3, s + 183, INK, opacity=0.6)
+        out += glint(cx - rx * 0.4, cy - ry * 1.1, 12)
     elif hat == "surgcap":
         # plain cotton surgeon's cap (h009)
         hc2 = c["hat_color"]
@@ -375,6 +398,15 @@ def body_svg(c, pose="stand"):
         out += dash_rows(cx - sw * 0.8, top + 120, cx + sw * 0.8, BODY_H - 120, 9, s + 21, 10, 22, 2.0, INK, 0.3)
     # neck
     out += blob([(cx - 48, ny - 30), (cx + 48, ny - 30), (cx + 52, top + 10), (cx - 52, top + 10)], c["skin_dark"], 4, s + 22)
+    if c["collar"] == "ruff":
+        # pleated Elizabethan millstone ruff around the neck (h010)
+        rc = c.get("collar_color", "#f6f2e6")
+        out += blob(ellipse_pts(cx, ny - 6, 150, 62, 22, s + 23, 0.06), rc, 5, s + 24)
+        for k in range(14):
+            a = math.pi * (0.04 + k / 13 * 0.92)
+            out += ink([(cx - math.cos(a) * 60, ny - 6 + math.sin(a) * 20), (cx - math.cos(a) * 146, ny - 6 + math.sin(a) * 58)],
+                       3, s + 25 + k, INK, opacity=0.6)
+        out += ink([(cx - 140, ny + 10), (cx, ny + 58), (cx + 140, ny + 10)], 4, s + 40, INK, opacity=0.5)
     # arms by pose
     arm_c, arm_d = c["coat"], c["coat_dark"]
     if pose in ("stand", "breathe"):
