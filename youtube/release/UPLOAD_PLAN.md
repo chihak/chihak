@@ -4012,6 +4012,82 @@ Consulte vite si un bébé de moins de 3 mois a 38 °C ou plus, ou si une fièvr
 ```
 - Tags: `熱なのに寒気, 悪寒, 寒気, 発熱, 視床下部, 体温, 熱 ふるえ 原因, 体の雑学, 健康, sketch clinic`
 
+### ep61-penicillin — English
+- File: `ep61-penicillin/ep61-penicillin-en.mp4`
+- Video language: English
+- Subtitles file: `ep61-penicillin/ep61-penicillin-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `How Penicillin Was Discovered by Accident (A Mold Ruined His Experiment) #Shorts`
+- Description:
+```
+In September 1928, Alexander Fleming came back from a summer break to his lab at St Mary's Hospital in London. One culture dish of Staphylococcus bacteria had been contaminated by a Penicillium mold, and around the mold the bacteria had died away.
+The mold was releasing a substance that killed bacteria. Fleming called it penicillin and published his findings in 1929, but he could not purify it in useful amounts, and for about a decade it was barely used as a medicine.
+From 1939, Howard Florey, Ernst Chain and their team in Oxford purified it; in 1940 it cured infected mice. On 12 February 1941 their first patient, police officer Albert Alexander, began to improve, but the tiny supply ran out and he died. Mass production during World War II then saved countless lives, and Fleming, Florey and Chain shared the 1945 Nobel Prize.
+The famous "spore blew in through an open window" story is unproven; historians think the mold may have come from a mycology lab one floor below.
+Antibiotics treat bacterial infections, not viruses like colds or flu. Only take them as prescribed.
+Sources: https://www.britannica.com/question/How-did-Alexander-Fleming-discover-penicillin ; https://www.ox.ac.uk/node/213547 ; https://www.mja.com.au/journal/2002/176/4/howard-florey-alexander-fleming-and-fairy-tale-penicillin
+Educational only - not medical advice. If you have symptoms, see a healthcare professional.
+
+#penicillin #medicalhistory #history #antibiotics #Shorts
+```
+- Tags: `penicillin, Alexander Fleming, discovered by accident, first antibiotic, antibiotics, medical history, history of medicine, Howard Florey, science history, sketch clinic`
+
+### ep61-penicillin — Spanish  *(Phase 2 — only if the user asks)*
+- File: `ep61-penicillin/ep61-penicillin-es.mp4`
+- Video language: Spanish
+- Subtitles file: `ep61-penicillin/ep61-penicillin-es.srt` (Subtitles → Add language: Spanish → Upload file → With timing)
+- Title: `Cómo se descubrió la penicilina por accidente #Shorts`
+- Description:
+```
+En septiembre de 1928, Alexander Fleming volvió de vacaciones a su laboratorio del Hospital St Mary's de Londres. Una placa con bacterias Staphylococcus se había contaminado con un moho Penicillium, y alrededor del moho las bacterias habían muerto.
+El moho liberaba una sustancia que mataba bacterias. Fleming la llamó penicilina y publicó el hallazgo en 1929, pero no logró purificarla en cantidad útil y durante casi una década apenas se usó como medicamento.
+Desde 1939, Howard Florey, Ernst Chain y su equipo en Oxford la purificaron; en 1940 curó a ratones infectados. El 12 de febrero de 1941, su primer paciente, el policía Albert Alexander, empezó a mejorar, pero la poca penicilina se acabó y murió. La producción masiva en la Segunda Guerra Mundial salvó después innumerables vidas, y Fleming, Florey y Chain compartieron el Nobel de 1945.
+La famosa historia de la espora que entró por una ventana abierta no está probada; los historiadores creen que el moho pudo venir de un laboratorio de hongos del piso de abajo.
+Los antibióticos tratan infecciones bacterianas, no virus como el resfriado o la gripe. Tómalos solo como te los receten.
+Fuentes: https://www.britannica.com/question/How-did-Alexander-Fleming-discover-penicillin ; https://www.ox.ac.uk/node/213547 ; https://www.mja.com.au/journal/2002/176/4/howard-florey-alexander-fleming-and-fairy-tale-penicillin
+Solo con fines educativos: no es consejo médico. Si tienes síntomas, consulta a un profesional de la salud.
+
+#penicilina #historiadelamedicina #historia #antibioticos #Shorts
+```
+- Tags: `penicilina, Alexander Fleming, descubrimiento accidental, primer antibiótico, antibióticos, historia de la medicina, Howard Florey, curiosidades médicas, ciencia, sketch clinic`
+
+### ep61-penicillin — French  *(Phase 2 — only if the user asks)*
+- File: `ep61-penicillin/ep61-penicillin-fr.mp4`
+- Video language: French
+- Subtitles file: `ep61-penicillin/ep61-penicillin-fr.srt` (Subtitles → Add language: French → Upload file → With timing)
+- Title: `Comment la pénicilline a été découverte par hasard #Shorts`
+- Description:
+```
+En septembre 1928, Alexander Fleming rentre de vacances dans son laboratoire de l'hôpital St Mary's, à Londres. Une boîte de culture de staphylocoques a été contaminée par une moisissure Penicillium, et autour d'elle les bactéries ont disparu.
+La moisissure libérait une substance qui tuait les bactéries. Fleming l'appelle pénicilline et publie en 1929, mais il ne parvient pas à la purifier en quantité utile : pendant près de dix ans, elle n'est presque pas utilisée comme médicament.
+À partir de 1939, Howard Florey, Ernst Chain et leur équipe à Oxford la purifient ; en 1940, elle guérit des souris infectées. Le 12 février 1941, leur premier patient, le policier Albert Alexander, commence à aller mieux, mais le petit stock s'épuise et il meurt. La production de masse pendant la Seconde Guerre mondiale sauve ensuite d'innombrables vies, et Fleming, Florey et Chain partagent le prix Nobel 1945.
+La célèbre histoire de la spore entrée par une fenêtre ouverte n'est pas prouvée ; les historiens pensent que la moisissure venait peut-être d'un labo de mycologie à l'étage du dessous.
+Les antibiotiques traitent les infections bactériennes, pas les virus comme le rhume ou la grippe. À prendre uniquement sur prescription.
+Sources : https://www.britannica.com/question/How-did-Alexander-Fleming-discover-penicillin ; https://www.ox.ac.uk/node/213547 ; https://www.mja.com.au/journal/2002/176/4/howard-florey-alexander-fleming-and-fairy-tale-penicillin
+À but éducatif uniquement, ce n'est pas un avis médical. En cas de symptômes, consulte un professionnel de santé.
+
+#pénicilline #histoiredelamédecine #histoire #antibiotiques #Shorts
+```
+- Tags: `pénicilline, Alexander Fleming, découverte par hasard, premier antibiotique, antibiotiques, histoire de la médecine, Howard Florey, le saviez-vous, science, sketch clinic`
+
+### ep61-penicillin — Japanese  *(Phase 2 — only if the user asks)*
+- File: `ep61-penicillin/ep61-penicillin-ja.mp4`
+- Video language: Japanese
+- Subtitles file: `ep61-penicillin/ep61-penicillin-ja.srt` (Subtitles → Add language: Japanese → Upload file → With timing)
+- Title: `ペニシリンは偶然の発見だった（カビで実験が台無しに） #Shorts`
+- Description:
+```
+1928年9月、アレクサンダー・フレミングは休暇からロンドンのセント・メアリー病院の研究室に戻りました。ブドウ球菌を培養していた皿の1枚にアオカビ（ペニシリウム）が生え、その周りだけ細菌が消えていました。
+カビが細菌を殺す物質を出していたのです。フレミングはそれをペニシリンと名付け1929年に発表しましたが、役に立つ量を精製できず、約10年ほとんど薬として使われませんでした。
+1939年からオックスフォードのフローリー、チェーンらのチームが精製に取り組み、1940年に感染したマウスを治療。1941年2月12日、最初の患者の警察官アルバート・アレクサンダーは回復しかけましたが、わずかな薬が尽きて亡くなりました。その後、第二次世界大戦中の大量生産で無数の命が救われ、1945年に3人はノーベル賞を共同受賞しました。
+「開いた窓から胞子が飛び込んだ」という有名な話は確認されておらず、下の階のカビ研究室から来たという説があります。
+抗生物質が効くのは細菌感染で、かぜやインフルエンザなどのウイルスには効きません。処方どおりに使いましょう。
+出典: https://www.britannica.com/question/How-did-Alexander-Fleming-discover-penicillin ; https://www.ox.ac.uk/node/213547 ; https://www.mja.com.au/journal/2002/176/4/howard-florey-alexander-fleming-and-fairy-tale-penicillin
+教育目的の情報であり、医療アドバイスではありません。症状がある場合は医療機関を受診してください。
+
+#ペニシリン #医学の歴史 #歴史 #抗生物質 #Shorts
+```
+- Tags: `ペニシリン, フレミング, 偶然の発見, 抗生物質, 最初の抗生物質, 医学の歴史, アオカビ, 雑学, 歴史, sketch clinic`
+
 ### h001-semmelweis — English
 - File: `h001-semmelweis/h001-semmelweis-en.mp4`
 - Video language: English

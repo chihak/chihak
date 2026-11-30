@@ -1,0 +1,67 @@
+1
+00:00:00,250 --> 00:00:04,175
+A mold ruined his experiment, and gave us the first antibiotic.
+
+2
+00:00:04,880 --> 00:00:05,949
+London, 1928.
+
+3
+00:00:05,949 --> 00:00:10,555
+Alexander Fleming returns from holiday to his messy lab.
+
+4
+00:00:11,250 --> 00:00:13,614
+A dish of staph bacteria had grown mold.
+
+5
+00:00:13,614 --> 00:00:15,623
+Around it, the bacteria were gone.
+
+6
+00:00:17,250 --> 00:00:19,678
+The mold made something that killed bacteria.
+
+7
+00:00:19,678 --> 00:00:20,919
+He named it penicillin.
+
+8
+00:00:23,250 --> 00:00:26,008
+But here's the weird part: he couldn't purify it.
+
+9
+00:00:26,008 --> 00:00:27,922
+For ten years, it was barely used.
+
+10
+00:00:29,250 --> 00:00:34,541
+In 1940, Florey and Chain's team in Oxford used it to cure infected mice.
+
+11
+00:00:35,750 --> 00:00:38,576
+In 1941, their first patient improved...
+
+12
+00:00:38,576 --> 00:00:41,190
+then the supply ran out, and he died.
+
+13
+00:00:42,250 --> 00:00:46,986
+Mass production in World War II saved countless lives.
+
+14
+00:00:46,986 --> 00:00:49,354
+1945: a shared Nobel Prize.
+
+15
+00:00:50,050 --> 00:00:51,412
+The open window story?
+
+16
+00:00:51,412 --> 00:00:51,969
+Unproven.
+
+17
+00:00:51,969 --> 00:00:55,127
+The spore may have come from a mold lab downstairs.
