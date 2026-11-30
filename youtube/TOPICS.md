@@ -82,7 +82,7 @@ Research facts first (2–3 reputable sources in the episode JSON `sources`). Al
 
 - done: ep56-stethoscope - [history] Laennec rolls paper into the first stethoscope (1816) - because he was too embarrassed to put his ear on a patient's chest
 - todo: [history] John Snow and the Broad Street pump handle (1854 cholera)
-- todo: [history] Edward Jenner, cowpox and James Phipps (1796) - the first vaccine
+- in progress: ep59-jenner-vaccine - [history] Edward Jenner, cowpox and James Phipps (1796) - the first vaccine
 - todo: [history] Fleming's contaminated petri dish and penicillin (1928)
 - todo: [history] The first public ether operation, Massachusetts General Hospital (1846)
 - todo: [history] Röntgen's X-ray of his wife's hand (1895)
