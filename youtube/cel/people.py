@@ -32,6 +32,7 @@ DEFAULT = dict(
     collar="cravat", collar_color="#7a1e1e",
     trousers="#3a2c26",
     ring=False,
+    glasses=None, glasses_color="#1d1a22",   # None | "round" | "square" (h005)
 )
 
 
@@ -192,6 +193,19 @@ def head_svg(c, expr="neutral"):
     out += _eyes(c, expr, cx, ey, 46, s + 20)
     brow_col = c["hair_color"] if c["hair"] != "bald" else INK
     out += _brows(c, expr, cx, ey, 46, s + 30, brow_col)
+    if c.get("glasses"):
+        gcol = c.get("glasses_color", INK)
+        for side in (-1, 1):
+            ex = cx + side * 48
+            if c["glasses"] == "square":
+                gp = rect_pts(ex - 38, ey - 30, 76, 60, 2)
+            else:
+                gp = ellipse_pts(ex, ey + 2, 40, 38, 16, s + 160 + side)
+            out += poly(gp, "#dff3ff", s + 162 + side, opacity=0.25)
+            out += ink(gp + gp[:2], 6, s + 164 + side, gcol, taper=False)
+            out += ink([(ex + side * 40, ey - 6), (cx + side * rx * 0.97, ey - 16)], 4.5, s + 168 + side, gcol, taper=False)
+        out += ink([(cx - 10, ey - 2), (cx, ey - 9), (cx + 10, ey - 2)], 5, s + 166, gcol, taper=False)
+        out += glint(cx - 62, ey - 14, 9)
     out += _nose(c, cx, ey + 30, s + 40)
     my = ey + 112 + 10 * j
     fac = c["facial"]
@@ -363,6 +377,21 @@ def body_svg(c, pose="stand"):
             out += blob([(sx - 45, top + 50), (sx + 45, top + 40), (cx + side * 70 + 40, top + 330), (cx + side * 70 - 40, top + 340)],
                         arm_c if side < 0 else arm_d, 5, s + 35 + side)
             out += _hand(cx + side * 60, top + 340, c, s + 46 + side * 5, lit=side < 0, ring=c["ring"] and side < 0)
+    elif pose == "drink":
+        # left arm hangs; right arm bends up so the hand sits at the chin (for a cup/glass prop held at the mouth) (h005)
+        sx = cx - sw * 0.95
+        out += blob([(sx - 45, top + 50), (sx + 45, top + 40), (sx - 40 + 40, hip - 40), (sx - 40 - 40, hip - 30)], arm_c, 5, s + 30)
+        out += _hand(sx - 40, hip - 20, c, s + 41, lit=True, ring=c["ring"])
+        sx = cx + sw * 0.95
+        ex_, ey_ = sx + 40, top + 250
+        hx, hy = cx + 70, top - 60
+        out += blob([(sx - 42, top + 40), (sx + 44, top + 50), (ex_ + 42, ey_ + 10), (ex_ - 42, ey_ - 4)], arm_d, 5, s + 39)
+        dx_, dy_ = hx - ex_, hy - ey_
+        L = math.hypot(dx_, dy_)
+        px_, py_ = -dy_ / L * 40, dx_ / L * 40
+        out += blob([(ex_ + px_, ey_ + py_), (hx + px_ * 0.85, hy + py_ * 0.85), (hx - px_ * 0.85, hy - py_ * 0.85), (ex_ - px_, ey_ - py_)],
+                    arm_c, 5, s + 38)
+        out += _hand(hx, hy, c, s + 49, lit=False)
     elif pose == "slump":
         for side in (-1, 1):
             sx = cx + side * sw * 0.9

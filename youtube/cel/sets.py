@@ -33,6 +33,18 @@ PALETTES = {
     "parlour": dict(wall="#2f7f86", wall_lit="#f4c95e", floor="#7a3b4a", floor_lit="#f0a070", sky="#bfe4ea", moon="#fff7e0", trim="#1d5257", wood="#8a3f2a"),
     # lab: 1990s neuroscience lab, cool lavender with tangerine bench light (h004)
     "lab": dict(wall="#6b5fa8", wall_lit="#ffb870", floor="#3f3a6e", floor_lit="#e89a68", sky="#d8e4f8", moon="#fff7e0", trim="#3a3266", wood="#5a4a7a"),
+    # perth: 1980s Perth hospital lab, mustard walls, teal shadow, hot white sun (h005)
+    "perth": dict(wall="#c98a2e", wall_lit="#fff0b8", floor="#2f6f78", floor_lit="#f2c46a", sky="#8fd8f0", moon="#fff7e0", trim="#1f4f58", wood="#7a3f22"),
+    # patho: pathology lab, deep plum with lime microscope light (h005)
+    "patho": dict(wall="#4a2a5e", wall_lit="#d8f08a", floor="#2e1a3e", floor_lit="#b8d070", sky="#c8e8d8", moon="#f6ffe0", trim="#2a1438", wood="#6a3a2a"),
+    # dawn: home bathroom at 6 am, blue tiles, peach dawn light (h005)
+    "dawn": dict(wall="#3f7fb8", wall_lit="#ffc8a0", floor="#2a4f80", floor_lit="#f4a88a", sky="#ffb88a", moon="#fff1cf", trim="#1f3f66", wood="#8a4a3a"),
+    # endo: endoscopy suite, salmon walls, cool aqua shade (h005)
+    "endo": dict(wall="#e07a6a", wall_lit="#fff0d8", floor="#2f7a7a", floor_lit="#bfe8d8", sky="#d8f0f0", moon="#fff7e0", trim="#8a3a3a", wood="#5a4a4a"),
+    # hall: medical-conference hall, bottle green and brass (h005)
+    "hall": dict(wall="#1f5a46", wall_lit="#f0c860", floor="#5a2a2a", floor_lit="#d89a5a", sky="#d8e8d0", moon="#fff7e0", trim="#123a2c", wood="#6a3020"),
+    # gala: prize-ceremony stage, royal blue and gold (h005)
+    "gala": dict(wall="#24307a", wall_lit="#ffd86a", floor="#7a1a2a", floor_lit="#f0a060", sky="#e8e0ff", moon="#fff7e0", trim="#141c4a", wood="#5a2418"),
     "ward": dict(wall="#5e7f86", wall_lit="#e9dcae", floor="#3e5a63", floor_lit="#d6c38c", sky="#d7e6e0", moon="#fff7e0", trim="#36525a", wood="#8b5a3c"),
 }
 
@@ -693,4 +705,196 @@ def armchair(x, y, seed, cover="#c0392b", dark="#8a2420", w=520):
     out += dots(x - w * 0.4, y - 620, x + w * 0.4, y - 360, 12, seed + 7, 5, "#f4c95e", 0.9)
     for side in (-1, 1):
         out += blob(rect_pts(x + side * w * 0.38 - 18, y - 50, 36, 50, 1), "#3a2418", 3, seed + 8 + side)
+    return out
+
+
+# ---------------------------------------------------------------- h005 props (Marshall and H. pylori)
+
+def spiral_bug(x, y, size, seed, angle=0.0, color="#3a8a3a", flagella=True):
+    """Cartoon spiral (corkscrew) bacterium with whip tails at one end; size = body length."""
+    ca, sa = math.cos(angle), math.sin(angle)
+    pts = []
+    n = 12
+    for k in range(n + 1):
+        t = k / n
+        u = (t - 0.5) * size
+        v = math.sin(t * math.pi * 3) * size * 0.14
+        pts.append((x + u * ca - v * sa, y + u * sa + v * ca))
+    out = ink(pts, size * 0.13, seed, INK, taper=False)
+    out += ink(pts, size * 0.08, seed + 1, color, taper=False, wobble=0.3)
+    if flagella:
+        ex, ey = pts[-1]
+        for k in (-1, 0, 1):
+            out += ink([(ex, ey), (ex + (size * 0.2) * ca - k * size * 0.08 * sa, ey + size * 0.2 * sa + k * size * 0.08 * ca),
+                        (ex + size * 0.34 * ca + k * size * 0.05 * sa, ey + size * 0.34 * sa - k * size * 0.04 * ca)], 2.2, seed + 3 + k, INK, opacity=0.8)
+    return out
+
+
+def broth_glass(x, y, h, seed, fill=0.8, broth="#d8c46a", bugs=True, tilt=0.0):
+    """Straight drinking glass of cloudy broth; (x, y) = base centre; tilt in radians (towards +x tips the rim right)."""
+    w = h * 0.36
+    ct, st = math.cos(tilt), math.sin(tilt)
+
+    def T(px, py):
+        return (x + px * ct - py * st, y + px * st + py * ct)
+    out = blob([T(-w, -h), T(w, -h), T(w * 0.82, 0), T(-w * 0.82, 0)], "#e8f4f4", 5, seed, opacity=0.75)
+    fy = -h * fill
+    out += blob([T(-w * (0.82 + 0.18 * fill) + 6, fy), T(w * (0.82 + 0.18 * fill) - 6, fy), T(w * 0.8 - 6, -6), T(-w * 0.8 + 6, -6)], broth, 3, seed + 1, opacity=0.95)
+    out += dots(x - w * 0.6, y + fy + 10, x + w * 0.6, y - 12, 14, seed + 2, 3.0, "#fff6d0", 0.7)
+    if bugs:
+        rr = rng(seed + 3)
+        for k in range(4):
+            px, py = (rr.random() - 0.5) * w * 1.1, fy + 20 + rr.random() * (-fy - 40)
+            out += spiral_bug(*T(px, py), h * 0.16, seed + 10 + k, angle=rr.random() * 3, color="#5aa04a", flagella=False)
+    out += ink([T(-w * 0.7, -h * 0.9), T(-w * 0.6, -h * 0.2)], 7, seed + 20, "#ffffff", opacity=0.7)
+    out += glint(*T(w * 0.5, -h * 0.85), 12)
+    return out
+
+
+def petri_dish(x, y, r, seed, colonies=12, colony="#e8d27a", agar="#d0603a"):
+    """Petri dish seen from slightly above, blood-agar red with cream colonies (colonies=0 for an empty plate)."""
+    out = blob(ellipse_pts(x, y + r * 0.08, r * 1.05, r * 0.5, 18, seed), "#cfe6e8", 5, seed + 1, opacity=0.9)
+    out += blob(ellipse_pts(x, y, r * 0.92, r * 0.42, 18, seed + 2), agar, 3, seed + 3)
+    rr = rng(seed + 4)
+    for k in range(colonies):
+        a, d = rr.random() * 6.283, rr.random() ** 0.5
+        out += blob(ellipse_pts(x + math.cos(a) * d * r * 0.75, y + math.sin(a) * d * r * 0.32, 9 + rr.random() * 7, 5 + rr.random() * 3, 8, seed + 5 + k),
+                    colony, 1.6, seed + 30 + k)
+    out += ink([(x - r * 0.6, y - r * 0.3), (x - r * 0.1, y - r * 0.42)], 5, seed + 60, "#ffffff", opacity=0.6)
+    return out
+
+
+def microscope(x, y, s, seed, body="#2a3440", accent="#e8b83a"):
+    """Chunky lab microscope; (x, y) = base centre on the bench."""
+    out = blob([(x - 130 * s, y), (x + 130 * s, y), (x + 110 * s, y - 40 * s), (x - 110 * s, y - 40 * s)], body, 5, seed)
+    out += blob([(x + 40 * s, y - 40 * s), (x + 90 * s, y - 40 * s), (x + 80 * s, y - 300 * s), (x + 30 * s, y - 280 * s)], body, 5, seed + 1)
+    out += blob([(x - 80 * s, y - 110 * s), (x + 60 * s, y - 110 * s), (x + 60 * s, y - 90 * s), (x - 80 * s, y - 90 * s)], "#5a6a78", 4, seed + 2)
+    out += blob([(x - 60 * s, y - 380 * s), (x - 10 * s, y - 400 * s), (x + 20 * s, y - 160 * s), (x - 20 * s, y - 150 * s)], "#3a4652", 5, seed + 3)
+    out += blob(rect_pts(x - 80 * s, y - 440 * s, 60 * s, 60 * s, 1), "#3a4652", 4, seed + 4)
+    out += blob(ellipse_pts(x + 75 * s, y - 180 * s, 26 * s, 26 * s, 10, seed + 5), accent, 4, seed + 6)
+    out += blob(ellipse_pts(x - 15 * s, y - 135 * s, 12 * s, 22 * s, 8, seed + 7), "#c8ccd6", 3, seed + 8)
+    out += glint(x - 50 * s, y - 425 * s, 10 * s)
+    return out
+
+
+def scope_view(x, y, r, seed, bugs=9, tissue="#f2a0b8"):
+    """What the microscope shows: a bright circle of pink stomach lining with dark spiral bacteria on it."""
+    out = blob(ellipse_pts(x, y, r * 1.12, r * 1.12, 24, seed), "#141018", 5, seed + 1)
+    out += blob(ellipse_pts(x, y, r, r, 24, seed + 2), "#fbe8ee", 3, seed + 3)
+    # wavy lining folds
+    for k in range(4):
+        yy = y - r * 0.55 + k * r * 0.36
+        out += blob([(x - r * 0.9, yy), (x - r * 0.4, yy - r * 0.12), (x + r * 0.1, yy + r * 0.04), (x + r * 0.9, yy - r * 0.1),
+                     (x + r * 0.9, yy + r * 0.14), (x - r * 0.9, yy + r * 0.2)], tissue, 2.5, seed + 4 + k, opacity=0.85)
+    rr = rng(seed + 10)
+    for k in range(bugs):
+        a, d = rr.random() * 6.283, rr.random() ** 0.6 * 0.72
+        out += spiral_bug(x + math.cos(a) * d * r, y + math.sin(a) * d * r, r * 0.26, seed + 20 + k, angle=rr.random() * 3, color="#3a6a2a")
+    out += glint(x - r * 0.55, y - r * 0.55, r * 0.08)
+    return out
+
+
+def stomach_diagram(x, y, r, seed, inflamed=0.0, bugs=0, paper=True, arrow=False):
+    """Textbook J-shaped stomach (oesophagus top-left, duodenum lower right). inflamed 0..1 adds red patches;
+    bugs adds spiral bacteria on the lining."""
+    out = ""
+    if paper:
+        out += blob([(x - r * 1.6, y - r * 1.6), (x + r * 1.6, y - r * 1.64), (x + r * 1.66, y + r * 1.5), (x - r * 1.6, y + r * 1.55)], "#f4ead2", 5, seed)
+        out += ticks(x - r * 1.5, y - r * 1.5, x + r * 1.5, y + r * 1.4, 22, seed + 1, 18, 2.0, INK, angle=0.4, opacity=0.16)
+    # oesophagus
+    out += blob([(x - r * 0.55, y - r * 1.5), (x - r * 0.3, y - r * 1.5), (x - r * 0.15, y - r * 0.75), (x - r * 0.45, y - r * 0.7)], "#e98a8a", 4, seed + 2)
+    body = [(x - r * 0.5, y - r * 0.8), (x - r * 0.05, y - r * 0.95), (x + r * 0.45, y - r * 0.8), (x + r * 0.7, y - r * 0.3),
+            (x + r * 0.6, y + r * 0.45), (x + r * 0.95, y + r * 0.55), (x + r * 1.2, y + r * 0.45), (x + r * 1.25, y + r * 0.85),
+            (x + r * 0.8, y + r * 1.05), (x + r * 0.2, y + r * 1.0), (x - r * 0.6, y + r * 0.6), (x - r * 0.85, y - r * 0.1)]
+    out += blob(body, "#f2a0a8", 6, seed + 3)
+    out += poly([(x + r * 0.2, y - r * 0.9), (x + r * 0.7, y - r * 0.3), (x + r * 0.6, y + r * 0.45), (x + r * 0.15, y + r * 0.55)], "#e07f8e", seed + 4, opacity=0.55)
+    # rugae (lining folds)
+    for k in range(5):
+        yy = y - r * 0.5 + k * r * 0.25
+        out += ink([(x - r * 0.6, yy + r * 0.1), (x - r * 0.25, yy - r * 0.04), (x + r * 0.05, yy + r * 0.06), (x + r * 0.4, yy - r * 0.02)],
+                   3, seed + 5 + k, INK, opacity=0.45)
+    # duodenum stub
+    out += blob([(x + r * 1.15, y + r * 0.45), (x + r * 1.5, y + r * 0.5), (x + r * 1.5, y + r * 0.8), (x + r * 1.2, y + r * 0.85)], "#e98a8a", 4, seed + 12)
+    if inflamed > 0:
+        rr = rng(seed + 13)
+        for k in range(int(3 + 6 * inflamed)):
+            px, py = x - r * 0.5 + rr.random() * r * 1.1, y - r * 0.5 + rr.random() * r * 1.2
+            out += blob(ellipse_pts(px, py, r * (0.1 + 0.08 * inflamed), r * 0.07, 10, seed + 14 + k, 0.25), "#d42a3a", 0, seed + 40 + k, opacity=0.45 + 0.4 * inflamed)
+    if bugs:
+        rr = rng(seed + 60)
+        for k in range(bugs):
+            px, py = x - r * 0.55 + rr.random() * r * 1.15, y - r * 0.55 + rr.random() * r * 1.25
+            out += spiral_bug(px, py, r * 0.22, seed + 61 + k, angle=rr.random() * 3, color="#3a8a3a", flagella=False)
+    if arrow:
+        out += ink([(x - r * 1.4, y + r * 1.2), (x - r * 0.8, y + r * 0.55)], 9, seed + 90, "#2b3f8f", taper=False)
+        out += ink([(x - r * 1.0, y + r * 0.55), (x - r * 0.8, y + r * 0.55), (x - r * 0.82, y + r * 0.75)], 9, seed + 91, "#2b3f8f", taper=False)
+    out += glint(x - r * 0.3, y - r * 0.6, r * 0.07)
+    return out
+
+
+def alarm_clock(x, y, r, seed, hour=6, minute=0, body="#e84a3a"):
+    """Twin-bell wind-up alarm clock; (x, y) = dial centre."""
+    out = ""
+    for side in (-1, 1):
+        out += blob(ellipse_pts(x + side * r * 0.62, y - r * 0.92, r * 0.34, r * 0.24, 12, seed + side, 0, side * 0.5), "#e8b83a", 4, seed + 2 + side)
+        out += ink([(x + side * r * 0.5, y + r * 0.8), (x + side * r * 0.75, y + r * 1.15)], 9, seed + 5 + side, INK, taper=False)
+    out += blob(ellipse_pts(x, y, r, r, 20, seed + 8), body, 6, seed + 9)
+    out += blob(ellipse_pts(x, y, r * 0.8, r * 0.8, 20, seed + 10), "#f6f0dc", 4, seed + 11)
+    for k in range(12):
+        a = 2 * math.pi * k / 12
+        out += ink([(x + math.sin(a) * r * 0.62, y - math.cos(a) * r * 0.62), (x + math.sin(a) * r * 0.72, y - math.cos(a) * r * 0.72)], 4, seed + 12 + k, INK)
+    ah = 2 * math.pi * ((hour % 12) + minute / 60) / 12
+    am = 2 * math.pi * minute / 60
+    out += ink([(x, y), (x + math.sin(ah) * r * 0.4, y - math.cos(ah) * r * 0.4)], 9, seed + 30, INK, taper=False)
+    out += ink([(x, y), (x + math.sin(am) * r * 0.6, y - math.cos(am) * r * 0.6)], 6, seed + 31, INK, taper=False)
+    out += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r * 0.07:.0f}" fill="{INK}"/>'
+    out += glint(x - r * 0.4, y - r * 0.4, r * 0.12)
+    return out
+
+
+def scope_monitor(x, y, w, seed, inflamed=True, bugs=True):
+    """1980s endoscopy TV monitor on a cart, showing the pink stomach lining; (x, y) = top-left of the screen box."""
+    h = w * 0.8
+    out = blob(rect_pts(x - 20, y - 20, w + 40, h + 40, 2), "#3a3a42", 6, seed)
+    out += blob(ellipse_pts(x + w / 2, y + h / 2, w * 0.46, h * 0.44, 18, seed + 1), "#f4a0a8", 4, seed + 2)
+    for k in range(3):
+        yy = y + h * (0.3 + k * 0.2)
+        out += ink([(x + w * 0.15, yy), (x + w * 0.45, yy - 14), (x + w * 0.85, yy + 6)], 4, seed + 3 + k, "#b8506a", opacity=0.8)
+    if inflamed:
+        for k, (px, py) in enumerate(((0.35, 0.35), (0.62, 0.55), (0.42, 0.7))):
+            out += blob(ellipse_pts(x + w * px, y + h * py, w * 0.08, h * 0.05, 10, seed + 10 + k, 0.2), "#d42a3a", 0, seed + 20 + k, opacity=0.7)
+    if bugs:
+        for k, (px, py) in enumerate(((0.3, 0.5), (0.6, 0.32), (0.7, 0.66))):
+            out += spiral_bug(x + w * px, y + h * py, w * 0.12, seed + 30 + k, angle=k * 1.1, color="#3a8a3a", flagella=False)
+    out += blob(rect_pts(x + w * 0.3, y + h + 20, w * 0.4, 60, 1), "#3a3a42", 4, seed + 40)
+    out += blob(rect_pts(x - 10, y + h + 80, w + 20, 40, 1), "#5a5a66", 4, seed + 41)
+    for dx in (0, w):
+        out += ink([(x + dx, y + h + 120), (x + dx, y + h + 520)], 9, seed + 42 + dx, INK, taper=False)
+    out += glint(x + 30, y + 30, 14)
+    return out
+
+
+def animal_cage(x, y, w, seed, critter="#f4f0e6"):
+    """Wire lab cage with a small white guinea pig inside; (x, y) = bottom-left."""
+    h = w * 0.55
+    out = blob(rect_pts(x, y - h, w, h, 1), "#e8e4d8", 4, seed, opacity=0.5)
+    out += blob(ellipse_pts(x + w * 0.5, y - h * 0.25, w * 0.2, h * 0.2, 14, seed + 1, 0.1), critter, 4, seed + 2)
+    out += blob(ellipse_pts(x + w * 0.66, y - h * 0.32, w * 0.07, h * 0.1, 10, seed + 3), critter, 3, seed + 4)
+    out += f'<circle cx="{x + w * 0.69:.0f}" cy="{y - h * 0.34:.0f}" r="5" fill="{INK}"/>'
+    out += blob(ellipse_pts(x + w * 0.62, y - h * 0.44, 10, 8, 8, seed + 5), "#f2a0b8", 2, seed + 6)
+    for k in range(9):
+        xx = x + w * k / 8
+        out += ink([(xx, y - h), (xx, y)], 3.4, seed + 10 + k, "#5a5f66", taper=False)
+    out += ink([(x, y - h), (x + w, y - h)], 7, seed + 30, "#5a5f66", taper=False)
+    out += blob(rect_pts(x - 10, y - 16, w + 20, 26, 1), "#3a5a6a", 4, seed + 31)
+    return out
+
+
+def stink_lines(x, y, h, seed, color="#8ab84a", n=3):
+    """Wavy rising breath / smell lines from (x, y) upward."""
+    out = ""
+    for k in range(n):
+        xx = x + (k - (n - 1) / 2) * 36
+        pts = [(xx + math.sin(j * 1.4 + k) * 16, y - j * h / 6) for j in range(7)]
+        out += ink(pts, 7, seed + k, color, opacity=0.85)
     return out

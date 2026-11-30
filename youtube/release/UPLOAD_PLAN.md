@@ -3864,5 +3864,24 @@ Educational only — not medical advice. If you have symptoms, see a healthcare 
 - Custom thumbnail: `h004-tickle/h004-tickle-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
 - Playlist: **Why Does My Body Do That?** (create it if missing; also add to **All Sketch Clinic Shorts**)
 
+### h005-marshall — English
+- File: `h005-marshall/h005-marshall-en.mp4`
+- Video language: English
+- Subtitles file: `h005-marshall/h005-marshall-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `He Drank Bacteria to Prove Doctors Wrong #Shorts`
+- Description:
+```
+In July 1984, Perth doctor Barry Marshall drank a broth of the spiral bacterium now called Helicobacter pylori to show it could attack a healthy stomach. Ten days later a scope found gastritis and the bacteria. He never got an ulcer, but the idea held up, and he shared the 2005 Nobel Prize with pathologist Robin Warren.
+
+Sources: Marshall BJ, Armstrong JA, McGechie DB, Glancy RJ. Attempt to fulfil Koch's postulates for pyloric Campylobacter. Med J Aust 1985;142(8):436-439 (https://doi.org/10.5694/j.1326-5377.1985.tb113443.x) · Nobel Prize in Physiology or Medicine 2005 (https://www.nobelprize.org/prizes/medicine/2005/summary/) · Lasker Foundation, "Gut feeling" (https://laskerfoundation.org/gut-feeling/) · The Scientist, "Testing the most curious subject — oneself" (https://www.the-scientist.com/testing-the-most-curious-subject----oneself-58213) · Med J Aust 2005;183(11), "The 2005 Nobel Prize in physiology or medicine" (https://www.mja.com.au/journal/2005/183/11/2005-nobel-prize-physiology-or-medicine)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#medicalhistory #hpylori #ulcer #nobelprize #shorts
+```
+- Tags: `Barry Marshall, Helicobacter pylori, H. pylori, stomach ulcer, gastritis, self-experiment, medical history, Nobel Prize 2005, Robin Warren, animated history, sketch clinic`
+- Custom thumbnail: `h005-marshall/h005-marshall-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).
