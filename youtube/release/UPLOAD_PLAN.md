@@ -4576,5 +4576,24 @@ Educational only — not medical advice. If you have symptoms, see a healthcare 
 - Custom thumbnail: `h014-lister/h014-lister-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
 - Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
 
+### h015-dancing — English
+- File: `h015-dancing/h015-dancing-en.mp4`
+- Video language: English
+- Subtitles file: `h015-dancing/h015-dancing-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `She Danced for Days and Couldn't Stop #Shorts`
+- Description:
+```
+Strasbourg, July 1518: a woman recorded as Frau Troffea starts dancing in the street and can't stop. Within a month about 400 people are dancing; doctors blame "hot blood", the council hires musicians, some dancers reportedly die (how many is disputed), and it ends only after a pilgrimage to a shrine of St Vitus. Historian John Waller argues it was mass psychogenic illness in a city crushed by famine and disease, not ergot poisoning.
+
+Sources: Britannica, dancing plague of 1518 (https://www.britannica.com/event/dancing-plague-of-1518) · Waller J. "A forgotten plague: making sense of dancing mania", Lancet 2009;373:624-625 · National Geographic (https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania) · Public Domain Review (https://publicdomainreview.org/essay/the-dancing-plague-of-1518/) · Smithsonian (https://www.smithsonianmag.com/smart-news/strange-case-dancing-mania-struck-germany-six-centuries-ago-today-180959549/)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#dancingplague #medicalhistory #strasbourg #strangehistory #shorts
+```
+- Tags: `dancing plague, dancing plague of 1518, Strasbourg, Frau Troffea, dancing mania, mass psychogenic illness, John Waller, St Vitus, strange medical cases, sketch clinic`
+- Custom thumbnail: `h015-dancing/h015-dancing-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Strange Medical Cases** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).

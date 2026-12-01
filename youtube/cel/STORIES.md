@@ -7,7 +7,7 @@ Streams (rotate; never the same stream twice in a row):
 - [B] Medical curiosities (with curiosity note) — series "Why Does My Body Do That?"
 - [C] Astonishing medical episodes (documented cases, respectful) — series "Strange Medical Cases"
 
-Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C], h004-tickle [B], h005-marshall [A], h006-hiccups [C], h007-gum [B], h008-snow [A], h009-rogozov [C], h010-holdpee [B], h011-ether [A], h012-stmartin [C], h013-knuckles [B], h014-lister [A]
+Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C], h004-tickle [B], h005-marshall [A], h006-hiccups [C], h007-gum [B], h008-snow [A], h009-rogozov [C], h010-holdpee [B], h011-ether [A], h012-stmartin [C], h013-knuckles [B], h014-lister [A], h015-dancing [C]
 
 ## [A] Medical history
 - [A] Ignaz Semmelweis and hand-washing — done: h001-semmelweis [stream A]
@@ -75,6 +75,6 @@ Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C
 - [C] Anna Bågenholm, cooled to 13.7 °C and revived (1999)
 - [C] Clive Wearing, the man with a seven-second memory
 - [C] Ötzi's tattoos as ancient medicine (respectfully)
-- [C] The Dancing Plague of Strasbourg (1518) — in progress: h015-dancing [stream C]
+- [C] The Dancing Plague of Strasbourg (1518) — done: h015-dancing [stream C]
 - [C] Daniel Lambert and the history of obesity medicine (respectfully)
 - [C] Tanganyika laughter epidemic (1962)
