@@ -85,7 +85,7 @@ Research facts first (2–3 reputable sources in the episode JSON `sources`). Al
 - done: ep59-jenner-vaccine - [history] Edward Jenner, cowpox and James Phipps (1796) - the first vaccine
 - done: ep61-penicillin - [history] Fleming's contaminated petri dish and penicillin (1928)
 - todo: [history] The first public ether operation, Massachusetts General Hospital (1846)
-- todo: [history] Röntgen's X-ray of his wife's hand (1895)
+- in progress: ep64-xray-hand - [history] Röntgen's X-ray of his wife's hand (1895)
 - todo: [history] Banting and Best's insulin; first patient Leonard Thompson (1922)
 - todo: [history] Phineas Gage and the tamping iron (1848)
 - todo: [history] Barry Marshall drinks H. pylori to prove ulcers are bacterial (1984)
