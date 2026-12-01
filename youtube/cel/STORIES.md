@@ -75,6 +75,6 @@ Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C
 - [C] Anna Bågenholm, cooled to 13.7 °C and revived (1999)
 - [C] Clive Wearing, the man with a seven-second memory
 - [C] Ötzi's tattoos as ancient medicine (respectfully)
-- [C] The Dancing Plague of Strasbourg (1518)
+- [C] The Dancing Plague of Strasbourg (1518) — in progress: h015-dancing [stream C]
 - [C] Daniel Lambert and the history of obesity medicine (respectfully)
 - [C] Tanganyika laughter epidemic (1962)
