@@ -84,6 +84,14 @@ PALETTES = {
     "hall1845": dict(wall="#4a5a7a", wall_lit="#d8e0a8", floor="#3a2e3e", floor_lit="#b8a07a", sky="#c8d8e8", moon="#fff7e0", trim="#2a3450", wood="#5a3a2a"),
     "georgia": dict(wall="#4f8a52", wall_lit="#fff0a8", floor="#8a4a2e", floor_lit="#f0b870", sky="#bfe8f4", moon="#fff7e0", trim="#2a5a30", wood="#9a5a30"),
     "patentroom": dict(wall="#e0a23a", wall_lit="#fff4cc", floor="#4a2a5a", floor_lit="#d89a8a", sky="#e8f0ff", moon="#fff7e0", trim="#8a4a1a", wood="#6a3a22"),
+    # h012 St. Martin: fur-trading post (rust + gold), Beaumont's fort surgery (slate blue), candlelit night lab (plum),
+    # chemist's room (mustard), Quebec farm at dusk (outdoor), the 1880 churchyard at night (outdoor)
+    "furpost": dict(wall="#a8452e", wall_lit="#ffd890", floor="#3a2e48", floor_lit="#e0a870", sky="#f0e0b0", moon="#fff7e0", trim="#5a1e14", wood="#6a3a1e"),
+    "fortroom": dict(wall="#4a6a9a", wall_lit="#fff0c0", floor="#6a3a2a", floor_lit="#e8b480", sky="#9ad0e8", moon="#fff7e0", trim="#2a3e66", wood="#8a5030"),
+    "candlelab": dict(wall="#4a2a5a", wall_lit="#ffc870", floor="#2a2038", floor_lit="#d8945a", sky="#141030", moon="#fff1cf", trim="#2a1438", wood="#7a4426"),
+    "chemroom": dict(wall="#b8902a", wall_lit="#fff6cc", floor="#2f4a5a", floor_lit="#a8d0c8", sky="#e8f4f0", moon="#fff7e0", trim="#6a4a10", wood="#6a3a22"),
+    "quebec": dict(wall="#3f6a4a", wall_lit="#ffd27a", floor="#7a8a3a", floor_lit="#f0d070", sky="#f6a87a", moon="#fff1cf", trim="#24402e", wood="#8a4a2a"),
+    "churchyard": dict(wall="#2a3a5e", wall_lit="#9ab8d8", floor="#2a3a3a", floor_lit="#6a8a7a", sky="#121a3a", moon="#f4f0dc", trim="#161e36", wood="#5a3a2a"),
     "ward": dict(wall="#5e7f86", wall_lit="#e9dcae", floor="#3e5a63", floor_lit="#d6c38c", sky="#d7e6e0", moon="#fff7e0", trim="#36525a", wood="#8b5a3c"),
 }
 
@@ -1939,3 +1947,160 @@ def lap_sheet(x, y, w, seed, sheet="#efe6d2", shade="#c8bca0"):
         out += ink([(fx, y + 50), (fx + 14, y + 260), (fx - 10, y + 510)], 3, seed + 1 + k, INK, opacity=0.3)
     out += poly([(x + w * 0.6, y + 10), (x + w, y + 18), (x + w + 40, y + 520), (x + w * 0.72, y + 530)], shade, seed + 9, opacity=0.6)
     return out
+
+
+# --------------------------------------------------------------- h012 St. Martin props
+def musket(x, y, seed, angle=0.0, s=1.0, wood="#8a4a22", metal="#4a4f58", fire=False):
+    """A flintlock musket: long barrel, wooden stock, lock plate. (x, y) = butt end; points along `angle` (radians)."""
+    out = f'<g transform="translate({x:.1f},{y:.1f}) rotate({math.degrees(angle):.1f}) scale({s:.3f})">'
+    out += blob([(0, -34), (190, -22), (330, -14), (330, 14), (190, 18), (40, 40), (-6, 34)], wood, 5, seed)
+    out += poly([(40, 8), (190, 6), (330, 6), (330, 14), (190, 18), (40, 40)], "#5a2e14", seed + 1, opacity=0.6)
+    out += blob(rect_pts(300, -16, 620, 22, 2), metal, 5, seed + 2)
+    out += ink([(310, -12), (910, -12)], 3, seed + 3, "#c8ccd6", taper=False, opacity=0.8)
+    for bx in (420, 600, 780):
+        out += blob(rect_pts(bx, -20, 18, 30, 1), "#c8a050", 3, seed + 4 + bx)
+    out += blob([(220, -40), (280, -44), (290, -14), (220, -12)], metal, 4, seed + 8)
+    out += blob([(250, -70), (268, -76), (276, -42), (258, -40)], INK, 2, seed + 9)
+    out += ink([(200, 20), (230, 48), (270, 22)], 5, seed + 10, metal, taper=False)
+    if fire:
+        out += spark_burst(940, -5, 110, seed + 11, color="#ffd166")
+        out += blob(ellipse_pts(1000, -10, 70, 40, 12, seed + 12, 0.25), "#e8e4dc", 4, seed + 13, opacity=0.9)
+    out += "</g>"
+    return out
+
+
+def smoke_puff(x, y, r, seed, color="#e8e4dc", n=5):
+    """A cartoon cloud of gun smoke: overlapping lumpy rounds."""
+    rr = rng(seed)
+    out = ""
+    for k in range(n):
+        px, py = x + rr.uniform(-r, r), y + rr.uniform(-r * 0.5, r * 0.5)
+        rad = r * rr.uniform(0.45, 0.75)
+        out += blob(ellipse_pts(px, py, rad, rad * 0.85, 12, seed + k, 0.15), color, 4, seed + 10 + k, opacity=0.92)
+    out += ticks(x - r, y - r * 0.4, x + r, y + r * 0.4, 8, seed + 30, 16, 2.0, INK, opacity=0.3)
+    return out
+
+
+def fur_bales(x, y, n, seed, colors=("#7a4a2a", "#5a3420", "#a0703a", "#3a2a22")):
+    """Stacked pelts tied in bales for the fur trade; (x, y) = bottom-left of the stack."""
+    out = ""
+    rr = rng(seed)
+    for k in range(n):
+        row, col = divmod(k, 3)
+        bx, by = x + col * 170 + row * 60, y - row * 110
+        c_ = colors[k % len(colors)]
+        out += blob([(bx, by), (bx + 160, by - 6), (bx + 170, by - 110), (bx + 8, by - 104)], c_, 5, seed + k)
+        out += ticks(bx + 10, by - 100, bx + 160, by - 6, 14, seed + 20 + k, 14, 2.2, INK, angle=1.2 + rr.random() * 0.4, opacity=0.5)
+        out += ink([(bx + 50, by + 2), (bx + 56, by - 108)], 6, seed + 40 + k, "#e8d8a8", taper=False)
+        out += ink([(bx + 118, by - 2), (bx + 122, by - 110)], 6, seed + 50 + k, "#e8d8a8", taper=False)
+    return out
+
+
+def belly_window(x, y, r, seed, skin="#e8b090", skin_dark="#b87a60", open_=True):
+    """St. Martin's healed gastric fistula, drawn clinically: a round patch of bare skin where the shirt is pulled
+    aside, a pink ring and a small dark opening (no blood). open_=False shows it covered by a folded linen compress.
+    (x, y) = centre of the opening."""
+    out = blob(ellipse_pts(x, y, r * 1.9, r * 1.7, 14, seed, 0.06), skin, 5, seed + 1)
+    out += poly([(x + r * 0.5, y - r * 1.7), (x + r * 1.9, y - r * 0.5), (x + r * 1.6, y + r * 1.3), (x + r * 0.7, y + r * 1.6)],
+                skin_dark, seed + 2, opacity=0.45)
+    out += blob(ellipse_pts(x, y, r * 0.95, r * 0.85, 12, seed + 4, 0.1), "#e87a8a", 4, seed + 5)
+    if open_:
+        out += blob(ellipse_pts(x + r * 0.05, y + r * 0.05, r * 0.52, r * 0.46, 10, seed + 6, 0.1), "#4a0e1e", 2, seed + 7)
+    else:
+        out += blob(rect_pts(x - r * 1.2, y - r * 1.0, r * 2.4, r * 2.0, 2), "#f4f0e6", 4, seed + 7)
+        out += dash_rows(x - r * 0.9, y - r * 0.7, x + r * 0.9, y + r * 0.7, 3, seed + 8, 8, 6, 1.8, INK, 0.35)
+    out += ticks(x - r * 1.4, y - r * 1.3, x + r * 1.4, y + r * 1.3, 8, seed + 9, 8, 1.8, INK_RED, opacity=0.45)
+    out += glint(x - r * 0.4, y - r * 0.4, r * 0.2)
+    return out
+
+
+def food_string(x0, y0, x1, y1, seed, food="beef", sag=40, s=1.0):
+    """A silk thread from (x0, y0) (the doctor's fingers) to a morsel of food hanging at (x1, y1)."""
+    mx, my = (x0 + x1) / 2, max(y0, y1) + sag
+    out = ink([(x0, y0), (mx, my), (x1, y1)], 2.6 * s, seed, "#f4f0e6", taper=False, wobble=0.3)
+    out += ink([(x0, y0 + 2), (mx, my + 2), (x1, y1 + 2)], 1.2 * s, seed + 1, INK, taper=False, wobble=0.3, opacity=0.5)
+    out += food_morsel(x1, y1 + 30 * s, 34 * s, seed + 2, food)
+    return out
+
+
+def food_morsel(x, y, r, seed, food="beef", dissolve=0.0):
+    """A chunk of beef / bread / cabbage leaf; dissolve 0..1 shrinks it and frays the edges."""
+    k = 1 - 0.65 * dissolve
+    if food == "bread":
+        col, dark = "#e8b86a", "#b8803a"
+    elif food == "cabbage":
+        col, dark = "#9ad06a", "#5a9a3a"
+    else:
+        col, dark = "#c84a4a", "#8a2a2a"
+    out = blob(ellipse_pts(x, y, r * k * 1.2, r * k, 10, seed, 0.25 + 0.3 * dissolve), col, 4, seed + 1)
+    out += poly([(x, y - r * k), (x + r * k * 1.2, y), (x + r * k * 0.6, y + r * k), (x, y + r * k * 0.3)], dark, seed + 2, opacity=0.55)
+    if food == "beef":
+        out += ink([(x - r * k * 0.8, y - r * k * 0.2), (x, y + r * k * 0.1), (x + r * k * 0.7, y - r * k * 0.3)], 3, seed + 3, "#f4e0d0")
+    elif food == "cabbage":
+        out += ink([(x - r * k, y), (x + r * k, y)], 3, seed + 3, "#e8f8c8")
+    else:
+        out += dots(x - r * k * 0.8, y - r * k * 0.6, x + r * k * 0.8, y + r * k * 0.6, 6, seed + 3, 2.5, dark, 0.8)
+    if dissolve > 0:
+        out += dots(x - r * 1.6, y - r * 0.4, x + r * 1.6, y + r * 1.4, int(6 + 14 * dissolve), seed + 4, 3, col, 0.7)
+    return out
+
+
+def gastric_vial(x, y, h, seed, dissolve=0.0, liquid="#e8d870", glass="#cfeaf0", warm=True):
+    """A corked glass vial of gastric juice with a piece of beef dissolving in it; (x, y) = bottom centre.
+    warm=True adds little heat wavy lines (Beaumont kept the vials at body temperature)."""
+    w = h * 0.34
+    out = blob([(x - w / 2, y - h), (x + w / 2, y - h), (x + w / 2, y - 20), (x, y), (x - w / 2, y - 20)], glass, 5, seed, opacity=0.9)
+    out += blob([(x - w / 2 + 6, y - h * 0.62), (x + w / 2 - 6, y - h * 0.62), (x + w / 2 - 6, y - 22), (x, y - 6), (x - w / 2 + 6, y - 22)],
+                liquid, 0, seed + 1, opacity=0.85)
+    out += ink([(x - w / 2 + 6, y - h * 0.62), (x + w / 2 - 6, y - h * 0.62)], 3, seed + 2, INK, opacity=0.5)
+    out += food_morsel(x, y - h * 0.3, w * 0.3, seed + 3, "beef", dissolve)
+    out += blob(rect_pts(x - w * 0.42, y - h - 50, w * 0.84, 60, 1), "#a0703a", 4, seed + 4)
+    out += glint(x - w * 0.25, y - h * 0.8, w * 0.12)
+    if warm:
+        for k in (-1, 1):
+            xx = x + k * w * 0.9
+            out += ink([(xx, y - h * 0.2), (xx + 12, y - h * 0.4), (xx - 8, y - h * 0.6), (xx + 6, y - h * 0.8)], 4, seed + 10 + k, "#e8743a", opacity=0.8)
+    return out
+
+
+def vial_rack(x, y, seed, n=4, dissolve=(0.0, 0.3, 0.6, 0.9), wood="#7a4426"):
+    """A wooden rack of gastric-juice vials, the meat in each a little more dissolved; (x, y) = bottom-left."""
+    out = ""
+    for k in range(n):
+        out += gastric_vial(x + 60 + k * 120, y - 40, 230, seed + k * 20, dissolve=dissolve[k % len(dissolve)], warm=False)
+    out += blob(rect_pts(x, y - 120, n * 120 + 20, 26, 1), wood, 4, seed + 100)
+    out += blob(rect_pts(x - 10, y - 40, n * 120 + 40, 44, 1), wood, 5, seed + 101)
+    out += poly([(x - 10, y - 4), (x + n * 120 + 30, y - 4), (x + n * 120 + 30, y + 4), (x - 10, y + 4)], "#3a1e0e", seed + 102, opacity=0.6)
+    return out
+
+
+def shovel(x, y, seed, angle=0.15, s=1.0, wood="#8a5a30", metal="#7a828c"):
+    """A spade stuck in the ground; (x, y) = blade tip."""
+    out = f'<g transform="translate({x:.1f},{y:.1f}) rotate({math.degrees(angle):.1f}) scale({s:.3f})">'
+    out += blob([(-60, -150), (60, -150), (58, -30), (0, 10), (-58, -30)], metal, 5, seed)
+    out += poly([(10, -150), (60, -150), (58, -30), (10, 0)], "#4a525a", seed + 1, opacity=0.5)
+    out += blob(rect_pts(-14, -620, 28, 480, 2), wood, 4, seed + 2)
+    out += blob([(-60, -640), (60, -640), (50, -600), (-50, -600)], wood, 4, seed + 3)
+    out += "</g>"
+    return out
+
+
+def grave_pit(x, y, w, seed, earth="#4a3020", dark="#24160e", mound="#5a3a24"):
+    """A deep open grave seen from the front: a dark slot with earthen walls and a mound of dug soil beside it.
+    (x, y) = centre of the top edge."""
+    out = blob([(x - w / 2, y), (x + w / 2, y - 6), (x + w / 2 - 20, y + 120), (x - w / 2 + 20, y + 124)], dark, 5, seed)
+    out += poly([(x - w / 2, y), (x - w / 2 + 70, y + 10), (x - w / 2 + 80, y + 122), (x - w / 2 + 20, y + 124)], earth, seed + 1)
+    out += ticks(x - w / 2, y + 10, x + w / 2, y + 118, 14, seed + 2, 12, 2.0, "#8a6a4a", opacity=0.6)
+    out += blob([(x + w / 2 + 10, y + 10), (x + w / 2 + 80, y - 120), (x + w / 2 + 220, y - 160), (x + w / 2 + 360, y - 60),
+                 (x + w / 2 + 400, y + 20)], mound, 5, seed + 3)
+    out += dots(x + w / 2 + 60, y - 130, x + w / 2 + 380, y + 10, 26, seed + 4, 4, "#2a1a10", 0.5)
+    return out
+
+
+def grave_cross(x, y, h, seed, wood="#e8e0cc", shade="#a8a090"):
+    """A plain wooden churchyard cross; (x, y) = foot."""
+    out = blob(rect_pts(x - 18, y - h, 36, h, 2), wood, 5, seed)
+    out += blob(rect_pts(x - h * 0.3, y - h * 0.78, h * 0.6, 32, 2), wood, 5, seed + 1)
+    out += poly([(x + 4, y - h), (x + 18, y - h), (x + 18, y), (x + 4, y)], shade, seed + 2, opacity=0.6)
+    return out
+

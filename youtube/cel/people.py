@@ -318,6 +318,19 @@ def head_svg(c, expr="neutral"):
         out += blob(plume, fc2, 4, s + 182)
         out += ink([(cx + rx * 0.6, cy - ry * 1.0), (cx + rx * 1.1, cy - ry * 1.3), (cx + rx * 1.55, cy - ry * 1.5)], 3, s + 183, INK, opacity=0.6)
         out += glint(cx - rx * 0.4, cy - ry * 1.1, 12)
+    elif hat == "tuque":
+        # knitted voyageur stocking cap with a long tip flopping to one side and a tassel (h012); hat_band = knit stripe
+        hc2, band = c["hat_color"], c.get("hat_band", "#f4ead2")
+        out += blob([(cx - rx * 1.02, cy - ry * 0.5), (cx - rx * 0.9, cy - ry * 1.05), (cx - rx * 0.2, cy - ry * 1.32), (cx + rx * 0.6, cy - ry * 1.3),
+                     (cx + rx * 1.25, cy - ry * 1.05), (cx + rx * 1.6, cy - ry * 0.7), (cx + rx * 1.5, cy - ry * 0.55), (cx + rx * 1.05, cy - ry * 0.75),
+                     (cx + rx * 1.02, cy - ry * 0.5), (cx, cy - ry * 0.62)], hc2, 5, s + 184)
+        out += poly([(cx + rx * 0.2, cy - ry * 1.28), (cx + rx * 1.25, cy - ry * 1.02), (cx + rx * 1.55, cy - ry * 0.66), (cx + rx * 0.7, cy - ry * 0.9)],
+                    "#000000", s + 185, opacity=0.18)
+        out += ink([(cx - rx * 1.0, cy - ry * 0.62), (cx, cy - ry * 0.74), (cx + rx * 1.0, cy - ry * 0.62)], 22, s + 186, band, taper=False)
+        out += ink([(cx - rx * 0.98, cy - ry * 0.52), (cx, cy - ry * 0.63), (cx + rx * 0.98, cy - ry * 0.52)], 3.5, s + 187, INK, opacity=0.5)
+        out += ticks(cx - rx * 0.8, cy - ry * 1.15, cx + rx * 0.9, cy - ry * 0.8, 16, s + 188, 10, 2.0, INK, angle=1.5, opacity=0.35)
+        out += blob(ellipse_pts(cx + rx * 1.58, cy - ry * 0.55, 30, 30, 10, s + 189, 0.2), band, 4, s + 190)
+        out += glint(cx - rx * 0.45, cy - ry * 1.1, 12)
     elif hat == "surgcap":
         # plain cotton surgeon's cap (h009)
         hc2 = c["hat_color"]
@@ -396,6 +409,15 @@ def body_svg(c, pose="stand"):
     elif c["collar"] == "gown":
         out += blob([(cx - sw, top + 40), (cx + sw, top + 40), (cx + sw * 1.1, BODY_H - 60), (cx - sw * 1.1, BODY_H - 60)], c["coat"], 6, s + 20)
         out += dash_rows(cx - sw * 0.8, top + 120, cx + sw * 0.8, BODY_H - 120, 9, s + 21, 10, 22, 2.0, INK, 0.3)
+    if c.get("sash"):
+        # woven voyageur sash tied at the waist, fringed ends hanging on one side (h012)
+        sc_, sc2 = c["sash"], c.get("sash2", "#e8b83a")
+        wy = hip - 120
+        out += blob([(cx - sw * belly * 0.97, wy - 40), (cx + sw * belly * 0.97, wy - 40), (cx + sw * 0.92, wy + 40), (cx - sw * 0.92, wy + 40)], sc_, 5, s + 700)
+        for k in range(-3, 4):
+            out += ink([(cx + k * sw * 0.26 - 16, wy - 30), (cx + k * sw * 0.26, wy), (cx + k * sw * 0.26 - 16, wy + 30)], 6, s + 701 + k, sc2, taper=False)
+        out += blob([(cx - sw * 0.55, wy + 10), (cx - sw * 0.35, wy + 20), (cx - sw * 0.38, wy + 200), (cx - sw * 0.6, wy + 190)], sc_, 4, s + 710)
+        out += ticks(cx - sw * 0.62, wy + 195, cx - sw * 0.36, wy + 235, 9, s + 711, 26, 3.0, sc2, angle=1.57, opacity=0.9)
     # neck
     out += blob([(cx - 48, ny - 30), (cx + 48, ny - 30), (cx + 52, top + 10), (cx - 52, top + 10)], c["skin_dark"], 4, s + 22)
     if c["collar"] == "ruff":

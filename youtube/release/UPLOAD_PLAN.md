@@ -4370,5 +4370,24 @@ Educational only — not medical advice. If you have symptoms, see a healthcare 
 - Custom thumbnail: `h011-ether/h011-ether-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
 - Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
 
+### h012-stmartin — English
+- File: `h012-stmartin/h012-stmartin-en.mp4`
+- Video language: English
+- Subtitles file: `h012-stmartin/h012-stmartin-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `He Lived With a Hole in His Stomach for 58 Years #Shorts`
+- Description:
+```
+Mackinac Island, 1822: a gun goes off by accident and leaves young fur-trade worker Alexis St. Martin with an opening into his stomach that never fully closes. Army surgeon William Beaumont uses it to show that digestion is chemistry, but Alexis was more servant than patient, and his family made sure no doctor got his stomach after he died in 1880.
+
+Sources: Britannica, William Beaumont (https://www.britannica.com/biography/William-Beaumont) · Smithsonian Magazine (https://www.smithsonianmag.com/smart-news/grisly-story-human-guinea-pig-alexis-st-martin-180963520/) · Beaumont W., Experiments and Observations on the Gastric Juice (1833), NLM (https://collections.nlm.nih.gov/ocr/nlm:nlmuid-2543009R-bk) · WashU Becker Library (https://becker.wustl.edu/news/william-beaumonts-momentous-and-unethical-experiments/) · Cal Lutheran (https://earth.callutheran.edu/Academic_Programs/Departments/Biology/Anatomy/hole_in_stomach.html) · Wikipedia, Alexis St. Martin (https://en.wikipedia.org/wiki/Alexis_St._Martin)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#medicalhistory #digestion #strangecases #history #shorts
+```
+- Tags: `Alexis St. Martin, William Beaumont, hole in stomach, gastric fistula, history of digestion, Mackinac Island, stomach acid, medical ethics, strange medical cases, sketch clinic`
+- Custom thumbnail: `h012-stmartin/h012-stmartin-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Strange Medical Cases** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).
