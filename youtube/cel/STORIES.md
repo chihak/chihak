@@ -51,7 +51,7 @@ Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C
 - [B] Why do we get goosebumps? — curiosity: high (covered as sketch ep; only with a new story angle)
 - [B] What happens if you swallow gum? — curiosity: very high (myth: 7 years) — done: h007-gum [stream B]
 - [B] Why do we dream? — curiosity: very high
-- [B] What happens if you crack your knuckles for 60 years? (Donald Unger's one-hand experiment, Ig Nobel 2009) — curiosity: high (our top Short topic)
+- [B] What happens if you crack your knuckles for 60 years? (Donald Unger's one-hand experiment, Ig Nobel 2009) — curiosity: high (our top Short topic) — in progress: h013-knuckles [stream B]
 - [B] Why does your stomach drop on a rollercoaster? — curiosity: medium-high
 - [B] What happens if you stop drinking water? — curiosity: high
 - [B] Why do onions make you cry? — curiosity: high
