@@ -4389,5 +4389,25 @@ Educational only — not medical advice. If you have symptoms, see a healthcare 
 - Custom thumbnail: `h012-stmartin/h012-stmartin-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
 - Playlist: **Strange Medical Cases** (create it if missing; also add to **All Sketch Clinic Shorts**)
 
+### h013-knuckles — English
+- File: `h013-knuckles/h013-knuckles-en.mp4`
+- Video language: English
+- Subtitles file: `h013-knuckles/h013-knuckles-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `He Cracked One Hand's Knuckles for 50 Years #Shorts`
+- Description:
+```
+Does cracking your knuckles cause arthritis? Allergist Donald Unger cracked only his left hand at least twice a day for 50 years, leaving the right as a control, and found no arthritis in either hand, a result that won him a 2009 Ig Nobel Prize.
+The pop is a gas cavity forming in the joint fluid (the exact sound is still debated); a 2011 study of 215 people also found no arthritis link, but see a doctor if a joint hurts, swells or gets stiff.
+
+Sources: Unger DL, Arthritis Rheum 1998;41:949-950 (doi:10.1002/1529-0131(199805)41:5<949::AID-ART36>3.0.CO;2-3) · Kawchuk GN et al., PLoS One 2015 (doi:10.1371/journal.pone.0119470) · deWeber K et al., J Am Board Fam Med 2011 (doi:10.3122/jabfm.2011.02.100156) · Castellanos J, Axelrod D, Ann Rheum Dis 1990 (doi:10.1136/ard.49.5.308) · Harvard Health (https://www.health.harvard.edu/blog/knuckle-cracking-annoying-and-harmful-or-just-annoying-2018051413797) · Live Science (https://www.livescience.com/9729-knuckle-cracking-ig-nobel-prize.html)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#knucklecracking #arthritis #bodyfacts #igNobel #shorts
+```
+- Tags: `knuckle cracking, does cracking knuckles cause arthritis, Donald Unger, Ig Nobel Prize, joint popping, why do knuckles crack, hand arthritis, joint cavitation, why does my body do that, sketch clinic`
+- Custom thumbnail: `h013-knuckles/h013-knuckles-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Why Does My Body Do That?** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).
