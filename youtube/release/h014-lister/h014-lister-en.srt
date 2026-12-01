@@ -1,0 +1,56 @@
+1
+00:00:00,250 --> 00:00:07,397
+Glasgow, 1865. A cart rolls over an eleven-year-old's leg. The broken bone pokes through the skin.
+
+2
+00:00:07,517 --> 00:00:11,741
+That usually means the saw. Nearly half of Lister's amputation patients died.
+
+3
+00:00:11,861 --> 00:00:15,615
+Surgeons wore old coats crusted with blood. Pus was called laudable.
+
+4
+00:00:15,735 --> 00:00:18,551
+Professor Joseph Lister suspects something invisible.
+
+5
+00:00:18,671 --> 00:00:22,703
+A chemist friend shows him Louis Pasteur's work: living germs make things rot.
+
+6
+00:00:22,823 --> 00:00:26,407
+And the town of Carlisle had tamed its sewage stink with carbolic acid.
+
+7
+00:00:26,527 --> 00:00:31,029
+So for the boy, James Greenlees, Lister tries it: lint soaked in carbolic acid.
+
+8
+00:00:31,149 --> 00:00:34,370
+The dressing is changed again and again. No rot. No fever.
+
+9
+00:00:34,490 --> 00:00:37,071
+Six weeks later, James walks out on both legs.
+
+10
+00:00:37,191 --> 00:00:41,437
+In 1867, Lister publishes. Many surgeons scoff.
+
+11
+00:00:41,557 --> 00:00:45,546
+But his amputation deaths fall from nearly one in two to about one in seven.
+
+12
+00:00:45,666 --> 00:00:49,357
+His carbolic spray? He later said he was ashamed he'd ever recommended it.
+
+13
+00:00:49,477 --> 00:00:54,831
+The twist? In 1879, an antiseptic was named after him: Listerine.
+
+14
+00:00:54,951 --> 00:00:59,047
+Clean hands, clean tools, clean wounds: modern surgery starts with Lister.
+

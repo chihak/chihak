@@ -4481,5 +4481,24 @@ Educational only — not medical advice. If you have symptoms, see a healthcare 
 - Custom thumbnail: `h013-knuckles/h013-knuckles-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
 - Playlist: **Why Does My Body Do That?** (create it if missing; also add to **All Sketch Clinic Shorts**)
 
+### h014-lister — English
+- File: `h014-lister/h014-lister-en.mp4`
+- Video language: English
+- Subtitles file: `h014-lister/h014-lister-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `How a Sewage Chemical Saved a Boy's Leg #Shorts`
+- Description:
+```
+Glasgow, August 1865: 11-year-old James Greenlees arrives with an open leg fracture, then often a death sentence. Joseph Lister, inspired by Pasteur's germ theory and by carbolic acid's use on Carlisle's sewage, dresses the wound with carbolic-soaked lint, and the boy walks out six weeks later. Lister's amputation deaths fell from about 45% to 15%, though rivals disputed his numbers.
+
+Sources: RCPSG Lister exhibition (https://heritage.rcpsg.ac.uk/exhibits/show/lister-exhibition/lister-antiseptic-practice) · Lister J. Lancet 1867, "On the antiseptic principle" (https://sourcebooks.web.fordham.edu/mod/1867lister.asp) · Tröhler U. J R Soc Med 2015;108:280-287 (https://pmc.ncbi.nlm.nih.gov/articles/PMC4530413/) · Hektoen International (https://hekint.org/2017/01/22/joseph-lister-and-the-story-of-antiseptic-surgery/) · History Today (https://www.historytoday.com/node/53700) · RCS England, Frock coats to scrubs (https://www.rcseng.ac.uk/library-and-publications/library/blog/frock-coats-to-scrubs) · Smithsonian NMAH, Listerine (https://www.si.edu/object/listerine:nmah_1170944)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#medicalhistory #josephlister #antiseptic #history #shorts
+```
+- Tags: `Joseph Lister, antiseptic surgery, carbolic acid, James Greenlees, history of surgery, germ theory, Louis Pasteur, Listerine, medical history, sketch clinic`
+- Custom thumbnail: `h014-lister/h014-lister-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).
