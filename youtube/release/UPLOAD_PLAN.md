@@ -4308,312 +4308,80 @@ Sources : https://www.nobelprize.org/prizes/physics/1901/perspectives/ ; https:/
 ```
 - Tags: `X線, レントゲン, 最初のX線写真, 医学の歴史, 放射線, 偶然の発見, ノーベル賞, 雑学, 歴史, sketch clinic`
 
-### h001-semmelweis — English
-- File: `h001-semmelweis/h001-semmelweis-en.mp4`
+### ep65-asparagus-pee — English
+- File: `ep65-asparagus-pee/ep65-asparagus-pee-en.mp4`
 - Video language: English
-- Subtitles file: `h001-semmelweis/h001-semmelweis-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `He Was Locked Up For Telling Doctors To Wash Their Hands #Shorts`
+- Subtitles file: `ep65-asparagus-pee/ep65-asparagus-pee-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `What Happens When You Eat Asparagus? (Most People Can't Smell It) #Shorts`
 - Description:
 ```
-In 1847 Ignaz Semmelweis showed that doctors' unwashed hands were killing new mothers in Vienna — and the medical world never forgave him.
+Asparagus makes pee smell. But most people can't smell it.
+Asparagus contains a sulfur compound, asparagusic acid. Your body breaks it down into smelly, volatile sulfur compounds such as methanethiol and dimethyl sulfide (think rotten or cooked cabbage), and the smell can show up in your pee within about half an hour.
+The weird part: not everyone can smell it. In a 2016 BMJ study of nearly 7,000 people, about 6 in 10 said they couldn't. Scientists linked this 'asparagus anosmia' to small genetic differences in a region with smell-receptor genes. Some people may also produce less of the smell in the first place.
+Asparagus pee is harmless. But if your pee smells bad without an obvious reason and it burns when you pee, you need to go more often, or you have a fever or back/side pain, see a doctor: it could be a urinary tract infection.
+Study: Markt SC et al., BMJ 2016;355:i6071.
+Educational only - not medical advice. If you have symptoms, see a healthcare professional.
 
-Sources: Best M, Neuhauser D. Ignaz Semmelweis and the birth of infection control. Qual Saf Health Care 2004;13:233-4 (https://doi.org/10.1136/qhc.13.3.233) · Encyclopaedia Britannica, "Ignaz Semmelweis" (https://www.britannica.com/biography/Ignaz-Semmelweis)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#medicalhistory #semmelweis #handwashing #history #shorts
+#asparagus #pee #bodyfacts #genetics #Shorts
 ```
-- Tags: `Semmelweis, medical history, history of medicine, handwashing, childbed fever, germ theory, Vienna 1847, doctor story, animated history, sketch clinic`
-- Custom thumbnail: `h001-semmelweis/h001-semmelweis-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
+- Tags: `asparagus pee, why does asparagus make pee smell, asparagus anosmia, asparagusic acid, pee smell, sense of smell, genetics, body facts, how the body works, sketch clinic`
 
-### h002-forssmann — English
-- File: `h002-forssmann/h002-forssmann-en.mp4`
-- Video language: English
-- Subtitles file: `h002-forssmann/h002-forssmann-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `He Pushed a Tube Into His Own Heart, and Got Pushed Out #Shorts`
+### ep65-asparagus-pee — Spanish  *(Phase 2 — only if the user asks)*
+- File: `ep65-asparagus-pee/ep65-asparagus-pee-es.mp4`
+- Video language: Spanish
+- Subtitles file: `ep65-asparagus-pee/ep65-asparagus-pee-es.srt` (Subtitles → Add language: Spanish → Upload file → With timing)
+- Title: `¿Qué pasa cuando comes espárragos? (Casi nadie huele esto) #Shorts`
 - Description:
 ```
-In 1929 a 25-year-old trainee surgeon, Werner Forssmann, fed a catheter through a vein in his own arm into his heart and walked to the X-ray room to prove it. He was dismissed by the surgical elite, then shared the 1956 Nobel Prize. (Accounts of the nurse's role differ; we follow Forssmann's own later account.)
+El espárrago hace oler el pis. Pero la mayoría no lo huele.
+El espárrago contiene un compuesto de azufre, el ácido asparagúsico. Tu cuerpo lo descompone en compuestos volátiles de azufre como el metanotiol y el sulfuro de dimetilo (olor a col podrida o cocida), y el olor puede aparecer en el pis en una media hora.
+Lo raro: no todo el mundo lo huele. En un estudio del BMJ de 2016 con casi 7.000 personas, unas 6 de cada 10 dijeron no olerlo. Los científicos lo vincularon a pequeñas diferencias genéticas en una zona con genes de receptores del olfato. Además, algunas personas quizá produzcan menos olor.
+El pis de espárrago es inofensivo. Pero si tu pis huele mal sin motivo claro y además arde al orinar, orinas con más frecuencia o tienes fiebre o dolor en la espalda o el costado, ve al médico: podría ser una infección urinaria.
+Estudio: Markt SC et al., BMJ 2016;355:i6071.
+Solo con fines educativos: no es consejo médico. Si tienes síntomas, consulta a un profesional de la salud.
 
-Sources: Nobel Prize, "Werner Forssmann – Biographical" (https://www.nobelprize.org/prizes/medicine/1956/forssmann/biographical/) · Humboldt-Universität zu Berlin, Nobel laureates: Werner Forssmann (https://www.hu-berlin.de/en/about/history/nobel-laureates/forssmann) · Werner Forssmann and catheterization of the heart, 1929. Ann Thorac Surg 1990;49(3):497-9 (https://doi.org/10.1016/0003-4975(90)90272-8) · Encyclopaedia Britannica, "Werner Forssmann" (https://www.britannica.com/biography/Werner-Forssmann)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#medicalhistory #forssmann #cardiology #history #shorts
+#esparrago #orina #cuerpohumano #genetica #Shorts
 ```
-- Tags: `Werner Forssmann, cardiac catheterization, medical history, history of medicine, self-experiment, Nobel Prize 1956, heart catheter, 1929, animated history, sketch clinic`
-- Custom thumbnail: `h002-forssmann/h002-forssmann-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
+- Tags: `pis de espárrago, por qué el espárrago hace oler la orina, anosmia al espárrago, ácido asparagúsico, olor de la orina, olfato, genética, cuerpo humano, datos curiosos, sketch clinic`
 
-### h003-gage — English
-- File: `h003-gage/h003-gage-en.mp4`
-- Video language: English
-- Subtitles file: `h003-gage/h003-gage-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `How a Man Survived an Iron Rod Through His Skull #Shorts`
+### ep65-asparagus-pee — French  *(Phase 2 — only if the user asks)*
+- File: `ep65-asparagus-pee/ep65-asparagus-pee-fr.mp4`
+- Video language: French
+- Subtitles file: `ep65-asparagus-pee/ep65-asparagus-pee-fr.srt` (Subtitles → Add language: French → Upload file → With timing)
+- Title: `Que se passe-t-il quand tu manges des asperges ? (Peu le sentent) #Shorts`
 - Description:
 ```
-In 1848 a blast sent a 13-pound iron rod through the head of Vermont railway foreman Phineas Gage, and he survived. Textbooks remember him as the man who lost his personality; historians later showed he spent about seven years driving stagecoaches in Chile, a sign of real recovery.
+L'asperge fait sentir le pipi. Mais la plupart des gens ne le sentent pas.
+L'asperge contient un composé soufré, l'acide asparagusique. Ton corps le décompose en composés soufrés volatils comme le méthanethiol et le sulfure de diméthyle (odeur de chou pourri ou cuit), et l'odeur peut arriver dans le pipi en une demi-heure environ.
+Le plus bizarre : tout le monde ne la sent pas. Dans une étude du BMJ de 2016 sur près de 7 000 personnes, environ 6 sur 10 disaient ne pas la sentir. Les chercheurs ont relié cette « anosmie à l'asperge » à de petites variations génétiques dans une région riche en gènes de récepteurs olfactifs. Certaines personnes en produisent peut-être aussi moins.
+Le pipi d'asperge est sans danger. Mais si ton urine sent mauvais sans raison évidente et que ça brûle en urinant, que tu dois uriner plus souvent, ou que tu as de la fièvre ou mal au dos ou au flanc, consulte : ce peut être une infection urinaire.
+Étude : Markt SC et al., BMJ 2016;355:i6071.
+À but éducatif uniquement, ce n'est pas un avis médical. En cas de symptômes, consulte un professionnel de santé.
 
-Sources: Encyclopaedia Britannica, "Phineas Gage" (https://www.britannica.com/print/article/1940849) · Harvard Countway Library / Warren Anatomical Museum (https://asklib.hms.harvard.edu/faq/153359) · Harlow JM 1848 case report, reprinted in J Neuropsychiatry Clin Neurosci 1999;11(2) (https://neuro.psychiatryonline.org/doi/10.1176/jnp.11.2.280) · Macmillan M, Lena ML. Rehabilitating Phineas Gage. Neuropsychol Rehabil 2010;20(5):641-58 (https://doi.org/10.1080/09602011003760527)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#phineasgage #neuroscience #medicalhistory #brain #shorts
+#asperge #urine #corpshumain #genetique #Shorts
 ```
-- Tags: `Phineas Gage, tamping iron, brain injury, frontal lobe, neuroscience history, strange medical cases, medical history, 1848, animated history, sketch clinic`
-- Custom thumbnail: `h003-gage/h003-gage-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Strange Medical Cases** (create it if missing; also add to **All Sketch Clinic Shorts**)
+- Tags: `pipi asperge, pourquoi l'asperge fait sentir l'urine, anosmie asperge, acide asparagusique, odeur urine, odorat, génétique, corps humain, le saviez-vous, sketch clinic`
 
-### h004-tickle — English
-- File: `h004-tickle/h004-tickle-en.mp4`
-- Video language: English
-- Subtitles file: `h004-tickle/h004-tickle-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `Why Can't You Tickle Yourself? (Robots Tested It) #Shorts`
+### ep65-asparagus-pee — Japanese  *(Phase 2 — only if the user asks)*
+- File: `ep65-asparagus-pee/ep65-asparagus-pee-ja.mp4`
+- Video language: Japanese
+- Subtitles file: `ep65-asparagus-pee/ep65-asparagus-pee-ja.srt` (Subtitles → Add language: Japanese → Upload file → With timing)
+- Title: `アスパラを食べると尿が臭う？（実は多くの人は気づけない）#Shorts`
 - Description:
 ```
-Otto is the most ticklish man on his street, but his own fingers do nothing. Your cerebellum predicts the feeling of your own touch and the brain turns it down. In a 1999 UCL experiment, adding a delay of a fifth of a second to a robot-delivered self-touch made it feel more ticklish.
+アスパラを食べるとおしっこが臭う。でも多くの人はそのにおいに気づけません。
+アスパラには硫黄を含むアスパラガス酸が入っています。体はこれをメタンチオールや硫化ジメチルなどの揮発性の硫黄化合物に分解し（腐った・煮たキャベツのようなにおい）、食べてから約30分でにおいが出ることもあります。
+不思議なのは、誰もが嗅げるわけではないこと。2016年のBMJ誌の約7000人の研究では、約10人中6人が嗅げないと答えました。科学者はこれを、嗅覚受容体の遺伝子が集まる領域の小さな遺伝的違いと関連づけています。そもそもにおいをあまり作らない人もいるようです。
+アスパラ尿は無害です。ただ、はっきりした理由なく尿が臭い上に、排尿時の痛み、頻尿、発熱、背中やわき腹の痛みがある場合は受診を。尿路感染症の可能性があります。
+研究：Markt SC et al., BMJ 2016;355:i6071
+教育目的の情報であり、医療アドバイスではありません。症状がある場合は医療機関を受診してください。
 
-Sources: Blakemore SJ, Wolpert DM, Frith CD. Central cancellation of self-produced tickle sensation. Nat Neurosci 1998;1(7):635-640 (https://doi.org/10.1038/2870) · Blakemore SJ, Frith CD, Wolpert DM. Spatio-temporal prediction modulates the perception of self-produced stimuli. J Cogn Neurosci 1999;11(5):551-559 (https://doi.org/10.1162/089892999563607) · Blakemore SJ, Wolpert D, Frith C. Why can't you tickle yourself? Neuroreport 2000;11(11):R11-16 (https://pubmed.ncbi.nlm.nih.gov/10943682/) · UCL News (https://www.ucl.ac.uk/news/headlines/2016/sep/why-cant-i-tickle-myself) · NHS, Pins and needles (https://www.nhs.uk/conditions/pins-and-needles/)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#tickle #brain #neuroscience #whydoesmybodydothat #shorts
+#アスパラガス #おしっこ #体の雑学 #遺伝子 #Shorts
 ```
-- Tags: `why can't you tickle yourself, tickling, tickle, cerebellum, brain, neuroscience, body facts, why does my body do that, animated science, sketch clinic`
-- Custom thumbnail: `h004-tickle/h004-tickle-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Why Does My Body Do That?** (create it if missing; also add to **All Sketch Clinic Shorts**)
+- Tags: `アスパラ 尿 におい, アスパラガス おしっこ 臭い, アスパラガス酸, 嗅覚, 遺伝子, 尿のにおい, 体の雑学, 雑学, 健康, sketch clinic`
 
-### h005-marshall — English
-- File: `h005-marshall/h005-marshall-en.mp4`
-- Video language: English
-- Subtitles file: `h005-marshall/h005-marshall-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `He Drank Bacteria to Prove Doctors Wrong #Shorts`
-- Description:
-```
-In July 1984, Perth doctor Barry Marshall drank a broth of the spiral bacterium now called Helicobacter pylori to show it could attack a healthy stomach. Ten days later a scope found gastritis and the bacteria. He never got an ulcer, but the idea held up, and he shared the 2005 Nobel Prize with pathologist Robin Warren.
-
-Sources: Marshall BJ, Armstrong JA, McGechie DB, Glancy RJ. Attempt to fulfil Koch's postulates for pyloric Campylobacter. Med J Aust 1985;142(8):436-439 (https://doi.org/10.5694/j.1326-5377.1985.tb113443.x) · Nobel Prize in Physiology or Medicine 2005 (https://www.nobelprize.org/prizes/medicine/2005/summary/) · Lasker Foundation, "Gut feeling" (https://laskerfoundation.org/gut-feeling/) · The Scientist, "Testing the most curious subject — oneself" (https://www.the-scientist.com/testing-the-most-curious-subject----oneself-58213) · Med J Aust 2005;183(11), "The 2005 Nobel Prize in physiology or medicine" (https://www.mja.com.au/journal/2005/183/11/2005-nobel-prize-physiology-or-medicine)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#medicalhistory #hpylori #ulcer #nobelprize #shorts
-```
-- Tags: `Barry Marshall, Helicobacter pylori, H. pylori, stomach ulcer, gastritis, self-experiment, medical history, Nobel Prize 2005, Robin Warren, animated history, sketch clinic`
-- Custom thumbnail: `h005-marshall/h005-marshall-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
-
-### h006-hiccups — English
-- File: `h006-hiccups/h006-hiccups-en.mp4`
-- Video language: English
-- Subtitles file: `h006-hiccups/h006-hiccups-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `He Hiccuped for 68 Years Straight #Shorts`
-- Description:
-```
-In 1922 Iowa farmer Charles Osborne lifted a 350-pound hog, fell, and started hiccuping — about 40 times a minute at first, later about 20. Doctors never found a cure; one thought the fall had burst a tiny blood vessel in his brain, but that was never proven.
-The hiccups finally stopped in 1990 after an estimated 430 million, the longest attack Guinness World Records has recorded. Most hiccups stop on their own within minutes; see a doctor if yours last more than 48 hours.
-
-Sources: Guinness World Records, "Longest attack of hiccups" (https://www.guinnessworldrecords.com/world-records/longest-attack-of-hiccups) · Guinness World Records news, July 2023 (https://www.guinnessworldrecords.com/news/2023/7/extreme-measures-person-with-68-year-attack-of-hiccups-took-to-try-and-stop-them-754877) · Smithsonian Magazine, "The Curious Case of Charles Osborne, Who Hiccuped for 68 Years Straight" (https://www.smithsonianmag.com/history/the-curious-case-of-charles-osborne-who-hiccuped-for-68-years-straight-180980232/) · Little Village, "Lifting a heavy hog led to 68 years of hiccups" (https://littlevillagemag.com/peak-iowa-longest-hiccups/) · NHS, Hiccups (https://www.nhs.uk/conditions/hiccups/) · Mayo Clinic, Hiccups (https://www.mayoclinic.org/diseases-conditions/hiccups/symptoms-causes/syc-20352613)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#hiccups #strangemedicalcases #medicalhistory #guinnessworldrecords #shorts
-```
-- Tags: `Charles Osborne, hiccups, longest hiccups, 68 years of hiccups, Guinness World Records, diaphragm, strange medical cases, medical history, why do we hiccup, animated story, sketch clinic`
-- Custom thumbnail: `h006-hiccups/h006-hiccups-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Strange Medical Cases** (create it if missing; also add to **All Sketch Clinic Shorts**)
-
-### h007-gum — English
-- File: `h007-gum/h007-gum-en.mp4`
-- Video language: English
-- Subtitles file: `h007-gum/h007-gum-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `What Happens If You Swallow Gum? (Not 7 Years) #Shorts`
-- Description:
-```
-Pip swallows his gum and Grandpa says it will stay inside him for seven years. It won't: the rubbery gum base can't be digested, but your gut squeezes it along and it usually comes out within a few days. The real risk is rare: in 1998, doctors described three children whose daily swallowed gum, plus constipation, built up into a blockage.
-
-Sources: Mayo Clinic, Swallowing gum: Is it harmful? (https://www.mayoclinic.org/digestive-system/expert-answers/faq-20058446) · Mayo Clinic Minute, Does gum get stuck in your stomach? (https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-does-gum-get-stuck-in-your-stomach/) · Scientific American, Fact or Fiction?: Chewing Gum Takes Seven Years to Digest (https://www.scientificamerican.com/article/fact-or-fiction-chewing-gum-takes-seven-years-to-digest/) · Milov DE et al. Chewing gum bezoars of the gastrointestinal tract. Pediatrics 1998;102(2):e22 (https://doi.org/10.1542/peds.102.2.e22) · Nemours KidsHealth, Swallowed gum (https://kidshealth.org/en/parents/swallowed-gum.html) · NHS, Bowel obstruction (https://www.nhs.uk/conditions/intestinal-obstruction/)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#gum #digestion #mythbusting #whydoesmybodydothat #shorts
-```
-- Tags: `what happens if you swallow gum, swallowing gum, does gum stay 7 years, chewing gum myth, digestion, gut, body facts, why does my body do that, animated science, sketch clinic`
-- Custom thumbnail: `h007-gum/h007-gum-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Why Does My Body Do That?** (create it if missing; also add to **All Sketch Clinic Shorts**)
-
-### h008-snow — English
-- File: `h008-snow/h008-snow-en.mp4`
-- Video language: English
-- Subtitles file: `h008-snow/h008-snow-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `How a Map Found the Pump That Was Killing Soho #Shorts`
-- Description:
-```
-In 1854 cholera killed more than 500 people around Broad Street, Soho, in ten days. While most doctors blamed bad air, John Snow traced the deaths to one water pump, and the parish took its handle off on 8 September. The outbreak was already fading by then, as Snow himself said, and officials rejected his theory at first.
-
-Sources: Snow J. On the Mode of Communication of Cholera, 2nd ed., 1855 (https://epi-snow.ph.ucla.edu/) · Brody H et al. Map-making and myth-making in Broad Street. Lancet 2000;356:64-68 (https://doi.org/10.1016/S0140-6736(00)02442-9) · CDC MMWR 2004;53(34), 150th anniversary of John Snow and the pump handle (https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5334a1.htm) · MSU John Snow Archive, Snow & the pump handle (https://johnsnow.matrix.msu.edu/broadstpump/snow-the-pump-handle/) · Chave SPW. Henry Whitehead and cholera in Broad Street. Med Hist 1958;2:92-108 (https://doi.org/10.1017/S0025727300023504) · Paneth N. Epidemiology 2004;15:514-516 (https://doi.org/10.1097/01.ede.0000135915.94799.00)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#medicalhistory #johnsnow #cholera #epidemiology #shorts
-```
-- Tags: `John Snow, Broad Street pump, cholera, 1854 cholera outbreak, epidemiology, miasma theory, Soho London, public health history, medical history, animated history, sketch clinic`
-- Custom thumbnail: `h008-snow/h008-snow-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
-
-### h009-rogozov — English
-- File: `h009-rogozov/h009-rogozov-en.mp4`
-- Video language: English
-- Subtitles file: `h009-rogozov/h009-rogozov-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `He Cut Out His Own Appendix in Antarctica #Shorts`
-- Description:
-```
-In 1961 Leonid Rogozov, 27, was the only doctor at a new Soviet base in Antarctica when he got appendicitis. No plane could reach him, so under local anaesthetic, with two colleagues holding a mirror, a lamp and the instruments, he removed his own appendix in nearly two hours and was back at work within two weeks.
-
-Sources: Rogozov V, Bermel N. Auto-appendectomy in the Antarctic: case report. BMJ 2009;339:b4965 (https://doi.org/10.1136/bmj.b4965) · Rogozov LI. Self-operation. Soviet Antarctic Expedition Information Bulletin 1964;4:223-224 · LITFL, Leonid Rogozov (https://litfl.com/leonid-rogozov/) · South Pole Station history, That self-appendectomy (https://www.southpolestation.com/trivia/igy1/appendix.html)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#medicalhistory #antarctica #appendicitis #surgery #shorts
-```
-- Tags: `Leonid Rogozov, self surgery, appendectomy, appendicitis, Antarctica 1961, Novolazarevskaya, strange medical cases, medical history, animated history, sketch clinic`
-- Custom thumbnail: `h009-rogozov/h009-rogozov-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Strange Medical Cases** (create it if missing; also add to **All Sketch Clinic Shorts**)
-
-### h010-holdpee — English
-- File: `h010-holdpee/h010-holdpee-en.mp4`
-- Video language: English
-- Subtitles file: `h010-holdpee/h010-holdpee-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `What Happens If You Hold Your Pee Too Long? #Shorts`
-- Description:
-```
-In 1601 the astronomer Tycho Brahe held his urine through a banquet in Prague rather than leave the table, could barely pee afterwards, and died eleven days later. The "burst bladder" is legend; urinary retention leading to kidney failure is the likely story, and here is what holding it really does to your bladder.
-
-Sources: Kepler's account of Tycho's illness, via LiveScience (https://www.livescience.com/24835-astronomer-tycho-brahe-death.html) and Scientific American (https://www.scientificamerican.com/blog/cocktail-party-physics/cold-case-files-tycho-brahe-not-poisoned-after-all/) · 2010 exhumation mercury results, AP/Phys.org (https://phys.org/news/2010-11-danish-astronomer.pdf) · Wyner LM. Urologic demise of astronomer Tycho Brahe: a cosmic case of urinary retention. Urology 2015 (PMID 26548950) · NIDDK, Urinary Retention (https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes) · Healthdirect, Urinary retention (https://www.healthdirect.gov.au/urinary-retention) · Indiana University Human Physiology, Micturition (https://iu.pressbooks.pub/humanphys/chapter/micturition/)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#bladder #health #tychobrahe #medicalhistory #shorts
-```
-- Tags: `holding your pee, hold urine too long, bladder, urinary retention, Tycho Brahe, Tycho Brahe death, why does my body do that, medical history, animated health, sketch clinic`
-- Custom thumbnail: `h010-holdpee/h010-holdpee-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Why Does My Body Do That?** (create it if missing; also add to **All Sketch Clinic Shorts**)
-
-### h011-ether — English
-- File: `h011-ether/h011-ether-en.mp4`
-- Video language: English
-- Subtitles file: `h011-ether/h011-ether-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `How a Late Dentist Changed Surgery Forever #Shorts`
-- Description:
-```
-Boston, 16 October 1846: dentist William Morton puts young printer Gilbert Abbott to sleep with ether, and surgeon John Collins Warren removes a tumour from his jaw without a scream. The famous "no humbug" line is probably legend, and Crawford Long had quietly used ether in Georgia four years earlier.
-
-Sources: Massachusetts Historical Society (https://masshist.org/object-of-the-month/october-2016) · Mass Moments (https://massmoments.org/moment-details/boston-dentist-demonstrates-ether.html) · Harvard Gazette (https://news.harvard.edu/gazette/story/2011/10/surgical-anesthesia) · Haridas RP. "Gentlemen! This Is No Humbug". Anesthesiology 2016;124:553-560 · Hektoen International (https://hekint.org/2020/11/23/gentlemen-this-is-no-humbug/) · The Conversation, Crawford Long (https://theconversation.com/the-surprising-and-long-story-of-the-first-use-of-ether-in-surgery-113340) · Wood Library-Museum, Letheon (https://www.woodlibrarymuseum.org/wp-content/uploads/reflections/009_Letheon_Ad_by_Morton_Bause_GS.pdf) · UCL Bloomsbury Project, Robert Liston (https://www.ucl.ac.uk/bloomsbury-project/articles/individuals/liston_robert.htm)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#medicalhistory #anesthesia #etherday #history #shorts
-```
-- Tags: `Ether Day, first anesthesia, history of anesthesia, William Morton, ether dome, Massachusetts General Hospital, Crawford Long, medical history, surgery history, sketch clinic`
-- Custom thumbnail: `h011-ether/h011-ether-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
-
-### h012-stmartin — English
-- File: `h012-stmartin/h012-stmartin-en.mp4`
-- Video language: English
-- Subtitles file: `h012-stmartin/h012-stmartin-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `He Lived With a Hole in His Stomach for 58 Years #Shorts`
-- Description:
-```
-Mackinac Island, 1822: a gun goes off by accident and leaves young fur-trade worker Alexis St. Martin with an opening into his stomach that never fully closes. Army surgeon William Beaumont uses it to show that digestion is chemistry, but Alexis was more servant than patient, and his family made sure no doctor got his stomach after he died in 1880.
-
-Sources: Britannica, William Beaumont (https://www.britannica.com/biography/William-Beaumont) · Smithsonian Magazine (https://www.smithsonianmag.com/smart-news/grisly-story-human-guinea-pig-alexis-st-martin-180963520/) · Beaumont W., Experiments and Observations on the Gastric Juice (1833), NLM (https://collections.nlm.nih.gov/ocr/nlm:nlmuid-2543009R-bk) · WashU Becker Library (https://becker.wustl.edu/news/william-beaumonts-momentous-and-unethical-experiments/) · Cal Lutheran (https://earth.callutheran.edu/Academic_Programs/Departments/Biology/Anatomy/hole_in_stomach.html) · Wikipedia, Alexis St. Martin (https://en.wikipedia.org/wiki/Alexis_St._Martin)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#medicalhistory #digestion #strangecases #history #shorts
-```
-- Tags: `Alexis St. Martin, William Beaumont, hole in stomach, gastric fistula, history of digestion, Mackinac Island, stomach acid, medical ethics, strange medical cases, sketch clinic`
-- Custom thumbnail: `h012-stmartin/h012-stmartin-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Strange Medical Cases** (create it if missing; also add to **All Sketch Clinic Shorts**)
-
-### h013-knuckles — English
-- File: `h013-knuckles/h013-knuckles-en.mp4`
-- Video language: English
-- Subtitles file: `h013-knuckles/h013-knuckles-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `He Cracked One Hand's Knuckles for 50 Years #Shorts`
-- Description:
-```
-Does cracking your knuckles cause arthritis? Allergist Donald Unger cracked only his left hand at least twice a day for 50 years, leaving the right as a control, and found no arthritis in either hand, a result that won him a 2009 Ig Nobel Prize.
-The pop is a gas cavity forming in the joint fluid (the exact sound is still debated); a 2011 study of 215 people also found no arthritis link, but see a doctor if a joint hurts, swells or gets stiff.
-
-Sources: Unger DL, Arthritis Rheum 1998;41:949-950 (doi:10.1002/1529-0131(199805)41:5<949::AID-ART36>3.0.CO;2-3) · Kawchuk GN et al., PLoS One 2015 (doi:10.1371/journal.pone.0119470) · deWeber K et al., J Am Board Fam Med 2011 (doi:10.3122/jabfm.2011.02.100156) · Castellanos J, Axelrod D, Ann Rheum Dis 1990 (doi:10.1136/ard.49.5.308) · Harvard Health (https://www.health.harvard.edu/blog/knuckle-cracking-annoying-and-harmful-or-just-annoying-2018051413797) · Live Science (https://www.livescience.com/9729-knuckle-cracking-ig-nobel-prize.html)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#knucklecracking #arthritis #bodyfacts #igNobel #shorts
-```
-- Tags: `knuckle cracking, does cracking knuckles cause arthritis, Donald Unger, Ig Nobel Prize, joint popping, why do knuckles crack, hand arthritis, joint cavitation, why does my body do that, sketch clinic`
-- Custom thumbnail: `h013-knuckles/h013-knuckles-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Why Does My Body Do That?** (create it if missing; also add to **All Sketch Clinic Shorts**)
-
-### h014-lister — English
-- File: `h014-lister/h014-lister-en.mp4`
-- Video language: English
-- Subtitles file: `h014-lister/h014-lister-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `How a Sewage Chemical Saved a Boy's Leg #Shorts`
-- Description:
-```
-Glasgow, August 1865: 11-year-old James Greenlees arrives with an open leg fracture, then often a death sentence. Joseph Lister, inspired by Pasteur's germ theory and by carbolic acid's use on Carlisle's sewage, dresses the wound with carbolic-soaked lint, and the boy walks out six weeks later. Lister's amputation deaths fell from about 45% to 15%, though rivals disputed his numbers.
-
-Sources: RCPSG Lister exhibition (https://heritage.rcpsg.ac.uk/exhibits/show/lister-exhibition/lister-antiseptic-practice) · Lister J. Lancet 1867, "On the antiseptic principle" (https://sourcebooks.web.fordham.edu/mod/1867lister.asp) · Tröhler U. J R Soc Med 2015;108:280-287 (https://pmc.ncbi.nlm.nih.gov/articles/PMC4530413/) · Hektoen International (https://hekint.org/2017/01/22/joseph-lister-and-the-story-of-antiseptic-surgery/) · History Today (https://www.historytoday.com/node/53700) · RCS England, Frock coats to scrubs (https://www.rcseng.ac.uk/library-and-publications/library/blog/frock-coats-to-scrubs) · Smithsonian NMAH, Listerine (https://www.si.edu/object/listerine:nmah_1170944)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#medicalhistory #josephlister #antiseptic #history #shorts
-```
-- Tags: `Joseph Lister, antiseptic surgery, carbolic acid, James Greenlees, history of surgery, germ theory, Louis Pasteur, Listerine, medical history, sketch clinic`
-- Custom thumbnail: `h014-lister/h014-lister-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
-
-### h015-dancing — English
-- File: `h015-dancing/h015-dancing-en.mp4`
-- Video language: English
-- Subtitles file: `h015-dancing/h015-dancing-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `She Danced for Days and Couldn't Stop #Shorts`
-- Description:
-```
-Strasbourg, July 1518: a woman recorded as Frau Troffea starts dancing in the street and can't stop. Within a month about 400 people are dancing; doctors blame "hot blood", the council hires musicians, some dancers reportedly die (how many is disputed), and it ends only after a pilgrimage to a shrine of St Vitus. Historian John Waller argues it was mass psychogenic illness in a city crushed by famine and disease, not ergot poisoning.
-
-Sources: Britannica, dancing plague of 1518 (https://www.britannica.com/event/dancing-plague-of-1518) · Waller J. "A forgotten plague: making sense of dancing mania", Lancet 2009;373:624-625 · National Geographic (https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania) · Public Domain Review (https://publicdomainreview.org/essay/the-dancing-plague-of-1518/) · Smithsonian (https://www.smithsonianmag.com/smart-news/strange-case-dancing-mania-struck-germany-six-centuries-ago-today-180959549/)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#dancingplague #medicalhistory #strasbourg #strangehistory #shorts
-```
-- Tags: `dancing plague, dancing plague of 1518, Strasbourg, Frau Troffea, dancing mania, mass psychogenic illness, John Waller, St Vitus, strange medical cases, sketch clinic`
-- Custom thumbnail: `h015-dancing/h015-dancing-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Strange Medical Cases** (create it if missing; also add to **All Sketch Clinic Shorts**)
-
-### h016-greyhair — English
-- File: `h016-greyhair/h016-greyhair-en.mp4`
-- Video language: English
-- Subtitles file: `h016-greyhair/h016-greyhair-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `Can Stress Turn Your Hair White Overnight? #Shorts`
-- Description:
-```
-Legend says Marie Antoinette's hair turned white from fear after the failed escape to Varennes in 1791 (her biographer thinks it was already greying). A hair can't change colour once it has grown: pigment is added at the root, by cells refilled from stem cells that run out with age.
-In mice, stress nerves permanently used up those stem cells (Harvard, 2020); in people, some grey hairs regained colour when stress eased (Columbia, 2021). "Overnight whitening" is most likely sudden hair loss that takes the dark hairs first. Very early greying or patchy hair loss is worth a doctor's check.
-
-Sources: Zhang B et al., Nature 2020;577:676-681 (doi:10.1038/s41586-020-1935-3) · Rosenberg AM et al., eLife 2021;10:e67437 (doi:10.7554/eLife.67437) · Nahm M, Navarini AA, Kelly EW, Int J Trichology 2013 (PMC3877474) · Navarini AA et al., Arch Dermatol 2009;145:656 · Harvard Health (https://www.health.harvard.edu/blog/can-stress-really-make-hair-or-fur-turn-gray-2020030619062) · Campan, Memoirs of the Court of Marie Antoinette (Project Gutenberg) · A. Fraser, Marie Antoinette: The Journey (2001)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#greyhair #stress #MarieAntoinette #bodyfacts #shorts
-```
-- Tags: `grey hair, gray hair, can stress turn your hair grey, why does hair turn grey, Marie Antoinette syndrome, hair turned white overnight, canities subita, premature greying, why does my body do that, sketch clinic`
-- Custom thumbnail: `h016-greyhair/h016-greyhair-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Why Does My Body Do That?** (create it if missing; also add to **All Sketch Clinic Shorts**)
+## Not ready yet
+These episodes are still being produced and will be added to this plan later: h001-semmelweis, h002-forssmann, h003-gage, h004-tickle, h005-marshall, h006-hiccups, h007-gum, h008-snow, h009-rogozov, h010-holdpee, h011-ether, h012-stmartin, h013-knuckles, h014-lister, h015-dancing, h016-greyhair
 
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).

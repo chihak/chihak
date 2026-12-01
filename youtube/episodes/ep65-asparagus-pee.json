@@ -1,0 +1,340 @@
+{
+  "id": "ep65-asparagus-pee",
+  "title": {
+    "en": "Why Does *Asparagus* Make Pee Smell?",
+    "es": "¿Por qué el *espárrago* hace oler el pis?",
+    "fr": "Pourquoi l'*asperge* fait sentir le pipi ?",
+    "ja": "*アスパラ*で尿が臭うワケ"
+  },
+  "coverTime": 2.6,
+  "scenes": [
+    {
+      "dur": 3,
+      "caption": {
+        "en": "Asparagus makes pee smell. But most people *can't smell it*.",
+        "es": "El espárrago hace oler el pis. Pero casi nadie *lo huele*.",
+        "fr": "L'asperge fait sentir le pipi. Mais la plupart *ne le sentent pas*.",
+        "ja": "アスパラでおしっこが臭う。でも多くの人は*気づけない*。"
+      },
+      "texts": [
+        {
+          "x": 540,
+          "y": 1105,
+          "size": 84,
+          "color": "#1d1d1d",
+          "s": 0.1,
+          "t": {
+            "en": "ASPARAGUS PEE?",
+            "es": "¿PIS DE ESPÁRRAGO?",
+            "fr": "PIPI D'ASPERGE ?",
+            "ja": "アスパラ尿？"
+          }
+        },
+        {
+          "x": 540,
+          "y": 1240,
+          "size": 130,
+          "color": "#e63946",
+          "s": 0.3,
+          "t": {
+            "en": "CAN'T SMELL IT",
+            "es": "NO LO HUELEN",
+            "fr": "INODORE ?!",
+            "ja": "臭わない人も"
+          }
+        }
+      ],
+      "svg": "<path class='p' data-s='0.0' data-d='0.25' fill='#6a994e' stroke='#1d1d1d' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' d='M 209.6 1000 L 213.6 542.0 Q 230 458.0 246.4 542.0 L 250.4 1000 Z'/><path class='p' data-s='0.1' data-d='0.25' fill='#4f772d' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 211.6 554.0 Q 203.6 506.0 230 465.2 Q 256.4 506.0 248.4 554.0 Z'/><path class='d' data-s='0.2' data-d='0.15' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 209.6 669.2 L 190.4 638 L 209.6 647.6'/><path class='d' data-s='0.25' data-d='0.15' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 250.4 777.2 L 269.6 746 L 250.4 755.6'/><path class='d' data-s='0.3' data-d='0.15' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 209.6 885.2 L 190.4 854 L 209.6 863.6'/><path class='p' data-s='0.1' data-d='0.25' fill='#6a994e' stroke='#1d1d1d' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' d='M 303.0 1000 L 307.0 600.0 Q 320 530.0 333.0 600.0 L 337.0 1000 Z'/><path class='p' data-s='0.2' data-d='0.25' fill='#4f772d' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 305.0 610.0 Q 297.0 570.0 320 536.0 Q 343.0 570.0 335.0 610.0 Z'/><path class='d' data-s='0.3' data-d='0.15' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 303.0 706.0 L 287.0 680 L 303.0 688.0'/><path class='d' data-s='0.35' data-d='0.15' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 337.0 796.0 L 353.0 770 L 337.0 778.0'/><path class='d' data-s='0.4' data-d='0.15' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 303.0 886.0 L 287.0 860 L 303.0 868.0'/><path class='d' data-s='0.45' data-d='0.15' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 337.0 976.0 L 353.0 950 L 337.0 958.0'/><path class='p' data-s='0.15' data-d='0.25' fill='#6a994e' stroke='#1d1d1d' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' d='M 134.7 1000 L 138.7 614.0 Q 150 551.0 161.3 614.0 L 165.3 1000 Z'/><path class='p' data-s='0.25' data-d='0.25' fill='#4f772d' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 136.7 623.0 Q 128.7 587.0 150 556.4 Q 171.3 587.0 163.3 623.0 Z'/><path class='d' data-s='0.35' data-d='0.15' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 134.7 709.4 L 120.29999999999998 686 L 134.7 693.2'/><path class='d' data-s='0.4' data-d='0.15' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 165.3 790.4 L 179.70000000000002 767 L 165.3 774.2'/><path class='d' data-s='0.45' data-d='0.15' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 134.7 871.4 L 120.29999999999998 848 L 134.7 855.2'/><path class='d' data-s='0.5' data-d='0.15' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 165.3 952.4 L 179.70000000000002 929 L 165.3 936.2'/><path class='d' data-s='0.2' data-d='0.45' fill='none' stroke='#4f772d' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' d='M 450 960 q -24 -30 0 -60 q 24 -30 0 -60 q -24 -30 0 -60'/><path class='d' data-s='0.35' data-d='0.45' fill='none' stroke='#4f772d' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' d='M 500 960 q -24 -30 0 -60 q 24 -30 0 -60 q -24 -30 0 -60'/><path class='d' data-s='0.5' data-d='0.45' fill='none' stroke='#4f772d' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' d='M 550 960 q -24 -30 0 -60 q 24 -30 0 -60 q -24 -30 0 -60'/><circle class='p' data-s='0.3' data-d='0.25' cx='800' cy='720' r='140' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9'/><path class='p' data-s='0.5' data-d='0.25' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9' stroke-linecap='round' stroke-linejoin='round' d='M 666 690 L 598 760 L 674 776 Z'/><path class='d' data-s='0.55' data-d='0.1' fill='none' stroke='#fbfaf5' stroke-width='10' stroke-linecap='round' stroke-linejoin='round' d='M 666 694 L 674 770'/><circle class='p' data-s='0.6' data-d='0.25' cx='740' cy='680' r='11' fill='#1d1d1d' stroke='#1d1d1d' stroke-width='2'/><path class='d' data-s='0.6499999999999999' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 700 810 q 30 12 60 -4'/><path class='d' data-s='0.7' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 880 690 q 40 30 0 70'/><path class='d' data-s='0.7' data-d='0.4' fill='none' stroke='#e63946' stroke-width='16' stroke-linecap='round' stroke-linejoin='round' d='M 820 450 q 0 -60 40 -60 q 40 0 40 40 q 0 30 -40 40 l 0 30'/><circle class='p' data-s='1.0' data-d='0.25' cx='860' cy='520' r='10' fill='#e63946' stroke='#e63946' stroke-width='2'/>"
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "Asparagus contains a sulfur compound: *asparagusic acid*.",
+        "es": "El espárrago tiene un compuesto de azufre: el *ácido asparagúsico*.",
+        "fr": "L'asperge contient un composé soufré : l'*acide asparagusique*.",
+        "ja": "アスパラには硫黄を含む*アスパラガス酸*が入っています。"
+      },
+      "texts": [
+        {
+          "x": 700,
+          "y": 980,
+          "size": 50,
+          "color": "#1d1d1d",
+          "s": 1.2,
+          "t": {
+            "en": "S = SULFUR",
+            "es": "S = AZUFRE",
+            "fr": "S = SOUFRE",
+            "ja": "S＝硫黄"
+          }
+        },
+        {
+          "x": 540,
+          "y": 1210,
+          "size": 92,
+          "color": "#e63946",
+          "s": 1.8,
+          "t": {
+            "en": "ASPARAGUSIC ACID",
+            "es": "ÁCIDO ASPARAGÚSICO",
+            "fr": "ACIDE ASPARAGUSIQUE",
+            "ja": "アスパラガス酸"
+          }
+        }
+      ],
+      "svg": "<path class='p' data-s='0.1' data-d='0.25' fill='#6a994e' stroke='#1d1d1d' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' d='M 227.9 1020 L 231.9 558.0 Q 250 467.0 268.1 558.0 L 272.1 1020 Z'/><path class='p' data-s='0.2' data-d='0.25' fill='#4f772d' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 229.9 571.0 Q 221.9 519.0 250 474.8 Q 278.1 519.0 270.1 571.0 Z'/><path class='d' data-s='0.3' data-d='0.15' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 227.9 695.8 L 207.1 662 L 227.9 672.4'/><path class='d' data-s='0.35' data-d='0.15' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 272.1 812.8 L 292.90000000000003 779 L 272.1 789.4'/><path class='d' data-s='0.4' data-d='0.15' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 227.9 929.8 L 207.1 896 L 227.9 906.4'/><path class='d' data-s='0.6' data-d='0.5' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 720 640 L 796 695 L 767 785 L 673 785 L 644 695 Z'/><path class='d' data-s='1.0' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 720 640 L 720 550'/><circle class='p' data-s='1.1' data-d='0.25' cx='767' cy='785' r='34' fill='#f2c14e' stroke='#1d1d1d' stroke-width='6'/><circle class='p' data-s='1.2' data-d='0.25' cx='673' cy='785' r='34' fill='#f2c14e' stroke='#1d1d1d' stroke-width='6'/><text class='p lbl' data-s='1.1' data-d='0.2' x='673' y='797' font-size='36' text-anchor='middle' fill='#1d1d1d'>S</text><text class='p lbl' data-s='1.2' data-d='0.2' x='767' y='797' font-size='36' text-anchor='middle' fill='#1d1d1d'>S</text>"
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "Your body breaks it into smelly sulfur gases, like *methanethiol*. Think rotten cabbage.",
+        "es": "Tu cuerpo lo rompe en gases de azufre olorosos, como el *metanotiol*. Huele a col podrida.",
+        "fr": "Ton corps le casse en gaz soufrés qui sentent fort, comme le *méthanethiol*. Odeur de chou pourri.",
+        "ja": "体はそれを*メタンチオール*などの臭い硫黄ガスに分解。腐ったキャベツのにおい。"
+      },
+      "texts": [
+        {
+          "x": 540,
+          "y": 1210,
+          "size": 92,
+          "color": "#e63946",
+          "s": 2.0,
+          "t": {
+            "en": "SULFUR GASES",
+            "es": "GASES DE AZUFRE",
+            "fr": "GAZ SOUFRÉS",
+            "ja": "硫黄ガス"
+          }
+        }
+      ],
+      "svg": "<path class='d' data-s='0.1' data-d='0.5' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 250 640 L 326 695 L 297 785 L 203 785 L 174 695 Z'/><path class='d' data-s='0.5' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 250 640 L 250 550'/><circle class='p' data-s='0.6' data-d='0.25' cx='297' cy='785' r='34' fill='#f2c14e' stroke='#1d1d1d' stroke-width='6'/><circle class='p' data-s='0.7' data-d='0.25' cx='203' cy='785' r='34' fill='#f2c14e' stroke='#1d1d1d' stroke-width='6'/><path class='d' data-s='0.8' data-d='0.3' fill='none' stroke='#e63946' stroke-width='14' stroke-linecap='round' stroke-linejoin='round' d='M 400 720 L 560 720'/><path class='d' data-s='1.1' data-d='0.15' fill='none' stroke='#e63946' stroke-width='14' stroke-linecap='round' stroke-linejoin='round' d='M 534 704 L 560 720 L 534 736'/><circle class='p' data-s='1.3' data-d='0.25' cx='660' cy='640' r='34' fill='#f2c14e' stroke='#1d1d1d' stroke-width='6'/><circle class='p' data-s='1.4' data-d='0.25' cx='780' cy='600' r='26' fill='#f2c14e' stroke='#1d1d1d' stroke-width='6'/><circle class='p' data-s='1.5' data-d='0.25' cx='860' cy='720' r='38' fill='#f2c14e' stroke='#1d1d1d' stroke-width='6'/><circle class='p' data-s='1.6' data-d='0.25' cx='700' cy='800' r='28' fill='#f2c14e' stroke='#1d1d1d' stroke-width='6'/><circle class='p' data-s='1.7' data-d='0.25' cx='930' cy='610' r='22' fill='#f2c14e' stroke='#1d1d1d' stroke-width='6'/><path class='d' data-s='1.8' data-d='0.45' fill='none' stroke='#4f772d' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' d='M 700 980 q -24 -30 0 -60 q 24 -30 0 -60 q -24 -30 0 -60'/><path class='d' data-s='1.95' data-d='0.45' fill='none' stroke='#4f772d' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' d='M 750 980 q -24 -30 0 -60 q 24 -30 0 -60 q -24 -30 0 -60'/><path class='d' data-s='2.1' data-d='0.45' fill='none' stroke='#4f772d' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' d='M 800 980 q -24 -30 0 -60 q 24 -30 0 -60 q -24 -30 0 -60'/>"
+    },
+    {
+      "dur": 5,
+      "caption": {
+        "en": "The smell can show up in your pee within about *half an hour*.",
+        "es": "El olor puede aparecer en el pis en una *media hora*.",
+        "fr": "L'odeur peut arriver dans le pipi en une *demi-heure* environ.",
+        "ja": "においは食べてから約*30分*で出てくることも。"
+      },
+      "texts": [
+        {
+          "x": 540,
+          "y": 1210,
+          "size": 110,
+          "color": "#e63946",
+          "s": 1.0,
+          "t": {
+            "en": "~30 MIN",
+            "es": "~30 MIN",
+            "fr": "~30 MIN",
+            "ja": "約30分"
+          }
+        }
+      ],
+      "svg": "<circle class='p' data-s='0.1' data-d='0.25' cx='320' cy='720' r='190' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='10'/><path class='d' data-s='0.5' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' d='M 320 720 L 320 580'/><path class='d' data-s='0.7' data-d='0.4' fill='none' stroke='#e63946' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' d='M 320 720 L 320 860'/><path class='p' data-s='0.6' data-d='0.25' fill='#f6c9cc' stroke='#e63946' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' d='M 320 530 A 190 190 0 0 1 320 910 L 320 720 Z'/><path class='p' data-s='0.8' data-d='0.25' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 640 760 L 940 760 Q 940 890 790 910 Q 640 890 640 760 Z'/><path class='p' data-s='0.9500000000000001' data-d='0.25' fill='#f2c14e' stroke='#f2c14e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' d='M 680 774 L 900 774 Q 895 850 790 860 Q 685 850 680 774 Z'/><path class='d' data-s='1.0' data-d='0.35' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 730 910 L 720 1020 L 860 1020 L 850 910'/><path class='p' data-s='0.9' data-d='0.25' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 630 570 L 950 570 L 950 740 L 630 740 Z'/><path class='d' data-s='1.4' data-d='0.45' fill='none' stroke='#4f772d' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' d='M 745 700 q -24 -30 0 -60 q 24 -30 0 -60 q -24 -30 0 -60'/><path class='d' data-s='1.55' data-d='0.45' fill='none' stroke='#4f772d' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' d='M 795 700 q -24 -30 0 -60 q 24 -30 0 -60 q -24 -30 0 -60'/>"
+    },
+    {
+      "dur": 4.5,
+      "caption": {
+        "en": "But here's the weird part... not everyone can *smell* it.",
+        "es": "Pero lo raro es esto... no todo el mundo puede *olerlo*.",
+        "fr": "Mais le plus bizarre... tout le monde ne peut pas le *sentir*.",
+        "ja": "でも不思議なのは…誰もが*嗅げる*わけじゃないこと。"
+      },
+      "texts": [
+        {
+          "x": 540,
+          "y": 1210,
+          "size": 140,
+          "color": "#e63946",
+          "s": 0.6,
+          "t": {
+            "en": "WHO SMELLS?",
+            "es": "¿QUIÉN?",
+            "fr": "QUI SENT ?",
+            "ja": "嗅げる？"
+          }
+        }
+      ],
+      "svg": "<circle class='p' data-s='0.1' data-d='0.25' cx='300' cy='560' r='70' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8'/><path class='d' data-s='0.30000000000000004' data-d='0.6' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 300 630 L 300 820 M 210 710 L 300 680 L 390 710 M 300 820 L 240 940 M 300 820 L 360 940'/><circle class='p' data-s='0.4' data-d='0.25' cx='325' cy='550' r='7' fill='#1d1d1d' stroke='#1d1d1d' stroke-width='2'/><circle class='p' data-s='0.3' data-d='0.25' cx='780' cy='560' r='70' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8'/><path class='d' data-s='0.5' data-d='0.6' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 780 630 L 780 820 M 690 710 L 780 680 L 870 710 M 780 820 L 720 940 M 780 820 L 840 940'/><circle class='p' data-s='0.6' data-d='0.25' cx='805' cy='550' r='7' fill='#1d1d1d' stroke='#1d1d1d' stroke-width='2'/><path class='d' data-s='0.6' data-d='0.4' fill='none' stroke='#e63946' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' d='M 280 430 q 0 -60 40 -60 q 40 0 40 40 q 0 30 -40 40 l 0 30'/><circle class='p' data-s='0.9' data-d='0.25' cx='320' cy='450' r='8' fill='#e63946' stroke='#e63946' stroke-width='2'/><path class='d' data-s='0.8' data-d='0.4' fill='none' stroke='#e63946' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' d='M 760 430 q 0 -60 40 -60 q 40 0 40 40 q 0 30 -40 40 l 0 30'/><circle class='p' data-s='1.1' data-d='0.25' cx='800' cy='450' r='8' fill='#e63946' stroke='#e63946' stroke-width='2'/>"
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "In a 2016 study of nearly 7,000 people, about *6 in 10* couldn't smell it.",
+        "es": "En un estudio de 2016 con casi 7.000 personas, unas *6 de cada 10* no lo olían.",
+        "fr": "Dans une étude de 2016 sur près de 7 000 personnes, environ *6 sur 10* ne le sentaient pas.",
+        "ja": "2016年、約7000人の研究では*10人中6人*ほどが嗅げませんでした。"
+      },
+      "texts": [
+        {
+          "x": 540,
+          "y": 1060,
+          "size": 54,
+          "color": "#1d1d1d",
+          "s": 0.2,
+          "t": {
+            "en": "2016 STUDY · ~7,000 PEOPLE",
+            "es": "ESTUDIO 2016 · ~7.000",
+            "fr": "ÉTUDE 2016 · ~7 000",
+            "ja": "2016年の研究・約7000人"
+          }
+        },
+        {
+          "x": 540,
+          "y": 1210,
+          "size": 120,
+          "color": "#e63946",
+          "s": 1.4,
+          "t": {
+            "en": "6 IN 10",
+            "es": "6 DE 10",
+            "fr": "6 SUR 10",
+            "ja": "10人中6人"
+          }
+        }
+      ],
+      "svg": "<circle class='p' data-s='0.3' data-d='0.25' cx='150' cy='640' r='30' fill='#e63946' stroke='#1d1d1d' stroke-width='6'/><path class='d' data-s='0.35' data-d='0.25' fill='none' stroke='#e63946' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 150 670 L 150 760 M 122 700 L 178 700 M 150 760 L 128 830 M 150 760 L 172 830'/><circle class='p' data-s='0.38' data-d='0.25' cx='237' cy='640' r='30' fill='#e63946' stroke='#1d1d1d' stroke-width='6'/><path class='d' data-s='0.43' data-d='0.25' fill='none' stroke='#e63946' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 237 670 L 237 760 M 209 700 L 265 700 M 237 760 L 215 830 M 237 760 L 259 830'/><circle class='p' data-s='0.46' data-d='0.25' cx='324' cy='640' r='30' fill='#e63946' stroke='#1d1d1d' stroke-width='6'/><path class='d' data-s='0.51' data-d='0.25' fill='none' stroke='#e63946' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 324 670 L 324 760 M 296 700 L 352 700 M 324 760 L 302 830 M 324 760 L 346 830'/><circle class='p' data-s='0.54' data-d='0.25' cx='411' cy='640' r='30' fill='#e63946' stroke='#1d1d1d' stroke-width='6'/><path class='d' data-s='0.59' data-d='0.25' fill='none' stroke='#e63946' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 411 670 L 411 760 M 383 700 L 439 700 M 411 760 L 389 830 M 411 760 L 433 830'/><circle class='p' data-s='0.62' data-d='0.25' cx='498' cy='640' r='30' fill='#e63946' stroke='#1d1d1d' stroke-width='6'/><path class='d' data-s='0.67' data-d='0.25' fill='none' stroke='#e63946' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 498 670 L 498 760 M 470 700 L 526 700 M 498 760 L 476 830 M 498 760 L 520 830'/><circle class='p' data-s='0.7' data-d='0.25' cx='585' cy='640' r='30' fill='#e63946' stroke='#1d1d1d' stroke-width='6'/><path class='d' data-s='0.75' data-d='0.25' fill='none' stroke='#e63946' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 585 670 L 585 760 M 557 700 L 613 700 M 585 760 L 563 830 M 585 760 L 607 830'/><circle class='p' data-s='0.78' data-d='0.25' cx='672' cy='640' r='30' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='6'/><path class='d' data-s='0.83' data-d='0.25' fill='none' stroke='#1d1d1d' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 672 670 L 672 760 M 644 700 L 700 700 M 672 760 L 650 830 M 672 760 L 694 830'/><circle class='p' data-s='0.86' data-d='0.25' cx='759' cy='640' r='30' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='6'/><path class='d' data-s='0.91' data-d='0.25' fill='none' stroke='#1d1d1d' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 759 670 L 759 760 M 731 700 L 787 700 M 759 760 L 737 830 M 759 760 L 781 830'/><circle class='p' data-s='0.94' data-d='0.25' cx='846' cy='640' r='30' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='6'/><path class='d' data-s='0.99' data-d='0.25' fill='none' stroke='#1d1d1d' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 846 670 L 846 760 M 818 700 L 874 700 M 846 760 L 824 830 M 846 760 L 868 830'/><circle class='p' data-s='1.02' data-d='0.25' cx='933' cy='640' r='30' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='6'/><path class='d' data-s='1.07' data-d='0.25' fill='none' stroke='#1d1d1d' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 933 670 L 933 760 M 905 700 L 961 700 M 933 760 L 911 830 M 933 760 L 955 830'/><path class='d' data-s='1.3' data-d='0.4' fill='none' stroke='#e63946' stroke-width='10' stroke-linecap='round' stroke-linejoin='round' d='M 120 900 L 650 900'/>"
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "Scientists linked it to tiny gene differences near your *smell receptor* genes.",
+        "es": "Los científicos lo vincularon a pequeñas diferencias cerca de los genes del *olfato*.",
+        "fr": "Les chercheurs l'ont relié à de petites variations près des gènes des *récepteurs de l'odorat*.",
+        "ja": "原因は*嗅覚受容体*の遺伝子付近の小さな違いだと考えられています。"
+      },
+      "texts": [
+        {
+          "x": 540,
+          "y": 1210,
+          "size": 96,
+          "color": "#e63946",
+          "s": 1.6,
+          "t": {
+            "en": "SMELL GENES",
+            "es": "GENES DEL OLFATO",
+            "fr": "GÈNES DE L'ODORAT",
+            "ja": "嗅覚の遺伝子"
+          }
+        }
+      ],
+      "svg": "<path class='d' data-s='0.1' data-d='0.6' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 180 530 C 320 590 160 670 300 730 C 320 790 160 870 300 930'/><path class='d' data-s='0.2' data-d='0.6' fill='none' stroke='#e63946' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 300 530 C 160 590 320 670 180 730 C 160 790 320 870 180 930'/><path class='d' data-s='0.7' data-d='0.12' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 204 570 L 276 570'/><path class='d' data-s='0.76' data-d='0.12' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 204 630 L 276 630'/><path class='d' data-s='0.82' data-d='0.12' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 204 690 L 276 690'/><path class='d' data-s='0.88' data-d='0.12' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 204 750 L 276 750'/><path class='d' data-s='0.94' data-d='0.12' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 204 810 L 276 810'/><path class='d' data-s='1.0' data-d='0.12' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 204 870 L 276 870'/><path class='d' data-s='1.2' data-d='0.45' fill='none' stroke='#4f772d' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' d='M 430 900 q -24 -30 0 -60 q 24 -30 0 -60 q -24 -30 0 -60'/><path class='d' data-s='1.35' data-d='0.45' fill='none' stroke='#4f772d' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' d='M 480 900 q -24 -30 0 -60 q 24 -30 0 -60 q -24 -30 0 -60'/><circle class='p' data-s='0.8' data-d='0.25' cx='780' cy='720' r='140' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9'/><path class='p' data-s='1.0' data-d='0.25' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9' stroke-linecap='round' stroke-linejoin='round' d='M 646 690 L 578 760 L 654 776 Z'/><path class='d' data-s='1.05' data-d='0.1' fill='none' stroke='#fbfaf5' stroke-width='10' stroke-linecap='round' stroke-linejoin='round' d='M 646 694 L 654 770'/><circle class='p' data-s='1.1' data-d='0.25' cx='720' cy='680' r='11' fill='#1d1d1d' stroke='#1d1d1d' stroke-width='2'/><path class='d' data-s='1.15' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 680 810 q 30 12 60 -4'/><path class='d' data-s='1.2000000000000002' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 860 690 q 40 30 0 70'/>"
+    },
+    {
+      "dur": 5.5,
+      "caption": {
+        "en": "And some people may make *less* of the smell in the first place.",
+        "es": "Y puede que algunas personas *produzcan menos* olor de entrada.",
+        "fr": "Et certaines personnes en *produisent peut-être moins* au départ.",
+        "ja": "そもそもにおいを*あまり作らない*人もいるようです。"
+      },
+      "texts": [
+        {
+          "x": 300,
+          "y": 1060,
+          "size": 54,
+          "color": "#1d1d1d",
+          "s": 0.6,
+          "t": {
+            "en": "BIG SMELL",
+            "es": "MUCHO OLOR",
+            "fr": "BEAUCOUP",
+            "ja": "強いにおい"
+          }
+        },
+        {
+          "x": 780,
+          "y": 1060,
+          "size": 54,
+          "color": "#1d1d1d",
+          "s": 0.9,
+          "t": {
+            "en": "LITTLE",
+            "es": "POCO",
+            "fr": "PEU",
+            "ja": "弱いにおい"
+          }
+        },
+        {
+          "x": 540,
+          "y": 1210,
+          "size": 120,
+          "color": "#e63946",
+          "s": 1.4,
+          "t": {
+            "en": "IT VARIES",
+            "es": "VARÍA",
+            "fr": "ÇA VARIE",
+            "ja": "人それぞれ"
+          }
+        }
+      ],
+      "svg": "<path class='p' data-s='0.1' data-d='0.25' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 150 700 L 450 700 Q 450 830 300 850 Q 150 830 150 700 Z'/><path class='p' data-s='0.25' data-d='0.25' fill='#f2c14e' stroke='#f2c14e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' d='M 190 714 L 410 714 Q 405 790 300 800 Q 195 790 190 714 Z'/><path class='d' data-s='0.30000000000000004' data-d='0.35' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 240 850 L 230 960 L 370 960 L 360 850'/><path class='p' data-s='0.2' data-d='0.25' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 140 510 L 460 510 L 460 680 L 140 680 Z'/><path class='d' data-s='0.5' data-d='0.45' fill='none' stroke='#4f772d' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' d='M 250 630 q -24 -30 0 -60 q 24 -30 0 -60 q -24 -30 0 -60'/><path class='d' data-s='0.65' data-d='0.45' fill='none' stroke='#4f772d' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' d='M 300 630 q -24 -30 0 -60 q 24 -30 0 -60 q -24 -30 0 -60'/><path class='d' data-s='0.8' data-d='0.45' fill='none' stroke='#4f772d' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' d='M 350 630 q -24 -30 0 -60 q 24 -30 0 -60 q -24 -30 0 -60'/><path class='p' data-s='0.3' data-d='0.25' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 630 700 L 930 700 Q 930 830 780 850 Q 630 830 630 700 Z'/><path class='p' data-s='0.44999999999999996' data-d='0.25' fill='#f2c14e' stroke='#f2c14e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' d='M 670 714 L 890 714 Q 885 790 780 800 Q 675 790 670 714 Z'/><path class='d' data-s='0.5' data-d='0.35' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 720 850 L 710 960 L 850 960 L 840 850'/><path class='p' data-s='0.4' data-d='0.25' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 620 510 L 940 510 L 940 680 L 620 680 Z'/><path class='d' data-s='0.8' data-d='0.45' fill='none' stroke='#4f772d' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' d='M 780 630 q -24 -30 0 -60 q 24 -30 0 -60 q -24 -30 0 -60'/>"
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "Asparagus pee is harmless. Smelly pee with *burning or fever*? See a doctor.",
+        "es": "El pis de espárrago es inofensivo. ¿Olor fuerte con *ardor o fiebre*? Ve al médico.",
+        "fr": "Le pipi d'asperge est sans danger. Odeur forte avec *brûlure ou fièvre* ? Consulte.",
+        "ja": "アスパラ尿は無害。でも*排尿時の痛みや発熱*を伴うなら受診を。"
+      },
+      "texts": [
+        {
+          "x": 300,
+          "y": 1050,
+          "size": 56,
+          "color": "#1d1d1d",
+          "s": 0.4,
+          "t": {
+            "en": "HARMLESS",
+            "es": "INOFENSIVO",
+            "fr": "SANS DANGER",
+            "ja": "無害"
+          }
+        },
+        {
+          "x": 540,
+          "y": 1210,
+          "size": 100,
+          "color": "#e63946",
+          "s": 2.2,
+          "t": {
+            "en": "SEE A DOCTOR",
+            "es": "VE AL MÉDICO",
+            "fr": "CONSULTE",
+            "ja": "受診を"
+          }
+        }
+      ],
+      "svg": "<path class='p' data-s='0.1' data-d='0.25' fill='#6a994e' stroke='#1d1d1d' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' d='M 283.0 960 L 287.0 620.0 Q 300 550.0 313.0 620.0 L 317.0 960 Z'/><path class='p' data-s='0.2' data-d='0.25' fill='#4f772d' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 285.0 630.0 Q 277.0 590.0 300 556.0 Q 323.0 590.0 315.0 630.0 Z'/><path class='d' data-s='0.3' data-d='0.15' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 283.0 726.0 L 267.0 700 L 283.0 708.0'/><path class='d' data-s='0.35' data-d='0.15' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 317.0 816.0 L 333.0 790 L 317.0 798.0'/><path class='d' data-s='0.4' data-d='0.15' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 283.0 906.0 L 267.0 880 L 283.0 888.0'/><path class='d' data-s='0.3' data-d='0.3' fill='none' stroke='#4f772d' stroke-width='16' stroke-linecap='round' stroke-linejoin='round' d='M 400 640 l 40 40 l 80 -100'/><path class='p' data-s='1.0' data-d='0.25' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' d='M 760 520 L 760 820 Q 760 860 720 870 Q 690 900 720 930 Q 760 960 800 930 Q 830 900 800 870 Q 780 860 780 820 L 780 520 Q 770 500 760 520 Z'/><path class='p' data-s='1.2' data-d='0.25' fill='#e63946' stroke='#e63946' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' d='M 762 880 L 778 880 L 778 760 L 762 760 Z'/><circle class='p' data-s='1.2' data-d='0.25' cx='770' cy='900' r='24' fill='#e63946' stroke='#e63946' stroke-width='2'/><path class='d' data-s='1.5' data-d='0.3' fill='none' stroke='#e63946' stroke-width='18' stroke-linecap='round' stroke-linejoin='round' d='M 860 600 L 930 600 M 895 560 L 895 640'/>"
+    },
+    {
+      "dur": 4,
+      "caption": {
+        "en": "So if you can't smell asparagus pee, *your genes* may be why.",
+        "es": "Si no hueles el pis de espárrago, quizá sea por *tus genes*.",
+        "fr": "Si tu ne sens pas le pipi d'asperge, ce sont peut-être *tes gènes*.",
+        "ja": "アスパラ尿が臭わないなら、*遺伝子*のせいかも。"
+      },
+      "texts": [
+        {
+          "x": 540,
+          "y": 1210,
+          "size": 120,
+          "color": "#e63946",
+          "s": 0.8,
+          "t": {
+            "en": "YOUR GENES!",
+            "es": "¡TUS GENES!",
+            "fr": "TES GÈNES !",
+            "ja": "遺伝子！"
+          }
+        }
+      ],
+      "svg": "<path class='p' data-s='0.1' data-d='0.25' fill='#6a994e' stroke='#1d1d1d' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' d='M 239.6 1000 L 243.6 572.0 Q 260 488.0 276.4 572.0 L 280.4 1000 Z'/><path class='p' data-s='0.2' data-d='0.25' fill='#4f772d' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 241.6 584.0 Q 233.6 536.0 260 495.2 Q 286.4 536.0 278.4 584.0 Z'/><path class='d' data-s='0.3' data-d='0.15' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 239.6 699.2 L 220.4 668 L 239.6 677.6'/><path class='d' data-s='0.35' data-d='0.15' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 280.4 807.2 L 299.59999999999997 776 L 280.4 785.6'/><path class='d' data-s='0.4' data-d='0.15' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 239.6 915.2 L 220.4 884 L 239.6 893.6'/><path class='d' data-s='0.3' data-d='0.6' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 700 540 C 840 600 680 680 820 740 C 840 800 680 880 820 940'/><path class='d' data-s='0.4' data-d='0.6' fill='none' stroke='#e63946' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' d='M 820 540 C 680 600 840 680 700 740 C 680 800 840 880 700 940'/><path class='d' data-s='0.9' data-d='0.12' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 724 580 L 796 580'/><path class='d' data-s='0.96' data-d='0.12' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 724 640 L 796 640'/><path class='d' data-s='1.02' data-d='0.12' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 724 700 L 796 700'/><path class='d' data-s='1.08' data-d='0.12' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 724 760 L 796 760'/><path class='d' data-s='1.14' data-d='0.12' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 724 820 L 796 820'/><path class='d' data-s='1.2' data-d='0.12' fill='none' stroke='#1d1d1d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M 724 880 L 796 880'/>"
+    }
+  ]
+}
