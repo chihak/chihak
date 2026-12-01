@@ -64,7 +64,7 @@ Covered by ep01-ep20: stroke, heart attack, leg cramps, knuckle cracking, hiccup
 - done: ep45-neck-cracking - What really happens when you crack your neck/back?
 - todo: Why do you get a dry mouth when nervous?
 - todo: Why do you get a "charley horse" vs. a cramp? (muscle knot myths)
-- todo: Why does asparagus make your pee smell?
+- in progress: ep65-asparagus-pee - Why does asparagus make your pee smell? (asparagusic acid; many people can't smell it)
 - done: ep50-nail-spots - Why do you get a white spot on your nails? (leukonychia - it has a name)
 - done: ep51-burp - What really happens when you burp?
 - done: ep58-heart-skip - Why does your heart skip a beat? (ectopic beats; red flags)
