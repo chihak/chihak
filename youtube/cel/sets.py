@@ -92,6 +92,12 @@ PALETTES = {
     "chemroom": dict(wall="#b8902a", wall_lit="#fff6cc", floor="#2f4a5a", floor_lit="#a8d0c8", sky="#e8f4f0", moon="#fff7e0", trim="#6a4a10", wood="#6a3a22"),
     "quebec": dict(wall="#3f6a4a", wall_lit="#ffd27a", floor="#7a8a3a", floor_lit="#f0d070", sky="#f6a87a", moon="#fff1cf", trim="#24402e", wood="#8a4a2a"),
     "churchyard": dict(wall="#2a3a5e", wall_lit="#9ab8d8", floor="#2a3a3a", floor_lit="#6a8a7a", sky="#121a3a", moon="#f4f0dc", trim="#161e36", wood="#5a3a2a"),
+    # h013 (Donald Unger, knuckle cracking): allergist's office, a 1930s family kitchen, prize-night stage, MRI room, study room
+    "allergist": dict(wall="#e0783a", wall_lit="#fff0c0", floor="#2a6a7a", floor_lit="#a8e0d8", sky="#d8f0ff", moon="#fff7e0", trim="#8a3a18", wood="#6a3a2a"),
+    "momkitchen": dict(wall="#d86a8a", wall_lit="#fff2c8", floor="#4a6a2a", floor_lit="#d8d070", sky="#cfeaff", moon="#fff7e0", trim="#8a2a4a", wood="#a0602a"),
+    "igstage": dict(wall="#8a1a2a", wall_lit="#ffd86a", floor="#2a1a3a", floor_lit="#e8a060", sky="#1a1030", moon="#fff1cf", trim="#4a0a16", wood="#5a2a1a"),
+    "mriroom": dict(wall="#3a8ab0", wall_lit="#e8fff4", floor="#4a3a7a", floor_lit="#b8b0e8", sky="#d8f4ff", moon="#fff7e0", trim="#1f4a66", wood="#6a6a7a"),
+    "studyhall": dict(wall="#5a7a2a", wall_lit="#fff2a8", floor="#5a2a4a", floor_lit="#e0a090", sky="#e8f4d8", moon="#fff7e0", trim="#2e4414", wood="#7a4a2a"),
     "ward": dict(wall="#5e7f86", wall_lit="#e9dcae", floor="#3e5a63", floor_lit="#d6c38c", sky="#d7e6e0", moon="#fff7e0", trim="#36525a", wood="#8b5a3c"),
 }
 
@@ -991,6 +997,26 @@ def _glyph(ch, x, y, h, seed, color, w):
         return ink(pts, w, seed, color, taper=False)
     if ch == "Z":
         return ink([(x - hw, y - h / 2), (x + hw, y - h / 2), (x - hw, y + h / 2), (x + hw, y + h / 2)], w, seed, color, taper=False)
+    # letters added for h013 (CRACK, POP, L/R)
+    if ch == "A":
+        return ink([(x - hw, y + h / 2), (x, y - h / 2), (x + hw, y + h / 2)], w, seed, color, taper=False) + \
+            ink([(x - hw * 0.55, y + h * 0.12), (x + hw * 0.55, y + h * 0.12)], w, seed + 1, color, taper=False)
+    if ch == "K":
+        return ink([(x - hw, y - h / 2), (x - hw, y + h / 2)], w, seed, color, taper=False) + \
+            ink([(x + hw, y - h / 2), (x - hw * 0.8, y + h * 0.05)], w, seed + 1, color, taper=False) + \
+            ink([(x - hw * 0.3, y - h * 0.08), (x + hw, y + h / 2)], w, seed + 2, color, taper=False)
+    if ch == "L":
+        return ink([(x - hw * 0.7, y - h / 2), (x - hw * 0.7, y + h / 2), (x + hw, y + h / 2)], w, seed, color, taper=False)
+    if ch in ("P", "R"):
+        bowl = [(x - hw, y - h / 2), (x + hw * 0.4, y - h / 2), (x + hw, y - h * 0.32), (x + hw, y - h * 0.12),
+                (x + hw * 0.4, y + h * 0.04), (x - hw, y + h * 0.04)]
+        out = ink([(x - hw, y - h / 2), (x - hw, y + h / 2)], w, seed, color, taper=False) + ink(bowl, w, seed + 1, color, taper=False)
+        if ch == "R":
+            out += ink([(x - hw * 0.1, y + h * 0.04), (x + hw, y + h / 2)], w, seed + 2, color, taper=False)
+        return out
+    if ch == "O":
+        pts = [(x + hw * 1.05 * math.cos(a), y - h / 2 * math.sin(a)) for a in [k * math.pi / 8 for k in range(17)]]
+        return ink(pts, w, seed, color, taper=False)
     return ""
 
 
@@ -2104,3 +2130,231 @@ def grave_cross(x, y, h, seed, wood="#e8e0cc", shade="#a8a090"):
     out += poly([(x + 4, y - h), (x + 18, y - h), (x + 18, y), (x + 4, y)], shade, seed + 2, opacity=0.6)
     return out
 
+
+
+# ---------------------------------------------------------------- props added for h013 (Donald Unger, knuckle cracking)
+
+def big_hand(x, y, s, seed, skin="#f2c0a0", dark="#c48a72", light="#ffdcc4", side="left", curl=0.0, cuff="#f4f4ee",
+             swollen=False):
+    """A big cartoon hand seen from the back, fingers up, wrist at (x, y). side='left'|'right' puts the thumb on the
+    correct side as seen by the viewer. curl 0..1 bends the fingers down so the knuckles bulge (cracking).
+    swollen=True draws a red, puffy middle knuckle (for 'see a doctor' shots)."""
+    m = 1 if side == "left" else -1        # back of a left hand: thumb on the viewer's right
+    out = ""
+    pw, ph = 300 * s, 300 * s
+    top = y - ph - 60 * s
+    # cuff / sleeve
+    out += blob([(x - 130 * s, y - 40 * s), (x + 130 * s, y - 40 * s), (x + 150 * s, y + 260 * s), (x - 150 * s, y + 260 * s)], cuff, 6, seed)
+    out += dash_rows(x - 120 * s, y + 10 * s, x + 120 * s, y + 220 * s, 3, seed + 1, 16, 20, 2.2, INK, 0.25)
+    # palm (back of hand)
+    palm = [(x - pw / 2, top + 30 * s), (x + pw / 2, top + 20 * s), (x + pw / 2 + 10 * s, y - 120 * s), (x + 110 * s, y),
+            (x - 110 * s, y), (x - pw / 2 - 10 * s, y - 120 * s)]
+    out += blob(palm, skin, 6, seed + 2)
+    out += poly([(x + m * 20 * s, top + 30 * s), (x + m * pw / 2, top + 24 * s), (x + m * (pw / 2 + 10 * s), y - 120 * s), (x + m * 100 * s, y)],
+                dark, seed + 3, opacity=0.55)
+    # tendons
+    for i in range(4):
+        fx = x - pw * 0.375 + i * pw * 0.25
+        out += ink([(fx, top + 50 * s), (x + (fx - x) * 0.4, y - 40 * s)], 2.4, seed + 10 + i, INK_RED, opacity=0.35)
+    # fingers
+    lens = (0.82, 1.0, 0.95, 0.7) if m == 1 else (0.7, 0.95, 1.0, 0.82)
+    for i in range(4):
+        fx = x - pw * 0.375 + i * pw * 0.25
+        L = 250 * s * lens[i] * (1 - 0.55 * curl)
+        fw = 34 * s
+        k_y = top + 20 * s                       # knuckle line
+        col = skin if (i - 1.5) * m < 0.6 else light
+        out += blob([(fx - fw, k_y + 20 * s), (fx - fw * 0.9, k_y - L), (fx, k_y - L - fw * 0.8), (fx + fw * 0.9, k_y - L), (fx + fw, k_y + 20 * s)],
+                    col, 5, seed + 20 + i)
+        # nail (only when straight; curled fingers show the knuckle tops instead)
+        if curl < 0.5:
+            out += blob(ellipse_pts(fx, k_y - L + 4 * s, fw * 0.55, fw * 0.75, 10, seed + 30 + i), "#f8e0d0", 3, seed + 34 + i)
+        # finger joint creases
+        for j in (0.35, 0.7):
+            yy = k_y - L * j
+            out += ink([(fx - fw * 0.6, yy), (fx, yy - 5 * s), (fx + fw * 0.6, yy)], 2.4, seed + 40 + i * 3 + int(j * 10), INK_RED, opacity=0.7)
+        # the big knuckle bump
+        kr = fw * (1.0 + 0.4 * curl)
+        kcol = "#e86a5a" if (swollen and i == 2) else light
+        out += blob(ellipse_pts(fx, k_y + 6 * s, kr * (1.35 if (swollen and i == 2) else 1.0), kr * 0.7, 10, seed + 50 + i), kcol, 3.5, seed + 54 + i)
+        out += ink([(fx - kr * 0.5, k_y + 2 * s), (fx, k_y - 6 * s), (fx + kr * 0.5, k_y + 2 * s)], 2.4, seed + 60 + i, INK_RED, opacity=0.7)
+    # thumb
+    tx = x + m * pw * 0.5
+    out += blob([(tx - m * 10 * s, y - 170 * s), (tx + m * 50 * s, y - 230 * s), (tx + m * 120 * s, y - 330 * s * (1 - 0.3 * curl)),
+                 (tx + m * 150 * s, y - 300 * s * (1 - 0.3 * curl)), (tx + m * 80 * s, y - 140 * s), (tx, y - 80 * s)], skin, 5, seed + 70)
+    out += blob(ellipse_pts(tx + m * 128 * s, y - 300 * s * (1 - 0.3 * curl), 18 * s, 22 * s, 8, seed + 71), "#f8e0d0", 3, seed + 72)
+    out += glint(x - m * 80 * s, top + 70 * s, 14 * s)
+    return out
+
+
+def crack_burst(x, y, r, seed, fill="#fff04a", text="#d42a3a", word="CRACK"):
+    """Jagged comic burst with a hand-inked sound word (CRACK or POP)."""
+    pts = []
+    rr = rng(seed)
+    n = 18
+    for k in range(n):
+        a = 2 * math.pi * k / n
+        rad = r * (1.0 if k % 2 == 0 else 0.66) * rr.uniform(0.9, 1.08)
+        pts.append((x + math.cos(a) * rad * 1.35, y + math.sin(a) * rad * 0.8))
+    out = blob(pts, fill, 6, seed, wobble=0.4)
+    h = r * (0.42 if len(word) > 3 else 0.6)
+    out += sfx(word, x, y, h, seed + 10, text, h * 0.2, angle=-0.1)
+    return out
+
+
+def _bone(x0, y0, x1, y1, w, seed, color="#eef6ff"):
+    """A finger bone: a shaft with knobbly ends."""
+    out = ink([(x0, y0), (x1, y1)], w * 0.7, seed, color, taper=False, wobble=0.3)
+    out += blob(ellipse_pts(x0, y0, w * 0.55, w * 0.45, 8, seed + 1), color, 0, seed + 2)
+    out += blob(ellipse_pts(x1, y1, w * 0.55, w * 0.45, 8, seed + 3), color, 0, seed + 4)
+    return out
+
+
+def hands_xray(x, y, w, seed, film="#16201e", bone="#e4f4ff", glow="#bff0d8", ok=True):
+    """An X-ray film with two hand skeletons side by side (left hand on the left, labelled L and R). Joint gaps are
+    clean and even in both. ok=True adds a green tick under each hand. (x, y) = top-left."""
+    h = w * 0.78
+    out = blob(rect_pts(x - 20, y - 20, w + 40, h + 40, 2), glow, 0, seed, opacity=0.35)
+    out += blob(rect_pts(x, y, w, h, 2), film, 6, seed + 1)
+    for hi, (cx, m) in enumerate(((x + w * 0.27, 1), (x + w * 0.73, -1))):
+        by = y + h * 0.88
+        s = w / 1000
+        # wrist / carpals
+        for k in range(6):
+            out += blob(ellipse_pts(cx - 50 * s + (k % 3) * 50 * s, by - 30 * s - (k // 3) * 40 * s, 22 * s, 18 * s, 8, seed + 10 + hi * 50 + k),
+                        bone, 0, seed + 11 + hi * 50 + k, opacity=0.9)
+        lens = (0.82, 1.0, 0.95, 0.72) if m == 1 else (0.72, 0.95, 1.0, 0.82)
+        for i in range(4):
+            fx0 = cx - 75 * s + i * 50 * s
+            fx1 = cx - 115 * s + i * 76 * s
+            ky = by - 230 * s
+            out += _bone(fx0, by - 90 * s, fx1, ky, 30 * s, seed + 20 + hi * 50 + i, bone)
+            L = 130 * s * lens[i]
+            gap = 12 * s
+            out += _bone(fx1 - (i - 1.5) * 4 * s, ky - gap - 14 * s, fx1 - (i - 1.5) * 10 * s, ky - gap - L, 24 * s, seed + 30 + hi * 50 + i, bone)
+            out += _bone(fx1 - (i - 1.5) * 12 * s, ky - 2 * gap - L - 12 * s, fx1 - (i - 1.5) * 16 * s, ky - 2 * gap - L * 1.6, 20 * s,
+                         seed + 40 + hi * 50 + i, bone)
+        # thumb
+        tx = cx + m * 110 * s
+        out += _bone(cx + m * 60 * s, by - 70 * s, tx + m * 40 * s, by - 160 * s, 28 * s, seed + 48 + hi * 50, bone)
+        out += _bone(tx + m * 50 * s, by - 180 * s, tx + m * 90 * s, by - 250 * s, 22 * s, seed + 49 + hi * 50, bone)
+        out += sfx("L" if hi == 0 else "R", cx, y + h * 0.1, 50 * s * 2, seed + 90 + hi, "#fff04a", 12 * s * 2)
+        if ok:
+            out += ink([(cx - 50 * s, y + h * 0.97 - 40 * s), (cx - 10 * s, y + h * 0.97), (cx + 70 * s, y + h * 0.97 - 100 * s)],
+                       18 * s * 1.6, seed + 95 + hi, "#5ad06a", taper=False)
+    return out
+
+
+def joint_diagram(x, y, r, seed, cavity=0.0, paper=True, fluid="#9ad8f0", bone="#f4ead2", cartilage="#c8e8ff"):
+    """A finger joint in cross-section: bone ends from above and below, a capsule full of joint fluid.
+    cavity 0..1 pulls the bones apart and grows a dark gas cavity in the fluid (the knuckle 'pop')."""
+    out = ""
+    if paper:
+        out += blob(rect_pts(x - r * 1.15, y - r * 1.5, r * 2.3, r * 3.0, 2), "#f2e6c8", 6, seed)
+    gap = r * (0.1 + 0.28 * cavity)
+    # capsule
+    out += blob(ellipse_pts(x, y, r * 0.95, r * (0.55 + 0.2 * cavity), 18, seed + 1), "#e8a0a8", 5, seed + 2)
+    out += blob(ellipse_pts(x, y, r * 0.8, r * (0.42 + 0.2 * cavity), 18, seed + 3), fluid, 3, seed + 4)
+    # bones
+    bw = r * 0.62
+    up = [(x - bw * 0.55, y - r * 1.4), (x + bw * 0.55, y - r * 1.4), (x + bw * 0.6, y - gap - r * 0.25), (x + bw * 0.4, y - gap),
+          (x - bw * 0.4, y - gap), (x - bw * 0.6, y - gap - r * 0.25)]
+    dn = [(x - bw * 0.62, y + r * 1.4), (x + bw * 0.62, y + r * 1.4), (x + bw * 0.66, y + gap + r * 0.3), (x + bw * 0.3, y + gap),
+          (x - bw * 0.3, y + gap), (x - bw * 0.66, y + gap + r * 0.3)]
+    out += blob(up, bone, 5, seed + 5) + blob(dn, bone, 5, seed + 6)
+    out += ink([(x - bw * 0.42, y - gap - 6), (x, y - gap - 2), (x + bw * 0.42, y - gap - 6)], r * 0.07, seed + 7, cartilage, taper=False)
+    out += ink([(x - bw * 0.32, y + gap + 6), (x, y + gap + 2), (x + bw * 0.32, y + gap + 6)], r * 0.07, seed + 8, cartilage, taper=False)
+    out += dots(x - bw * 0.4, y - r * 1.3, x + bw * 0.4, y - r * 0.5, 7, seed + 9, 3, INK, 0.4)
+    out += dots(x - bw * 0.4, y + r * 0.5, x + bw * 0.4, y + r * 1.3, 7, seed + 10, 3, INK, 0.4)
+    if cavity > 0.25:
+        cr = r * 0.26 * min(1.0, (cavity - 0.25) / 0.6)
+        out += blob(ellipse_pts(x, y, cr * 1.5, cr * 0.75, 12, seed + 11), "#1d2a4a", 4, seed + 12)
+        out += glint(x - cr * 0.6, y - cr * 0.3, cr * 0.4)
+        # pull arrows
+        out += ink([(x + r * 0.9, y - r * 0.9), (x + r * 0.9, y - r * 1.35)], r * 0.06, seed + 13, "#d42a3a", taper=False)
+        out += blob([(x + r * 0.8, y - r * 1.3), (x + r * 1.0, y - r * 1.3), (x + r * 0.9, y - r * 1.45)], "#d42a3a", 2, seed + 14)
+        out += ink([(x + r * 0.9, y + r * 0.9), (x + r * 0.9, y + r * 1.35)], r * 0.06, seed + 15, "#d42a3a", taper=False)
+        out += blob([(x + r * 0.8, y + r * 1.3), (x + r * 1.0, y + r * 1.3), (x + r * 0.9, y + r * 1.45)], "#d42a3a", 2, seed + 16)
+    return out
+
+
+def mri_scanner(x, y, w, seed, body="#eef2f6", shade="#b8c4d0", accent="#3a8ab0", bed="#f4f4ee"):
+    """A big MRI ring with a sliding bed in front, floor centre at (x, y)."""
+    h = w * 0.95
+    cy = y - h * 0.55
+    out = blob([(x - w / 2, y), (x - w / 2, cy - h * 0.25), (x - w * 0.35, y - h), (x + w * 0.35, y - h), (x + w / 2, cy - h * 0.25),
+                (x + w / 2, y)], body, 6, seed)
+    out += poly([(x + w * 0.1, y - h), (x + w * 0.35, y - h), (x + w / 2, cy - h * 0.25), (x + w / 2, y), (x + w * 0.2, y)], shade, seed + 1, opacity=0.7)
+    out += blob(ellipse_pts(x, cy, w * 0.3, w * 0.3, 20, seed + 2), "#2a3a4a", 5, seed + 3)
+    out += blob(ellipse_pts(x, cy, w * 0.22, w * 0.22, 18, seed + 4), "#5a7a9a", 3, seed + 5)
+    out += ink([(x - w * 0.42, y - h * 0.82), (x + w * 0.42, y - h * 0.82)], w * 0.03, seed + 6, accent, taper=False)
+    out += blob([(x - w * 0.55, cy + w * 0.12), (x + w * 0.1, cy + w * 0.1), (x + w * 0.1, cy + w * 0.2), (x - w * 0.55, cy + w * 0.22)], bed, 5, seed + 7)
+    out += blob(rect_pts(x - w * 0.45, cy + w * 0.21, w * 0.12, y - cy - w * 0.21, 1), shade, 4, seed + 8)
+    out += glint(x - w * 0.3, y - h * 0.9, w * 0.03)
+    return out
+
+
+def bar_chart(x, y, w, seed, values=(18.1, 21.5), colors=("#d42a3a", "#2b6fd0"), paper="#f4ead2", icons=True):
+    """A paper card with two bars of similar height (e.g. arthritis in knuckle-crackers vs non-crackers) and a
+    small hand icon (curled = cracker, open = not) under each bar. (x, y) = top-left."""
+    h = w * 1.05
+    out = blob([(x, y), (x + w, y - 6), (x + w + 8, y + h), (x - 4, y + h + 4)], paper, 6, seed)
+    base = y + h * 0.72
+    out += ink([(x + w * 0.1, base), (x + w * 0.9, base)], 5, seed + 1, INK, taper=False)
+    out += ink([(x + w * 0.1, base), (x + w * 0.1, y + h * 0.1)], 5, seed + 2, INK, taper=False)
+    vmax = max(values) * 1.6
+    for i, v in enumerate(values):
+        bx = x + w * (0.22 + i * 0.36)
+        bh = (base - y - h * 0.12) * v / vmax
+        out += blob(rect_pts(bx, base - bh, w * 0.24, bh, 1), colors[i], 4, seed + 3 + i)
+        if icons:
+            hx, hy = bx + w * 0.12, base + h * 0.13
+            out += blob(ellipse_pts(hx, hy, w * 0.07, w * 0.06, 10, seed + 10 + i), "#f2c0a0", 3, seed + 12 + i)
+            for k in range(4):
+                fl = w * (0.03 if i == 0 else 0.07)
+                out += ink([(hx - w * 0.045 + k * w * 0.03, hy - w * 0.04), (hx - w * 0.045 + k * w * 0.03, hy - w * 0.04 - fl)],
+                           w * 0.022, seed + 14 + i * 5 + k, "#f2c0a0", taper=False)
+    # approx-equal sign between the bars
+    for k in (-1, 1):
+        out += ink([(x + w * 0.47, y + h * 0.3 + k * w * 0.025), (x + w * 0.55, y + h * 0.3 + k * w * 0.025 - 4)], w * 0.02, seed + 30 + k, INK, taper=False)
+    return out
+
+
+def grip_gauge(x, y, r, seed, level=0.35, body="#2a3a4a", face="#f6f0dc"):
+    """A hand-grip strength meter: a dial on a D-shaped squeeze handle. level 0..1 = needle position."""
+    out = blob([(x - r * 0.7, y + r * 0.6), (x + r * 0.7, y + r * 0.6), (x + r * 0.62, y + r * 1.9), (x - r * 0.62, y + r * 1.9)], body, 5, seed)
+    out += blob([(x - r * 0.45, y + r * 0.9), (x + r * 0.45, y + r * 0.9), (x + r * 0.4, y + r * 1.6), (x - r * 0.4, y + r * 1.6)], "#f4ead2", 4, seed + 1)
+    out += blob(ellipse_pts(x, y, r, r, 18, seed + 2), "#c8ccd6", 6, seed + 3)
+    out += blob(ellipse_pts(x, y, r * 0.84, r * 0.84, 18, seed + 4), face, 3, seed + 5)
+    for k in range(9):
+        a = math.pi * (1.1 - 1.2 * k / 8)
+        out += ink([(x + math.cos(a) * r * 0.62, y - math.sin(a) * r * 0.62), (x + math.cos(a) * r * 0.76, y - math.sin(a) * r * 0.76)], 3, seed + 10 + k)
+    out += ink([(x + math.cos(-0.1) * r * 0.5, y - math.sin(-0.1) * r * 0.5), (x + math.cos(0.3) * r * 0.7, y - math.sin(0.3) * r * 0.7)],
+               r * 0.1, seed + 20, "#d42a3a", taper=False, opacity=0.7)
+    a = math.pi * (1.1 - 1.2 * level)
+    out += ink([(x, y), (x + math.cos(a) * r * 0.7, y - math.sin(a) * r * 0.7)], r * 0.06, seed + 21, "#d42a3a")
+    out += blob(ellipse_pts(x, y, r * 0.08, r * 0.08, 8, seed + 22), INK, 0, seed + 23)
+    out += glint(x - r * 0.45, y - r * 0.45, r * 0.16)
+    return out
+
+
+def spotlight(x, y_top, w_top, w_bot, y_bot, seed, color="#fff4c0", opacity=0.28):
+    """A soft stage-light cone from (x, y_top) down to the floor."""
+    return poly([(x - w_top / 2, y_top), (x + w_top / 2, y_top), (x + w_bot / 2, y_bot), (x - w_bot / 2, y_bot)], color, seed, opacity=opacity)
+
+
+def curtains(p, seed, color="#a8182a", dark="#6a0a16", gold="#e8b83a"):
+    """Heavy stage curtains swagged at both sides with a scalloped pelmet across the top."""
+    out = ""
+    for side in (-1, 1):
+        x0 = 0 if side < 0 else SET_W
+        xi = 330 if side < 0 else SET_W - 330
+        out += blob([(x0, 0), (xi, 0), (xi - side * 60, 900), (xi + side * 30, 1500), (x0, 1560)], color, 6, seed + side)
+        for k in range(4):
+            fx = x0 + (xi - x0) * (0.2 + k * 0.22)
+            out += ink([(fx, 60), (fx - side * 20, 800), (fx + side * 10, 1450)], 6, seed + 10 + k + side * 5, dark, opacity=0.7)
+        out += ink([(xi - side * 70, 880), (xi + side * 40, 940)], 22, seed + 30 + side, gold, taper=False)
+    pel = [(0, 0), (SET_W, 0), (SET_W, 220)] + [(SET_W - k * 125, 220 + (70 if k % 2 else 10)) for k in range(1, 13)] + [(0, 220)]
+    out += blob(pel, dark, 6, seed + 40)
+    out += ink([(0, 200), (SET_W, 200)], 12, seed + 41, gold, taper=False)
+    return out
