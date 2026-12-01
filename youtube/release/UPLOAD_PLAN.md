@@ -4088,215 +4088,80 @@ Sources : https://www.britannica.com/question/How-did-Alexander-Fleming-discover
 ```
 - Tags: `ペニシリン, フレミング, 偶然の発見, 抗生物質, 最初の抗生物質, 医学の歴史, アオカビ, 雑学, 歴史, sketch clinic`
 
-### h001-semmelweis — English
-- File: `h001-semmelweis/h001-semmelweis-en.mp4`
+### ep62-onion-tears — English
+- File: `ep62-onion-tears/ep62-onion-tears-en.mp4`
 - Video language: English
-- Subtitles file: `h001-semmelweis/h001-semmelweis-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `He Was Locked Up For Telling Doctors To Wash Their Hands #Shorts`
+- Subtitles file: `ep62-onion-tears/ep62-onion-tears-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `What Really Happens When You Cut an Onion? (It's a Gas) #Shorts`
 - Description:
 ```
-In 1847 Ignaz Semmelweis showed that doctors' unwashed hands were killing new mothers in Vienna — and the medical world never forgave him.
+Onions don't make you sad. They gas your eyes.
+Each onion cell stores sulfur compounds and an enzyme, kept apart. When your knife bursts the cells, they mix and a chemical reaction starts. A second enzyme then makes syn-propanethial-S-oxide, an irritant gas that drifts up to your eyes.
+The weird part: the sting isn't damage, it's an alarm. Nerves in the surface of your eye detect the gas, and a reflex floods your eye with tears to wash it away.
+Fewer tears: chill the onion before cutting, use a sharp knife (it crushes fewer cells), and cut near a fan, extractor hood or open window.
+If your eyes sting, rinse them with clean, cool water and don't rub. If pain, redness or blurry vision doesn't settle, get your eyes checked.
+Educational only - not medical advice. If you have symptoms, see a healthcare professional.
 
-Sources: Best M, Neuhauser D. Ignaz Semmelweis and the birth of infection control. Qual Saf Health Care 2004;13:233-4 (https://doi.org/10.1136/qhc.13.3.233) · Encyclopaedia Britannica, "Ignaz Semmelweis" (https://www.britannica.com/biography/Ignaz-Semmelweis)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#medicalhistory #semmelweis #handwashing #history #shorts
+#onion #whydoonionsmakeyoucry #bodyfacts #howthebodyworks #Shorts
 ```
-- Tags: `Semmelweis, medical history, history of medicine, handwashing, childbed fever, germ theory, Vienna 1847, doctor story, animated history, sketch clinic`
-- Custom thumbnail: `h001-semmelweis/h001-semmelweis-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
+- Tags: `why do onions make you cry, cutting onions, onion tears, syn-propanethial-S-oxide, tears, eyes, kitchen science, how the body works, body facts, sketch clinic`
 
-### h002-forssmann — English
-- File: `h002-forssmann/h002-forssmann-en.mp4`
-- Video language: English
-- Subtitles file: `h002-forssmann/h002-forssmann-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `He Pushed a Tube Into His Own Heart, and Got Pushed Out #Shorts`
+### ep62-onion-tears — Spanish  *(Phase 2 — only if the user asks)*
+- File: `ep62-onion-tears/ep62-onion-tears-es.mp4`
+- Video language: Spanish
+- Subtitles file: `ep62-onion-tears/ep62-onion-tears-es.srt` (Subtitles → Add language: Spanish → Upload file → With timing)
+- Title: `¿Qué pasa realmente al cortar una cebolla? (Es un gas) #Shorts`
 - Description:
 ```
-In 1929 a 25-year-old trainee surgeon, Werner Forssmann, fed a catheter through a vein in his own arm into his heart and walked to the X-ray room to prove it. He was dismissed by the surgical elite, then shared the 1956 Nobel Prize. (Accounts of the nurse's role differ; we follow Forssmann's own later account.)
+La cebolla no te pone triste. Te lanza un gas a los ojos.
+Cada célula de cebolla guarda compuestos de azufre y una enzima, separados. Cuando el cuchillo rompe las células, se mezclan y empieza una reacción química. Otra enzima forma entonces el S-óxido de sin-propanotial, un gas irritante que sube hasta tus ojos.
+Lo curioso: el ardor no es un daño, es una alarma. Los nervios de la superficie del ojo detectan el gas y un reflejo inunda el ojo de lágrimas para lavarlo.
+Para llorar menos: enfría la cebolla antes de cortarla, usa un cuchillo afilado (rompe menos células) y corta cerca de un ventilador, una campana extractora o una ventana abierta.
+Si te arden los ojos, enjuágalos con agua limpia y fresca y no los frotes. Si el dolor, el enrojecimiento o la visión borrosa no pasan, consulta.
+Solo con fines educativos: no es consejo médico. Si tienes síntomas, consulta a un profesional de la salud.
 
-Sources: Nobel Prize, "Werner Forssmann – Biographical" (https://www.nobelprize.org/prizes/medicine/1956/forssmann/biographical/) · Humboldt-Universität zu Berlin, Nobel laureates: Werner Forssmann (https://www.hu-berlin.de/en/about/history/nobel-laureates/forssmann) · Werner Forssmann and catheterization of the heart, 1929. Ann Thorac Surg 1990;49(3):497-9 (https://doi.org/10.1016/0003-4975(90)90272-8) · Encyclopaedia Britannica, "Werner Forssmann" (https://www.britannica.com/biography/Werner-Forssmann)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#medicalhistory #forssmann #cardiology #history #shorts
+#cebolla #lágrimas #cuerpohumano #ciencia #Shorts
 ```
-- Tags: `Werner Forssmann, cardiac catheterization, medical history, history of medicine, self-experiment, Nobel Prize 1956, heart catheter, 1929, animated history, sketch clinic`
-- Custom thumbnail: `h002-forssmann/h002-forssmann-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
+- Tags: `por qué la cebolla hace llorar, cortar cebolla, lágrimas cebolla, gas de la cebolla, lágrimas, ojos, ciencia en la cocina, cuerpo humano, datos curiosos, sketch clinic`
 
-### h003-gage — English
-- File: `h003-gage/h003-gage-en.mp4`
-- Video language: English
-- Subtitles file: `h003-gage/h003-gage-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `How a Man Survived an Iron Rod Through His Skull #Shorts`
+### ep62-onion-tears — French  *(Phase 2 — only if the user asks)*
+- File: `ep62-onion-tears/ep62-onion-tears-fr.mp4`
+- Video language: French
+- Subtitles file: `ep62-onion-tears/ep62-onion-tears-fr.srt` (Subtitles → Add language: French → Upload file → With timing)
+- Title: `Que se passe-t-il vraiment quand on coupe un oignon ? (C'est un gaz) #Shorts`
 - Description:
 ```
-In 1848 a blast sent a 13-pound iron rod through the head of Vermont railway foreman Phineas Gage, and he survived. Textbooks remember him as the man who lost his personality; historians later showed he spent about seven years driving stagecoaches in Chile, a sign of real recovery.
+L'oignon ne te rend pas triste. Il t'envoie un gaz dans les yeux.
+Chaque cellule d'oignon garde des composés soufrés et une enzyme, bien séparés. Quand ton couteau éclate les cellules, tout se mélange et une réaction chimique démarre. Une seconde enzyme fabrique alors le S-oxyde de syn-propanethial, un gaz irritant qui monte vers tes yeux.
+Le plus étrange : ça pique, mais ce n'est pas une blessure, c'est une alarme. Les nerfs à la surface de l'œil détectent le gaz, et un réflexe inonde l'œil de larmes pour le rincer.
+Pour moins pleurer : mets l'oignon au frais avant de le couper, prends un couteau bien aiguisé (il écrase moins de cellules) et coupe près d'un ventilateur, d'une hotte ou d'une fenêtre ouverte.
+Si tes yeux piquent, rince-les à l'eau propre et fraîche, sans frotter. Si la douleur, la rougeur ou la vision floue persistent, consulte.
+À but éducatif uniquement, ce n'est pas un avis médical. En cas de symptômes, consulte un professionnel de santé.
 
-Sources: Encyclopaedia Britannica, "Phineas Gage" (https://www.britannica.com/print/article/1940849) · Harvard Countway Library / Warren Anatomical Museum (https://asklib.hms.harvard.edu/faq/153359) · Harlow JM 1848 case report, reprinted in J Neuropsychiatry Clin Neurosci 1999;11(2) (https://neuro.psychiatryonline.org/doi/10.1176/jnp.11.2.280) · Macmillan M, Lena ML. Rehabilitating Phineas Gage. Neuropsychol Rehabil 2010;20(5):641-58 (https://doi.org/10.1080/09602011003760527)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#phineasgage #neuroscience #medicalhistory #brain #shorts
+#oignon #larmes #corpshumain #science #Shorts
 ```
-- Tags: `Phineas Gage, tamping iron, brain injury, frontal lobe, neuroscience history, strange medical cases, medical history, 1848, animated history, sketch clinic`
-- Custom thumbnail: `h003-gage/h003-gage-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Strange Medical Cases** (create it if missing; also add to **All Sketch Clinic Shorts**)
+- Tags: `pourquoi l'oignon fait pleurer, couper un oignon, larmes oignon, gaz de l'oignon, larmes, yeux, science en cuisine, corps humain, le saviez-vous, sketch clinic`
 
-### h004-tickle — English
-- File: `h004-tickle/h004-tickle-en.mp4`
-- Video language: English
-- Subtitles file: `h004-tickle/h004-tickle-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `Why Can't You Tickle Yourself? (Robots Tested It) #Shorts`
+### ep62-onion-tears — Japanese  *(Phase 2 — only if the user asks)*
+- File: `ep62-onion-tears/ep62-onion-tears-ja.mp4`
+- Video language: Japanese
+- Subtitles file: `ep62-onion-tears/ep62-onion-tears-ja.srt` (Subtitles → Add language: Japanese → Upload file → With timing)
+- Title: `玉ねぎで涙が出る本当の理由（正体はガス）#Shorts`
 - Description:
 ```
-Otto is the most ticklish man on his street, but his own fingers do nothing. Your cerebellum predicts the feeling of your own touch and the brain turns it down. In a 1999 UCL experiment, adding a delay of a fifth of a second to a robot-delivered self-touch made it feel more ticklish.
+玉ねぎで泣くのは悲しいからじゃない。目にガスが来ているんです。
+玉ねぎの細胞には硫黄化合物と酵素が、別々にしまわれています。包丁で細胞がこわれると2つが混ざって化学反応が始まり、さらに別の酵素が「プロパンチアール-S-オキシド」という刺激性のガスをつくり、目まで立ちのぼります。
+不思議なのは、このしみる感じはケガではなく「警報」だということ。目の表面の神経がガスを感知し、反射で涙があふれて洗い流します。
+涙を減らすには：切る前に玉ねぎを冷やす、よく切れる包丁を使う（つぶれる細胞が減る）、換気扇や窓の近くで切る。
+目がしみたら、こすらずにきれいな水で洗いましょう。痛み・充血・かすみが治まらなければ眼科を受診してください。
+教育目的の情報であり、医療アドバイスではありません。症状がある場合は医療機関を受診してください。
 
-Sources: Blakemore SJ, Wolpert DM, Frith CD. Central cancellation of self-produced tickle sensation. Nat Neurosci 1998;1(7):635-640 (https://doi.org/10.1038/2870) · Blakemore SJ, Frith CD, Wolpert DM. Spatio-temporal prediction modulates the perception of self-produced stimuli. J Cogn Neurosci 1999;11(5):551-559 (https://doi.org/10.1162/089892999563607) · Blakemore SJ, Wolpert D, Frith C. Why can't you tickle yourself? Neuroreport 2000;11(11):R11-16 (https://pubmed.ncbi.nlm.nih.gov/10943682/) · UCL News (https://www.ucl.ac.uk/news/headlines/2016/sep/why-cant-i-tickle-myself) · NHS, Pins and needles (https://www.nhs.uk/conditions/pins-and-needles/)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#tickle #brain #neuroscience #whydoesmybodydothat #shorts
+#玉ねぎ #涙 #体の雑学 #料理の科学 #Shorts
 ```
-- Tags: `why can't you tickle yourself, tickling, tickle, cerebellum, brain, neuroscience, body facts, why does my body do that, animated science, sketch clinic`
-- Custom thumbnail: `h004-tickle/h004-tickle-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Why Does My Body Do That?** (create it if missing; also add to **All Sketch Clinic Shorts**)
+- Tags: `玉ねぎ 涙 理由, 玉ねぎ 目が痛い, 玉ねぎ 切る 涙, 催涙成分, 涙, 目, 料理の科学, 体の雑学, 雑学, sketch clinic`
 
-### h005-marshall — English
-- File: `h005-marshall/h005-marshall-en.mp4`
-- Video language: English
-- Subtitles file: `h005-marshall/h005-marshall-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `He Drank Bacteria to Prove Doctors Wrong #Shorts`
-- Description:
-```
-In July 1984, Perth doctor Barry Marshall drank a broth of the spiral bacterium now called Helicobacter pylori to show it could attack a healthy stomach. Ten days later a scope found gastritis and the bacteria. He never got an ulcer, but the idea held up, and he shared the 2005 Nobel Prize with pathologist Robin Warren.
-
-Sources: Marshall BJ, Armstrong JA, McGechie DB, Glancy RJ. Attempt to fulfil Koch's postulates for pyloric Campylobacter. Med J Aust 1985;142(8):436-439 (https://doi.org/10.5694/j.1326-5377.1985.tb113443.x) · Nobel Prize in Physiology or Medicine 2005 (https://www.nobelprize.org/prizes/medicine/2005/summary/) · Lasker Foundation, "Gut feeling" (https://laskerfoundation.org/gut-feeling/) · The Scientist, "Testing the most curious subject — oneself" (https://www.the-scientist.com/testing-the-most-curious-subject----oneself-58213) · Med J Aust 2005;183(11), "The 2005 Nobel Prize in physiology or medicine" (https://www.mja.com.au/journal/2005/183/11/2005-nobel-prize-physiology-or-medicine)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#medicalhistory #hpylori #ulcer #nobelprize #shorts
-```
-- Tags: `Barry Marshall, Helicobacter pylori, H. pylori, stomach ulcer, gastritis, self-experiment, medical history, Nobel Prize 2005, Robin Warren, animated history, sketch clinic`
-- Custom thumbnail: `h005-marshall/h005-marshall-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
-
-### h006-hiccups — English
-- File: `h006-hiccups/h006-hiccups-en.mp4`
-- Video language: English
-- Subtitles file: `h006-hiccups/h006-hiccups-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `He Hiccuped for 68 Years Straight #Shorts`
-- Description:
-```
-In 1922 Iowa farmer Charles Osborne lifted a 350-pound hog, fell, and started hiccuping — about 40 times a minute at first, later about 20. Doctors never found a cure; one thought the fall had burst a tiny blood vessel in his brain, but that was never proven.
-The hiccups finally stopped in 1990 after an estimated 430 million, the longest attack Guinness World Records has recorded. Most hiccups stop on their own within minutes; see a doctor if yours last more than 48 hours.
-
-Sources: Guinness World Records, "Longest attack of hiccups" (https://www.guinnessworldrecords.com/world-records/longest-attack-of-hiccups) · Guinness World Records news, July 2023 (https://www.guinnessworldrecords.com/news/2023/7/extreme-measures-person-with-68-year-attack-of-hiccups-took-to-try-and-stop-them-754877) · Smithsonian Magazine, "The Curious Case of Charles Osborne, Who Hiccuped for 68 Years Straight" (https://www.smithsonianmag.com/history/the-curious-case-of-charles-osborne-who-hiccuped-for-68-years-straight-180980232/) · Little Village, "Lifting a heavy hog led to 68 years of hiccups" (https://littlevillagemag.com/peak-iowa-longest-hiccups/) · NHS, Hiccups (https://www.nhs.uk/conditions/hiccups/) · Mayo Clinic, Hiccups (https://www.mayoclinic.org/diseases-conditions/hiccups/symptoms-causes/syc-20352613)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#hiccups #strangemedicalcases #medicalhistory #guinnessworldrecords #shorts
-```
-- Tags: `Charles Osborne, hiccups, longest hiccups, 68 years of hiccups, Guinness World Records, diaphragm, strange medical cases, medical history, why do we hiccup, animated story, sketch clinic`
-- Custom thumbnail: `h006-hiccups/h006-hiccups-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Strange Medical Cases** (create it if missing; also add to **All Sketch Clinic Shorts**)
-
-### h007-gum — English
-- File: `h007-gum/h007-gum-en.mp4`
-- Video language: English
-- Subtitles file: `h007-gum/h007-gum-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `What Happens If You Swallow Gum? (Not 7 Years) #Shorts`
-- Description:
-```
-Pip swallows his gum and Grandpa says it will stay inside him for seven years. It won't: the rubbery gum base can't be digested, but your gut squeezes it along and it usually comes out within a few days. The real risk is rare: in 1998, doctors described three children whose daily swallowed gum, plus constipation, built up into a blockage.
-
-Sources: Mayo Clinic, Swallowing gum: Is it harmful? (https://www.mayoclinic.org/digestive-system/expert-answers/faq-20058446) · Mayo Clinic Minute, Does gum get stuck in your stomach? (https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-does-gum-get-stuck-in-your-stomach/) · Scientific American, Fact or Fiction?: Chewing Gum Takes Seven Years to Digest (https://www.scientificamerican.com/article/fact-or-fiction-chewing-gum-takes-seven-years-to-digest/) · Milov DE et al. Chewing gum bezoars of the gastrointestinal tract. Pediatrics 1998;102(2):e22 (https://doi.org/10.1542/peds.102.2.e22) · Nemours KidsHealth, Swallowed gum (https://kidshealth.org/en/parents/swallowed-gum.html) · NHS, Bowel obstruction (https://www.nhs.uk/conditions/intestinal-obstruction/)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#gum #digestion #mythbusting #whydoesmybodydothat #shorts
-```
-- Tags: `what happens if you swallow gum, swallowing gum, does gum stay 7 years, chewing gum myth, digestion, gut, body facts, why does my body do that, animated science, sketch clinic`
-- Custom thumbnail: `h007-gum/h007-gum-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Why Does My Body Do That?** (create it if missing; also add to **All Sketch Clinic Shorts**)
-
-### h008-snow — English
-- File: `h008-snow/h008-snow-en.mp4`
-- Video language: English
-- Subtitles file: `h008-snow/h008-snow-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `How a Map Found the Pump That Was Killing Soho #Shorts`
-- Description:
-```
-In 1854 cholera killed more than 500 people around Broad Street, Soho, in ten days. While most doctors blamed bad air, John Snow traced the deaths to one water pump, and the parish took its handle off on 8 September. The outbreak was already fading by then, as Snow himself said, and officials rejected his theory at first.
-
-Sources: Snow J. On the Mode of Communication of Cholera, 2nd ed., 1855 (https://epi-snow.ph.ucla.edu/) · Brody H et al. Map-making and myth-making in Broad Street. Lancet 2000;356:64-68 (https://doi.org/10.1016/S0140-6736(00)02442-9) · CDC MMWR 2004;53(34), 150th anniversary of John Snow and the pump handle (https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5334a1.htm) · MSU John Snow Archive, Snow & the pump handle (https://johnsnow.matrix.msu.edu/broadstpump/snow-the-pump-handle/) · Chave SPW. Henry Whitehead and cholera in Broad Street. Med Hist 1958;2:92-108 (https://doi.org/10.1017/S0025727300023504) · Paneth N. Epidemiology 2004;15:514-516 (https://doi.org/10.1097/01.ede.0000135915.94799.00)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#medicalhistory #johnsnow #cholera #epidemiology #shorts
-```
-- Tags: `John Snow, Broad Street pump, cholera, 1854 cholera outbreak, epidemiology, miasma theory, Soho London, public health history, medical history, animated history, sketch clinic`
-- Custom thumbnail: `h008-snow/h008-snow-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
-
-### h009-rogozov — English
-- File: `h009-rogozov/h009-rogozov-en.mp4`
-- Video language: English
-- Subtitles file: `h009-rogozov/h009-rogozov-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `He Cut Out His Own Appendix in Antarctica #Shorts`
-- Description:
-```
-In 1961 Leonid Rogozov, 27, was the only doctor at a new Soviet base in Antarctica when he got appendicitis. No plane could reach him, so under local anaesthetic, with two colleagues holding a mirror, a lamp and the instruments, he removed his own appendix in nearly two hours and was back at work within two weeks.
-
-Sources: Rogozov V, Bermel N. Auto-appendectomy in the Antarctic: case report. BMJ 2009;339:b4965 (https://doi.org/10.1136/bmj.b4965) · Rogozov LI. Self-operation. Soviet Antarctic Expedition Information Bulletin 1964;4:223-224 · LITFL, Leonid Rogozov (https://litfl.com/leonid-rogozov/) · South Pole Station history, That self-appendectomy (https://www.southpolestation.com/trivia/igy1/appendix.html)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#medicalhistory #antarctica #appendicitis #surgery #shorts
-```
-- Tags: `Leonid Rogozov, self surgery, appendectomy, appendicitis, Antarctica 1961, Novolazarevskaya, strange medical cases, medical history, animated history, sketch clinic`
-- Custom thumbnail: `h009-rogozov/h009-rogozov-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Strange Medical Cases** (create it if missing; also add to **All Sketch Clinic Shorts**)
-
-### h010-holdpee — English
-- File: `h010-holdpee/h010-holdpee-en.mp4`
-- Video language: English
-- Subtitles file: `h010-holdpee/h010-holdpee-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `What Happens If You Hold Your Pee Too Long? #Shorts`
-- Description:
-```
-In 1601 the astronomer Tycho Brahe held his urine through a banquet in Prague rather than leave the table, could barely pee afterwards, and died eleven days later. The "burst bladder" is legend; urinary retention leading to kidney failure is the likely story, and here is what holding it really does to your bladder.
-
-Sources: Kepler's account of Tycho's illness, via LiveScience (https://www.livescience.com/24835-astronomer-tycho-brahe-death.html) and Scientific American (https://www.scientificamerican.com/blog/cocktail-party-physics/cold-case-files-tycho-brahe-not-poisoned-after-all/) · 2010 exhumation mercury results, AP/Phys.org (https://phys.org/news/2010-11-danish-astronomer.pdf) · Wyner LM. Urologic demise of astronomer Tycho Brahe: a cosmic case of urinary retention. Urology 2015 (PMID 26548950) · NIDDK, Urinary Retention (https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes) · Healthdirect, Urinary retention (https://www.healthdirect.gov.au/urinary-retention) · Indiana University Human Physiology, Micturition (https://iu.pressbooks.pub/humanphys/chapter/micturition/)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#bladder #health #tychobrahe #medicalhistory #shorts
-```
-- Tags: `holding your pee, hold urine too long, bladder, urinary retention, Tycho Brahe, Tycho Brahe death, why does my body do that, medical history, animated health, sketch clinic`
-- Custom thumbnail: `h010-holdpee/h010-holdpee-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Why Does My Body Do That?** (create it if missing; also add to **All Sketch Clinic Shorts**)
-
-### h011-ether — English
-- File: `h011-ether/h011-ether-en.mp4`
-- Video language: English
-- Subtitles file: `h011-ether/h011-ether-en.srt` (Subtitles → Add language: English → Upload file → With timing)
-- Title: `How a Late Dentist Changed Surgery Forever #Shorts`
-- Description:
-```
-Boston, 16 October 1846: dentist William Morton puts young printer Gilbert Abbott to sleep with ether, and surgeon John Collins Warren removes a tumour from his jaw without a scream. The famous "no humbug" line is probably legend, and Crawford Long had quietly used ether in Georgia four years earlier.
-
-Sources: Massachusetts Historical Society (https://masshist.org/object-of-the-month/october-2016) · Mass Moments (https://massmoments.org/moment-details/boston-dentist-demonstrates-ether.html) · Harvard Gazette (https://news.harvard.edu/gazette/story/2011/10/surgical-anesthesia) · Haridas RP. "Gentlemen! This Is No Humbug". Anesthesiology 2016;124:553-560 · Hektoen International (https://hekint.org/2020/11/23/gentlemen-this-is-no-humbug/) · The Conversation, Crawford Long (https://theconversation.com/the-surprising-and-long-story-of-the-first-use-of-ether-in-surgery-113340) · Wood Library-Museum, Letheon (https://www.woodlibrarymuseum.org/wp-content/uploads/reflections/009_Letheon_Ad_by_Morton_Bause_GS.pdf) · UCL Bloomsbury Project, Robert Liston (https://www.ucl.ac.uk/bloomsbury-project/articles/individuals/liston_robert.htm)
-
-Educational only — not medical advice. If you have symptoms, see a healthcare professional.
-
-#medicalhistory #anesthesia #etherday #history #shorts
-```
-- Tags: `Ether Day, first anesthesia, history of anesthesia, William Morton, ether dome, Massachusetts General Hospital, Crawford Long, medical history, surgery history, sketch clinic`
-- Custom thumbnail: `h011-ether/h011-ether-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
-- Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
+## Not ready yet
+These episodes are still being produced and will be added to this plan later: h001-semmelweis, h002-forssmann, h003-gage, h004-tickle, h005-marshall, h006-hiccups, h007-gum, h008-snow, h009-rogozov, h010-holdpee, h011-ether
 
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).
