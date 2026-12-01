@@ -7,7 +7,7 @@ Streams (rotate; never the same stream twice in a row):
 - [B] Medical curiosities (with curiosity note) — series "Why Does My Body Do That?"
 - [C] Astonishing medical episodes (documented cases, respectful) — series "Strange Medical Cases"
 
-Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C], h004-tickle [B], h005-marshall [A], h006-hiccups [C], h007-gum [B], h008-snow [A], h009-rogozov [C], h010-holdpee [B]
+Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C], h004-tickle [B], h005-marshall [A], h006-hiccups [C], h007-gum [B], h008-snow [A], h009-rogozov [C], h010-holdpee [B], h011-ether [A]
 
 ## [A] Medical history
 - [A] Ignaz Semmelweis and hand-washing — done: h001-semmelweis [stream A]
@@ -16,7 +16,7 @@ Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C
 - [A] John Snow and the Broad Street pump (1854) — done: h008-snow [stream A]
 - [A] Edward Jenner, cowpox and James Phipps (1796) — done: ep59-jenner-vaccine (sketch episode)
 - [A] Barry Marshall drinks H. pylori (1984) — done: h005-marshall [stream A]
-- [A] The first public ether operation, Massachusetts General (1846) — in progress: h011-ether [stream A]
+- [A] The first public ether operation, Massachusetts General (1846) — done: h011-ether [stream A]
 - [A] Laennec rolls paper into the first stethoscope (1816) — done: ep56-stethoscope (sketch episode)
 - [A] Banting, Best and the discovery of insulin (1921–22)
 - [A] Joseph Lister and carbolic acid (1865–67)

@@ -4279,5 +4279,24 @@ Educational only — not medical advice. If you have symptoms, see a healthcare 
 - Custom thumbnail: `h010-holdpee/h010-holdpee-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
 - Playlist: **Why Does My Body Do That?** (create it if missing; also add to **All Sketch Clinic Shorts**)
 
+### h011-ether — English
+- File: `h011-ether/h011-ether-en.mp4`
+- Video language: English
+- Subtitles file: `h011-ether/h011-ether-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `How a Late Dentist Changed Surgery Forever #Shorts`
+- Description:
+```
+Boston, 16 October 1846: dentist William Morton puts young printer Gilbert Abbott to sleep with ether, and surgeon John Collins Warren removes a tumour from his jaw without a scream. The famous "no humbug" line is probably legend, and Crawford Long had quietly used ether in Georgia four years earlier.
+
+Sources: Massachusetts Historical Society (https://masshist.org/object-of-the-month/october-2016) · Mass Moments (https://massmoments.org/moment-details/boston-dentist-demonstrates-ether.html) · Harvard Gazette (https://news.harvard.edu/gazette/story/2011/10/surgical-anesthesia) · Haridas RP. "Gentlemen! This Is No Humbug". Anesthesiology 2016;124:553-560 · Hektoen International (https://hekint.org/2020/11/23/gentlemen-this-is-no-humbug/) · The Conversation, Crawford Long (https://theconversation.com/the-surprising-and-long-story-of-the-first-use-of-ether-in-surgery-113340) · Wood Library-Museum, Letheon (https://www.woodlibrarymuseum.org/wp-content/uploads/reflections/009_Letheon_Ad_by_Morton_Bause_GS.pdf) · UCL Bloomsbury Project, Robert Liston (https://www.ucl.ac.uk/bloomsbury-project/articles/individuals/liston_robert.htm)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#medicalhistory #anesthesia #etherday #history #shorts
+```
+- Tags: `Ether Day, first anesthesia, history of anesthesia, William Morton, ether dome, Massachusetts General Hospital, Crawford Long, medical history, surgery history, sketch clinic`
+- Custom thumbnail: `h011-ether/h011-ether-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).

@@ -80,6 +80,10 @@ PALETTES = {
     "bedchamber": dict(wall="#2a5a5e", wall_lit="#f4d08a", floor="#4a2a3a", floor_lit="#c89070", sky="#121a3a", moon="#f4f0dc", trim="#163a3e", wood="#5a3020"),
     "crypt": dict(wall="#5a5470", wall_lit="#c8f0e8", floor="#33304a", floor_lit="#a8d0c8", sky="#d8e4f0", moon="#f6ffe8", trim="#2a2640", wood="#5a4a3a"),
     "clinic10": dict(wall="#f08a5a", wall_lit="#fff4d0", floor="#3a6a8a", floor_lit="#a8e0e0", sky="#e8f8ff", moon="#fff7e0", trim="#a84a2a", wood="#8a5a3a"),
+    "etherdome": dict(wall="#8a3a5a", wall_lit="#ffe6a0", floor="#2f5a6a", floor_lit="#e8c088", sky="#cfe8f0", moon="#fff7e0", trim="#4a1a32", wood="#7a4426"),
+    "hall1845": dict(wall="#4a5a7a", wall_lit="#d8e0a8", floor="#3a2e3e", floor_lit="#b8a07a", sky="#c8d8e8", moon="#fff7e0", trim="#2a3450", wood="#5a3a2a"),
+    "georgia": dict(wall="#4f8a52", wall_lit="#fff0a8", floor="#8a4a2e", floor_lit="#f0b870", sky="#bfe8f4", moon="#fff7e0", trim="#2a5a30", wood="#9a5a30"),
+    "patentroom": dict(wall="#e0a23a", wall_lit="#fff4cc", floor="#4a2a5a", floor_lit="#d89a8a", sky="#e8f0ff", moon="#fff7e0", trim="#8a4a1a", wood="#6a3a22"),
     "ward": dict(wall="#5e7f86", wall_lit="#e9dcae", floor="#3e5a63", floor_lit="#d6c38c", sky="#d7e6e0", moon="#fff7e0", trim="#36525a", wood="#8b5a3c"),
 }
 
@@ -187,8 +191,9 @@ def bottle(x, y, seed, label="", glass="#9ec7b4"):
     return out
 
 
-def scalpel(x, y, seed, angle=-0.4, blood=True):
-    c, s = math.cos(angle), math.sin(angle)
+def scalpel(x, y, seed, angle=-0.4, blood=True, length=1.0):
+    """(x, y) = handle end; the blade tip is 300*length along `angle`."""
+    c, s = math.cos(angle) * length, math.sin(angle) * length
     def T(px, py):
         return (x + px * c - py * s, y + px * s + py * c)
     out = blob([T(0, -10), T(160, -12), T(170, 8), T(0, 10)], "#3a2c26", 4, seed)
@@ -1777,4 +1782,160 @@ def wc_door(x, y, w, h, seed, body="#3a6aa8", sign="#fff4d0", busy=True):
     out += blob(rect_pts(x + w * 0.72, y + h * 0.5, w * 0.16, w * 0.08, 1), "#d42a3a" if busy else "#2a9a4a", 3, seed + 8)
     out += blob(ellipse_pts(x + w * 0.2, y + h * 0.52, 12, 12, 8, seed + 9), "#c8ccd6", 3, seed + 10)
     out += glint(x + w * 0.2 - 3, y + h * 0.52 - 3, 7)
+    return out
+
+
+# ---------------------------------------------------------------- h011 props (Ether Day, Boston 1846)
+
+def ether_inhaler(x, y, s, seed, angle=0.0, liquid="#f0c060", glass="#cfeaf0"):
+    """Morton's glass ether inhaler: a round flask with a soaked sponge and amber ether, a brass neck and a wooden
+    mouthpiece pointing right (rotate with angle). (x, y) = centre of the globe."""
+    out = f'<g transform="rotate({math.degrees(angle):.1f} {x:.1f} {y:.1f})">'
+    r = 90 * s
+    out += blob(ellipse_pts(x, y, r, r * 0.95, 18, seed, 0.03), glass, 5, seed, opacity=0.92)
+    out += poly([(x - r * 0.9, y + r * 0.2), (x + r * 0.9, y + r * 0.2), (x + r * 0.6, y + r * 0.75), (x, y + r * 0.92),
+                 (x - r * 0.6, y + r * 0.75)], liquid, seed + 1, opacity=0.9)
+    out += blob(ellipse_pts(x - r * 0.1, y + r * 0.3, r * 0.45, r * 0.25, 10, seed + 2, 0.2), "#f4e6b0", 3, seed + 3)
+    out += dots(x - r * 0.5, y + r * 0.15, x + r * 0.3, y + r * 0.45, 10, seed + 4, 3 * s, "#c89a3a", 0.8)
+    # stopper on top
+    out += blob(rect_pts(x - 18 * s, y - r - 34 * s, 36 * s, 40 * s, 1), "#a8703a", 4, seed + 5)
+    # brass neck + valve + wooden mouthpiece
+    out += blob([(x + r * 0.8, y - 22 * s), (x + r + 110 * s, y - 18 * s), (x + r + 110 * s, y + 18 * s), (x + r * 0.8, y + 22 * s)],
+                "#e8b83a", 4, seed + 6)
+    out += blob(ellipse_pts(x + r + 60 * s, y, 22 * s, 30 * s, 10, seed + 7), "#c8902a", 4, seed + 8)
+    out += blob([(x + r + 105 * s, y - 26 * s), (x + r + 190 * s, y - 34 * s), (x + r + 196 * s, y + 34 * s), (x + r + 105 * s, y + 26 * s)],
+                "#8a4a2a", 4, seed + 9)
+    out += glint(x - r * 0.45, y - r * 0.45, 22 * s)
+    out += glint(x + r + 40 * s, y - 10 * s, 8 * s)
+    return out + "</g>"
+
+
+def fumes(x, y, h, seed, color="#e8f4c8", n=4):
+    """Wavy rising vapour wisps (ether fumes)."""
+    out = ""
+    for i in range(n):
+        x0 = x + (i - (n - 1) / 2) * 34
+        pts = [(x0 + 22 * math.sin(k * 1.3 + i), y - k * h / 6) for k in range(7)]
+        out += ink(pts, 9, seed + i, color, opacity=0.7)
+    return out
+
+
+def tiers(p, seed, y0=760, rows=4, crowd=True, w=SET_W, palette=None):
+    """Steep curved benches of a teaching amphitheatre rising behind the floor, packed with onlookers (simple heads,
+    some in top hats) leaning on the rails. Draw into a set's back layer."""
+    r = rng(seed)
+    out = ""
+    skins = ("#f2b89a", "#d89a74", "#a8705a", "#f4c8a8", "#c88a6a")
+    coats = palette or ("#1d1a22", "#2a3450", "#4a2a3a", "#2f4a3a", "#3a2a22")
+    rh = 150
+    for k in range(rows):
+        yt = y0 - (rows - k) * rh
+        sag = 60 - k * 8
+        # bench wall (front of the row) and rail
+        if crowd:
+            for j in range(11):
+                hx = 60 + j * (w - 120) / 10 + r.uniform(-30, 30) + (40 if k % 2 else 0)
+                if hx > w - 40:
+                    continue
+                hy = yt + sag * (1 - ((hx - w / 2) / (w / 2)) ** 2) + 40
+                out += blob([(hx - 52, hy + 20), (hx + 52, hy + 20), (hx + 60, hy + 140), (hx - 60, hy + 140)], coats[(j + k) % len(coats)], 3, seed + 10 + k * 20 + j)
+                out += blob(ellipse_pts(hx, hy - 10, 34, 40, 10, seed + 300 + k * 20 + j, 0.08), skins[(j * 3 + k) % len(skins)], 3, seed + 600 + k * 20 + j)
+                hat = r.random()
+                if hat < 0.3:
+                    out += blob(rect_pts(hx - 30, hy - 100, 60, 64, 1), "#1d1a22", 3, seed + 900 + k * 20 + j)
+                    out += blob(rect_pts(hx - 46, hy - 44, 92, 14, 1), "#1d1a22", 3, seed + 1200 + k * 20 + j)
+                elif hat < 0.75:
+                    out += blob([(hx - 36, hy - 10), (hx - 30, hy - 48), (hx + 30, hy - 50), (hx + 36, hy - 12), (hx, hy - 30)],
+                                ("#3a2418", "#c8a050", "#1d1a22", "#8a3a1e")[j % 4], 3, seed + 1500 + k * 20 + j)
+                out += dots(hx - 14, hy - 12, hx + 14, hy - 6, 2, seed + 1800 + k * 20 + j, 3.5, INK, 1.0)
+        rail = [(x_, yt + rh * 0.62 + sag * (1 - ((x_ - w / 2) / (w / 2)) ** 2)) for x_ in range(-20, int(w) + 60, 80)]
+        front = rail + [(w + 40, yt + rh + 80), (-20, yt + rh + 80)]
+        out += blob(front, p["wood"], 5, seed + 2000 + k, wobble=0.6)
+        out += ink(rail, 9, seed + 2100 + k, p["trim"], taper=False)
+        out += dash_rows(0, yt + rh * 0.75, w, yt + rh, 2, seed + 2200 + k, 30, 40, 2.0, INK, 0.25)
+    return out
+
+
+def dome_skylight(cx, y, w, seed, glass="#cfe8f0", frame="#3a2a3a"):
+    """Half-round skylight dome seen from inside: glass panes split by ribs, light pouring down."""
+    h = w * 0.42
+    pts = [(cx + w / 2 * math.cos(a), y - h * math.sin(a)) for a in [k * math.pi / 16 for k in range(17)]]
+    out = blob(pts, glass, 6, seed)
+    out += poly([(cx, y - h), (cx + w / 2, y), (cx + w * 0.15, y)], "#ffffff", seed + 1, opacity=0.35)
+    for k in range(1, 8):
+        a = k * math.pi / 8
+        out += ink([(cx, y), (cx + w / 2 * math.cos(a), y - h * math.sin(a))], 8, seed + 2 + k, frame, taper=False)
+    for f in (0.45, 0.75):
+        arc = [(cx + w / 2 * f * math.cos(a), y - h * f * math.sin(a)) for a in [k * math.pi / 16 for k in range(17)]]
+        out += ink(arc, 7, seed + 20 + int(f * 10), frame, taper=False)
+    out += ink([(cx - w / 2 - 20, y), (cx + w / 2 + 20, y)], 14, seed + 30, frame, taper=False)
+    out += glint(cx - w * 0.2, y - h * 0.6, 20)
+    return out
+
+
+def gas_bag(x, y, s, seed, body="#b8885a", dark="#8a5a3a"):
+    """A rubber gas bag with a wooden tap and tube, the kind used for laughing-gas demonstrations. (x, y) = bag centre."""
+    r = 110 * s
+    out = blob(ellipse_pts(x, y, r, r * 0.8, 16, seed, 0.1), body, 5, seed)
+    out += poly([(x + r * 0.1, y - r * 0.8), (x + r, y - r * 0.1), (x + r * 0.6, y + r * 0.7), (x + r * 0.2, y + r * 0.2)], dark, seed + 1, opacity=0.5)
+    out += blob(rect_pts(x - r - 70 * s, y - 16 * s, 80 * s, 32 * s, 1), "#7a4a2a", 4, seed + 2)
+    out += blob(rect_pts(x - r - 50 * s, y - 40 * s, 22 * s, 24 * s, 1), "#e8b83a", 3, seed + 3)
+    out += glint(x - r * 0.4, y - r * 0.4, 18 * s)
+    return out
+
+
+def orange_fruit(x, y, r, seed):
+    """A round orange with a leaf and pores."""
+    out = blob(ellipse_pts(x, y, r, r * 0.95, 14, seed, 0.05), "#f08a1e", 4, seed)
+    out += poly([(x + r * 0.1, y - r), (x + r, y - r * 0.1), (x + r * 0.5, y + r * 0.8), (x + r * 0.2, y + r * 0.2)], "#c8601a", seed + 1, opacity=0.55)
+    out += dots(x - r * 0.6, y - r * 0.5, x + r * 0.5, y + r * 0.6, 14, seed + 2, 2.2, "#a84a12", 0.6)
+    out += blob([(x, y - r * 0.9), (x + r * 0.5, y - r * 1.3), (x + r * 0.7, y - r * 1.05), (x + r * 0.2, y - r * 0.85)], "#3a8a3a", 3, seed + 3)
+    out += glint(x - r * 0.4, y - r * 0.4, r * 0.18)
+    return out
+
+
+def patent_doc(x, y, w, seed, paper="#f4ead2", seal="#c8283a", ribbon="#2b3f8f"):
+    """A big official patent document: heading bars, text lines, a ribbon and a wax seal. (x, y) = top-left."""
+    h = w * 1.3
+    out = blob([(x, y), (x + w, y - 8), (x + w + 10, y + h), (x - 6, y + h + 6)], paper, 6, seed)
+    out += blob(rect_pts(x + w * 0.15, y + w * 0.08, w * 0.7, w * 0.09, 1), INK, 3, seed + 1)
+    out += blob(rect_pts(x + w * 0.25, y + w * 0.22, w * 0.5, w * 0.05, 1), "#8a3a1e", 2, seed + 2)
+    out += dash_rows(x + w * 0.1, y + w * 0.36, x + w * 0.9, y + h * 0.78, 9, seed + 3, 18, 10, 3.0, INK, 0.55)
+    out += ink([(x + w * 0.55, y + h * 0.82), (x + w * 0.6, y + h + 120), ], 22, seed + 4, ribbon, taper=False)
+    out += ink([(x + w * 0.75, y + h * 0.82), (x + w * 0.72, y + h + 130)], 22, seed + 5, ribbon, taper=False)
+    out += blob(ellipse_pts(x + w * 0.66, y + h * 0.84, w * 0.13, w * 0.13, 14, seed + 6, 0.12), seal, 5, seed + 7)
+    out += blob(ellipse_pts(x + w * 0.66, y + h * 0.84, w * 0.07, w * 0.07, 10, seed + 8), "#e85a5a", 2, seed + 9)
+    out += glint(x + w * 0.62, y + h * 0.81, 10)
+    return out
+
+
+def newspaper(x, y, w, seed, angle=-0.06, paper="#ece4cc"):
+    """A folded broadsheet: masthead, a big headline bar, columns of text and one engraving box. (x, y) = top-left."""
+    h = w * 1.25
+    out = f'<g transform="rotate({math.degrees(angle):.1f} {x + w / 2:.1f} {y + h / 2:.1f})">'
+    out += blob([(x, y), (x + w, y + 6), (x + w - 6, y + h), (x + 4, y + h - 4)], paper, 6, seed)
+    out += blob(rect_pts(x + w * 0.08, y + w * 0.05, w * 0.84, w * 0.1, 1), INK, 3, seed + 1)
+    out += ink([(x + w * 0.06, y + w * 0.19), (x + w * 0.94, y + w * 0.19)], 4, seed + 2, INK, taper=False)
+    out += blob(rect_pts(x + w * 0.1, y + w * 0.24, w * 0.8, w * 0.08, 1), "#8a1e1e", 3, seed + 3)
+    out += blob(rect_pts(x + w * 0.1, y + w * 0.4, w * 0.42, w * 0.36, 1), "#c8bea0", 4, seed + 4)
+    out += ink([(x + w * 0.16, y + w * 0.7), (x + w * 0.3, y + w * 0.5), (x + w * 0.46, y + w * 0.7)], 4, seed + 5, INK, opacity=0.7)
+    out += blob(ellipse_pts(x + w * 0.3, y + w * 0.5, w * 0.05, w * 0.06, 8, seed + 6), "#f2b89a", 3, seed + 7)
+    for col in range(3):
+        cx0 = x + w * (0.1 + col * 0.28) if col else x + w * 0.1
+        top = y + w * (0.82 if col == 0 else 0.4)
+        if col == 0:
+            out += dash_rows(cx0, top, cx0 + w * 0.42, y + h * 0.95, 4, seed + 10, 12, 6, 2.6, INK, 0.5)
+        else:
+            out += dash_rows(x + w * (0.58 + (col - 1) * 0.18), top, x + w * (0.72 + (col - 1) * 0.18), y + h * 0.95, 14, seed + 10 + col, 12, 6, 2.6, INK, 0.5)
+    return out + "</g>"
+
+
+def lap_sheet(x, y, w, seed, sheet="#efe6d2", shade="#c8bca0"):
+    """A sheet thrown over a seated patient's lap, falling to the floor: covers the legs of an actor standing in front
+    of a chair so he reads as seated. (x, y) = left end of the top edge."""
+    out = blob([(x, y + 20), (x + w * 0.5, y), (x + w, y + 18), (x + w + 40, y + 520), (x + w * 0.5, y + 540), (x - 40, y + 520)], sheet, 6, seed)
+    for k in range(6):
+        fx = x + w * (0.08 + k * 0.17)
+        out += ink([(fx, y + 50), (fx + 14, y + 260), (fx - 10, y + 510)], 3, seed + 1 + k, INK, opacity=0.3)
+    out += poly([(x + w * 0.6, y + 10), (x + w, y + 18), (x + w + 40, y + 520), (x + w * 0.72, y + 530)], shade, seed + 9, opacity=0.6)
     return out
