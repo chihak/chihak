@@ -483,9 +483,42 @@ class Stage:
         a = int(255 * alpha)
         d.text((x, y), text, font=f, fill=(*YELLOW, a), stroke_width=10, stroke_fill=(*DARK, a))
 
+    def gen_image(self, key):
+        if key not in self.sprites:
+            path = os.path.join(HERE, "..", "out", self.ep["id"], "gen", f"{key}.png")
+            self.sprites[key] = Image.open(path).convert("RGBA")
+        return self.sprites[key]
+
+    def image_layer(self, canvas, shot, u, t):
+        """Generated still as a full-frame layer with a camera move. cam c0/c1 are normalised (0..1) image centres."""
+        img = self.gen_image(shot["img"])
+        iw, ih = img.size
+        cam = shot.get("cam", {})
+        z0, z1 = cam.get("z", (1.0, 1.12))
+        c0 = cam.get("c0", (0.5, 0.5))
+        c1 = cam.get("c1", c0)
+        e = ease(u)
+        z = z0 + (z1 - z0) * e
+        cx = c0[0] + (c1[0] - c0[0]) * e + 0.002 * math.sin(t * 1.7)   # slight handheld drift
+        cy = c0[1] + (c1[1] - c0[1]) * e + 0.002 * math.cos(t * 1.3)
+        sh = shot.get("shake", 0)
+        if sh:
+            cx += sh * 0.001 * math.sin(t * 53)
+            cy += sh * 0.001 * math.cos(t * 47)
+        s0 = max(W / iw, H / ih) * max(z, 1.0)
+        hw, hh = W / 2 / s0 / iw, H / 2 / s0 / ih
+        cx = min(max(cx, hw), 1 - hw)
+        cy = min(max(cy, hh), 1 - hh)
+        a = 1 / s0
+        M = (a, 0, cx * iw - W / 2 * a, 0, a, cy * ih - H / 2 * a)
+        canvas.alpha_composite(img.transform((W, H), Image.AFFINE, M, Image.BICUBIC))
+
     def render_frame(self, shot, t, frame_idx, caps, prev_next=None):
         canvas = Image.new("RGBA", (W, H), (0, 0, 0, 255))
         u = (t - shot["t0"]) / max(1e-3, shot["t1"] - shot["t0"])
+        if "img" in shot:
+            self.image_layer(canvas, shot, u, t)
+            return self._post(canvas, shot, t, frame_idx, caps, shot["img"])
         z, cx, cy = self.camera(shot, u)
         L = self.set_layers(shot["set"])
         if "back" in L:
@@ -503,9 +536,12 @@ class Stage:
             self._place(canvas, pl, self.layer_matrix(z, cx, cy, 1.0, SET_SCALE))
         if "front" in L:
             self._place(canvas, L["front"], self.layer_matrix(z, cx, cy, 1.15, SET_SCALE))
+        return self._post(canvas, shot, t, frame_idx, caps, shot["set"])
+
+    def _post(self, canvas, shot, t, frame_idx, caps, seed_key):
         if shot.get("focus_blur"):
             canvas = canvas.filter(ImageFilter.GaussianBlur(shot["focus_blur"]))
-        self.life(canvas, shot.get("life", self.ep.get("life_default")), t, hash(shot["set"]) % 1000)
+        self.life(canvas, shot.get("life", self.ep.get("life_default")), t, hash(seed_key) % 1000)
         im = self.finish(canvas, t, frame_idx)
         # whip blur near cuts
         k = shot.get("_whip", 0)
@@ -558,6 +594,9 @@ def render_shot(args):
 def render_cover(ep, stage, out_png):
     th = ep["thumbnail"]
     shot = dict(th, t0=0, t1=1, line=0)
+    if "img_prompt" in th:
+        shot["img"] = "thumb"
+        shot["cam"] = th.get("cam", {"z": (1.0, 1.0), "c0": (0.5, 0.5)})
     shot.setdefault("cam", {"z": (th.get("z", 1.4), th.get("z", 1.4)), "c0": th.get("c", (750, 1300))})
     im = stage.render_frame(shot, th.get("t", 0.6), 0, [])
     d = ImageDraw.Draw(im)
@@ -584,6 +623,10 @@ def main():
     jobs, durs = tts(ep, outdir)
     starts, total, shots, caps = build_timeline(ep, durs, jobs)
     print(f"{ep['id']}: {len(ep['lines'])} lines, {len(shots)} shots, {total:.1f}s", flush=True)
+    if ep.get("engine") == "gen":
+        import genimg
+        usage = genimg.build_assets(ep, os.path.join(outdir, "gen"))
+        print("generated images:", usage or "all cached", flush=True)
     stage = Stage(ep)
     render_cover(ep, stage, os.path.join(outdir, f"{ep['id']}-en-cover.png"))
     # contact sheet: one still per shot

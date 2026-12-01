@@ -48,3 +48,14 @@ Use `h001-semmelweis.py` as the template. It defines `EPISODE` with:
 A `<id>.meta.json` next to it holds `langs` (["en"]), `series` (playlist), `thumbnail` and the `en` title, description and tags.
 
 For true stories, every fact must be checked. Put the sources in the module docstring and in a "Sources:" line of the description, and avoid myths.
+
+## Engine "gen": Gemini images + ElevenLabs (default since 2026-12-01)
+Set `engine="gen"` in the episode. Template: `episodes/h001g-semmelweis.py`.
+- `cast_sheets`: {id: description}, a character sheet per lead, generated with the Pro image model. Max 3 per episode.
+- `images`: {key: dict(prompt=..., cast=[ids])}, about 9–10 shot stills generated with the Flash image model. Each shot gets its character sheets as references, so faces stay the same from shot to shot. Reuse each still for 2–3 shots with different camera moves.
+- `shots`: dict(line, frac, img=key, cam=dict(z=(z0,z1), c0=(x,y), c1=(x,y)) with normalised centres, life, shake).
+- `thumbnail`: dict(word, color, word_y, cast, img_prompt) generated with Pro. The prompt keeps the top fifth plain so the word fits.
+- The budget the user chose ("savings plan"): at most 4 Pro + 10 Flash images per episode (≈ US$0.75–1). Images are cached in `out/<id>/gen/`.
+- Keys are injected by the cloud environment's network proxy: `x-goog-api-key` for generativelanguage.googleapis.com and `xi-api-key` for api.elevenlabs.io. Never put keys in code.
+- Narration uses ElevenLabs "George" (`EL_VOICE`) with word-level caption timing. It falls back to Kokoro if the API fails.
+- Never ask for real living people's likeness; historical figures are drawn as caricatures. Avoid text in images (models may add signs; reroll a still if it shows misleading text).
