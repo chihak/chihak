@@ -81,7 +81,73 @@ def spring(t, k=0.25):
 
 # ---------------------------------------------------------------- audio
 
+EL_VOICE = "JBFqnCBsd6RMkjVDRZzb"   # ElevenLabs "George" — warm British storyteller (default narrator)
+EL_MODEL = "eleven_multilingual_v2"
+
+
+def tts_elevenlabs(ep, outdir):
+    """ElevenLabs TTS with per-character timestamps (key is injected by the environment's network proxy).
+    Returns jobs (with word timings) and durations, or None if the API is unavailable."""
+    import base64
+    import urllib.request
+    voice = ep.get("el_voice", EL_VOICE)
+    vs = dict(stability=0.45, similarity_boost=0.8, style=0.35, use_speaker_boost=True, speed=ep.get("el_speed", 1.15))
+    tdir = os.path.join(outdir, "tts")
+    os.makedirs(tdir, exist_ok=True)
+    jobs, durs = [], []
+    prev = None
+    for i, line in enumerate(ep["lines"]):
+        key = hashlib.md5(json.dumps([voice, EL_MODEL, vs, line, prev]).encode()).hexdigest()[:12]
+        base = os.path.join(tdir, f"el-{i:02d}-{key}")
+        if not os.path.exists(base + ".json"):
+            body = dict(text=line, model_id=EL_MODEL, voice_settings=vs)
+            if prev:
+                body["previous_text"] = prev
+            nxt = ep["lines"][i + 1] if i + 1 < len(ep["lines"]) else None
+            if nxt:
+                body["next_text"] = nxt
+            req = urllib.request.Request(
+                f"https://api.elevenlabs.io/v1/text-to-speech/{voice}/with-timestamps?output_format=mp3_44100_128",
+                data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "xi-api-key": "proxy-injected"})
+            try:
+                with urllib.request.urlopen(req, timeout=120) as r:
+                    d = json.loads(r.read())
+            except Exception as e:  # noqa: BLE001
+                print("ElevenLabs unavailable, falling back to Kokoro:", e, flush=True)
+                return None
+            open(base + ".mp3", "wb").write(base64.b64decode(d["audio_base64"]))
+            json.dump(d.get("alignment") or d.get("normalized_alignment"), open(base + ".json", "w"))
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", base + ".mp3", "-ar", "24000", "-ac", "1", base + ".wav"], check=True)
+        al = json.load(open(base + ".json"))
+        # words from character alignment
+        words, cur, ws, we = [], "", None, None
+        for ch, a, b in zip(al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]):
+            if ch.isspace():
+                if cur:
+                    words.append((cur, ws, we))
+                cur, ws = "", None
+                continue
+            if ws is None:
+                ws = a
+            cur += ch
+            we = b
+        if cur:
+            words.append((cur, ws, we))
+        import soundfile as sf
+        dur = sf.info(base + ".wav").duration
+        if words:
+            dur = min(dur, words[-1][2] + 0.06)   # trim trailing silence
+        jobs.append(dict(text=line, out=base + ".wav", words=words))
+        durs.append(dur)
+        prev = line
+    return jobs, durs
+
+
 def tts(ep, outdir):
+    if ep.get("tts", "elevenlabs") == "elevenlabs" and os.environ.get("CEL_TTS", "") != "kokoro":
+        r = tts_elevenlabs(ep, outdir)
+        if r:
+            return r
     jobs = []
     for i, line in enumerate(ep["lines"]):
         jobs.append(dict(lang="en", text=line, voice=ep.get("voice", "af_heart"), speed=ep.get("speed", 1.12),
@@ -152,7 +218,7 @@ def chunk_words(wt):
     return [(" ".join(x[0] for x in c), c[0][1], c[-1][2]) for c in chunks]
 
 
-def build_timeline(ep, durs):
+def build_timeline(ep, durs, jobs=None):
     starts, t = [], 0.25
     for d in durs:
         starts.append(t)
@@ -177,7 +243,8 @@ def build_timeline(ep, durs):
             a = b
     caps = []
     for li, (line, st, d) in enumerate(zip(ep["lines"], starts, durs)):
-        caps += chunk_words(words_timing(line, st, d))
+        wt = (jobs[li].get("words") if jobs else None)
+        caps += chunk_words([(w, st + a, st + b) for w, a, b in wt] if wt else words_timing(line, st, d))
     return starts, total, timed, caps
 
 
@@ -515,7 +582,7 @@ def main():
     outdir = os.path.join(root, "out", ep["id"])
     os.makedirs(outdir, exist_ok=True)
     jobs, durs = tts(ep, outdir)
-    starts, total, shots, caps = build_timeline(ep, durs)
+    starts, total, shots, caps = build_timeline(ep, durs, jobs)
     print(f"{ep['id']}: {len(ep['lines'])} lines, {len(shots)} shots, {total:.1f}s", flush=True)
     stage = Stage(ep)
     render_cover(ep, stage, os.path.join(outdir, f"{ep['id']}-en-cover.png"))
