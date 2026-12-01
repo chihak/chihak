@@ -7,7 +7,7 @@ Streams (rotate; never the same stream twice in a row):
 - [B] Medical curiosities (with curiosity note) — series "Why Does My Body Do That?"
 - [C] Astonishing medical episodes (documented cases, respectful) — series "Strange Medical Cases"
 
-Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C], h004-tickle [B], h005-marshall [A], h006-hiccups [C], h007-gum [B], h008-snow [A], h009-rogozov [C], h010-holdpee [B], h011-ether [A], h012-stmartin [C], h013-knuckles [B], h014-lister [A], h015-dancing [C]
+Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C], h004-tickle [B], h005-marshall [A], h006-hiccups [C], h007-gum [B], h008-snow [A], h009-rogozov [C], h010-holdpee [B], h011-ether [A], h012-stmartin [C], h013-knuckles [B], h014-lister [A], h015-dancing [C], h016-greyhair [B]
 
 ## [A] Medical history
 - [A] Ignaz Semmelweis and hand-washing — done: h001-semmelweis [stream A]
@@ -58,7 +58,7 @@ Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C
 - [B] What happens when you get brain freeze? — curiosity: medium (covered as sketch ep; new angle only)
 - [B] Why do we yawn? — curiosity: high
 - [B] What happens to your body in space? (astronaut bones/height) — curiosity: high
-- [B] Why does your hair turn grey? — curiosity: high (Marie Antoinette legend + 2020 stress study) — in progress: h016-greyhair [stream B]
+- [B] Why does your hair turn grey? — curiosity: high (Marie Antoinette legend + 2020 stress study) — done: h016-greyhair [stream B]
 - [B] What happens if you hold your breath too long? — curiosity: high
 
 ## [C] Astonishing medical episodes

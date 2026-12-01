@@ -4595,5 +4595,25 @@ Educational only — not medical advice. If you have symptoms, see a healthcare 
 - Custom thumbnail: `h015-dancing/h015-dancing-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
 - Playlist: **Strange Medical Cases** (create it if missing; also add to **All Sketch Clinic Shorts**)
 
+### h016-greyhair — English
+- File: `h016-greyhair/h016-greyhair-en.mp4`
+- Video language: English
+- Subtitles file: `h016-greyhair/h016-greyhair-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `Can Stress Turn Your Hair White Overnight? #Shorts`
+- Description:
+```
+Legend says Marie Antoinette's hair turned white from fear after the failed escape to Varennes in 1791 (her biographer thinks it was already greying). A hair can't change colour once it has grown: pigment is added at the root, by cells refilled from stem cells that run out with age.
+In mice, stress nerves permanently used up those stem cells (Harvard, 2020); in people, some grey hairs regained colour when stress eased (Columbia, 2021). "Overnight whitening" is most likely sudden hair loss that takes the dark hairs first. Very early greying or patchy hair loss is worth a doctor's check.
+
+Sources: Zhang B et al., Nature 2020;577:676-681 (doi:10.1038/s41586-020-1935-3) · Rosenberg AM et al., eLife 2021;10:e67437 (doi:10.7554/eLife.67437) · Nahm M, Navarini AA, Kelly EW, Int J Trichology 2013 (PMC3877474) · Navarini AA et al., Arch Dermatol 2009;145:656 · Harvard Health (https://www.health.harvard.edu/blog/can-stress-really-make-hair-or-fur-turn-gray-2020030619062) · Campan, Memoirs of the Court of Marie Antoinette (Project Gutenberg) · A. Fraser, Marie Antoinette: The Journey (2001)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#greyhair #stress #MarieAntoinette #bodyfacts #shorts
+```
+- Tags: `grey hair, gray hair, can stress turn your hair grey, why does hair turn grey, Marie Antoinette syndrome, hair turned white overnight, canities subita, premature greying, why does my body do that, sketch clinic`
+- Custom thumbnail: `h016-greyhair/h016-greyhair-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Why Does My Body Do That?** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).
