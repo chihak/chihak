@@ -4160,6 +4160,78 @@ Si tes yeux piquent, rince-les à l'eau propre et fraîche, sans frotter. Si la 
 ```
 - Tags: `玉ねぎ 涙 理由, 玉ねぎ 目が痛い, 玉ねぎ 切る 涙, 催涙成分, 涙, 目, 料理の科学, 体の雑学, 雑学, sketch clinic`
 
+### ep63-pee-color — English
+- File: `ep63-pee-color/ep63-pee-color-en.mp4`
+- Video language: English
+- Subtitles file: `ep63-pee-color/ep63-pee-color-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `Why Is Your Pee Yellow? (It's Old Blood Cells) #Shorts`
+- Description:
+```
+Your pee is yellow because of old red blood cells.
+Red blood cells wear out after about 120 days, and your body breaks down millions of them every second. Their red pigment (haem) is turned into a yellow one, bilirubin, which the liver sends into your gut in bile. Gut bacteria convert it into urobilinogen; scientists only identified the bacterial enzyme that does this (bilirubin reductase) in 2024. Some is absorbed back into your blood, filtered out by your kidneys, and becomes urobilin: the yellow in pee.
+The weird part: the shade is a message about your water. Pale straw usually means you're well hydrated; dark yellow, strong-smelling pee is a sign to drink more.
+Beets or blackberries can turn pee pink or red, and some B vitamins (riboflavin) make it bright neon yellow. Usually harmless.
+See a doctor if you have red, pink or brown pee you can't explain by food (it could be blood), or dark pee with yellow skin or eyes or pale poo. Get urgent help if you also have severe pain, fever or can't pee.
+Educational only - not medical advice. If you have symptoms, see a healthcare professional.
+
+#pee #urine #bodyfacts #howthebodyworks #Shorts
+```
+- Tags: `why is pee yellow, urine color, pee color, urobilin, bilirubin, dehydration, red blood cells, how the body works, body facts, sketch clinic`
+
+### ep63-pee-color — Spanish  *(Phase 2 — only if the user asks)*
+- File: `ep63-pee-color/ep63-pee-color-es.mp4`
+- Video language: Spanish
+- Subtitles file: `ep63-pee-color/ep63-pee-color-es.srt` (Subtitles → Add language: Spanish → Upload file → With timing)
+- Title: `¿Por qué el pis es amarillo? (Son glóbulos rojos viejos) #Shorts`
+- Description:
+```
+Tu pis es amarillo por culpa de glóbulos rojos viejos.
+Los glóbulos rojos se gastan a los 120 días y tu cuerpo descompone millones cada segundo. Su pigmento rojo (hemo) se convierte en uno amarillo, la bilirrubina, que el hígado envía al intestino con la bilis. Las bacterias intestinales la transforman en urobilinógeno; la enzima bacteriana responsable (bilirrubina reductasa) no se identificó hasta 2024. Una parte vuelve a la sangre, los riñones la filtran y se vuelve urobilina: el amarillo del pis.
+Lo curioso: el tono te habla de tu hidratación. Amarillo pálido suele significar que estás bien hidratado; amarillo oscuro y olor fuerte, que debes beber más.
+La remolacha o las moras pueden volverlo rosa o rojo, y algunas vitaminas B (riboflavina), amarillo neón. Suele ser inofensivo.
+Ve al médico si tienes pis rojo, rosa o marrón sin explicación por la comida (podría ser sangre), o pis oscuro con piel u ojos amarillos o heces pálidas. Busca ayuda urgente si además hay dolor fuerte, fiebre o no puedes orinar.
+Solo con fines educativos: no es consejo médico. Si tienes síntomas, consulta a un profesional de la salud.
+
+#orina #pis #cuerpohumano #ciencia #Shorts
+```
+- Tags: `por qué la orina es amarilla, color de la orina, pis amarillo, urobilina, bilirrubina, deshidratación, glóbulos rojos, cuerpo humano, datos curiosos, sketch clinic`
+
+### ep63-pee-color — French  *(Phase 2 — only if the user asks)*
+- File: `ep63-pee-color/ep63-pee-color-fr.mp4`
+- Video language: French
+- Subtitles file: `ep63-pee-color/ep63-pee-color-fr.srt` (Subtitles → Add language: French → Upload file → With timing)
+- Title: `Pourquoi le pipi est jaune ? (Ce sont de vieux globules rouges) #Shorts`
+- Description:
+```
+Ton pipi est jaune à cause de vieux globules rouges.
+Les globules rouges s'usent au bout d'environ 120 jours, et ton corps en détruit des millions chaque seconde. Leur pigment rouge (l'hème) devient un pigment jaune, la bilirubine, que le foie envoie dans l'intestin avec la bile. Les bactéries intestinales la transforment en urobilinogène ; l'enzyme bactérienne responsable (la bilirubine réductase) n'a été identifiée qu'en 2024. Une partie repasse dans le sang, les reins la filtrent et elle devient urobiline : le jaune du pipi.
+Le plus étrange : la teinte parle de ton hydratation. Jaune paille, tu es en général bien hydraté ; jaune foncé à l'odeur forte, il faut boire plus.
+La betterave ou les mûres peuvent le rendre rose ou rouge, et certaines vitamines B (riboflavine) jaune fluo. Souvent sans danger.
+Consulte si ton pipi est rouge, rose ou brun sans explication alimentaire (ce peut être du sang), ou foncé avec une peau ou des yeux jaunes ou des selles pâles. Demande une aide urgente en cas de forte douleur, de fièvre ou si tu ne peux pas uriner.
+À but éducatif uniquement, ce n'est pas un avis médical. En cas de symptômes, consulte un professionnel de santé.
+
+#urine #pipi #corpshumain #science #Shorts
+```
+- Tags: `pourquoi l'urine est jaune, couleur de l'urine, pipi jaune, urobiline, bilirubine, déshydratation, globules rouges, corps humain, le saviez-vous, sketch clinic`
+
+### ep63-pee-color — Japanese  *(Phase 2 — only if the user asks)*
+- File: `ep63-pee-color/ep63-pee-color-ja.mp4`
+- Video language: Japanese
+- Subtitles file: `ep63-pee-color/ep63-pee-color-ja.srt` (Subtitles → Add language: Japanese → Upload file → With timing)
+- Title: `おしっこが黄色い本当の理由（正体は古い赤血球）#Shorts`
+- Description:
+```
+おしっこが黄色いのは、古い赤血球のせいなんです。
+赤血球の寿命は約120日。体は毎秒何百万個もの赤血球を分解しています。その赤い色素（ヘム）は黄色いビリルビンに変えられ、肝臓から胆汁と一緒に腸へ送られます。腸内細菌がこれをウロビリノーゲンに変えます。その細菌の酵素（ビリルビン還元酵素）が特定されたのは2024年のことです。一部は血液に戻り、腎臓でこし出されてウロビリンに。これがおしっこの黄色です。
+面白いのは、色の濃さが水分のサインだということ。薄い黄色ならたいてい水分は十分、濃い黄色でにおいが強いなら水分補給を。
+ビーツやブラックベリーでピンクや赤に、ビタミンB2（リボフラビン）で蛍光の黄色になることもあり、たいてい心配いりません。
+食べ物で説明できない赤・ピンク・茶色のおしっこ（血尿の可能性）や、濃い尿に加えて肌や白目が黄色い・便が白っぽい時は受診を。強い痛み、発熱、尿が出ない時はすぐに医療機関へ。
+教育目的の情報であり、医療アドバイスではありません。症状がある場合は医療機関を受診してください。
+
+#おしっこ #尿の色 #体の雑学 #健康 #Shorts
+```
+- Tags: `おしっこ 黄色 理由, 尿の色, おしっこの色, ウロビリン, ビリルビン, 脱水, 赤血球, 体の雑学, 雑学, sketch clinic`
+
 ### h001-semmelweis — English
 - File: `h001-semmelweis/h001-semmelweis-en.mp4`
 - Video language: English

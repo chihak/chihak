@@ -34,7 +34,7 @@ Covered by ep01-ep20: stroke, heart attack, leg cramps, knuckle cracking, hiccup
 - todo: Low blood sugar signs (hypoglycaemia) and what to do
 - todo: Why do we get goosebumps from music (frisson)?
 - todo: Swimmer's ear
-- in progress: ep63-pee-color - Why is your pee dark / what urine colour says
+- done: ep63-pee-color - Why is your pee dark / what urine colour says
 - todo: Insect in the ear
 - todo: Why do we get sleepy after lunch?
 - done: ep38-eye-floaters - What are the things floating in your eyes? (floaters; red flags for retinal tear)
