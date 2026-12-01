@@ -58,7 +58,7 @@ Episode log (newest last): h001-semmelweis [A], h002-forssmann [A], h003-gage [C
 - [B] What happens when you get brain freeze? — curiosity: medium (covered as sketch ep; new angle only)
 - [B] Why do we yawn? — curiosity: high
 - [B] What happens to your body in space? (astronaut bones/height) — curiosity: high
-- [B] Why does your hair turn grey? — curiosity: high
+- [B] Why does your hair turn grey? — curiosity: high (Marie Antoinette legend + 2020 stress study) — in progress: h016-greyhair [stream B]
 - [B] What happens if you hold your breath too long? — curiosity: high
 
 ## [C] Astonishing medical episodes
