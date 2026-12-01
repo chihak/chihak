@@ -5,7 +5,7 @@ move). Each set returns layers {"back":svg, "mid":svg, "front":svg} for parallax
 Light is always two flat tones split by hard diagonal edges.
 """
 import math
-from kit import INK, INK_RED, blob, ink, ellipse_pts, rect_pts, poly, ticks, dots, dash_rows, cracks, glint, rng
+from kit import INK, INK_RED, blob, ink, ellipse_pts, rect_pts, poly, ticks, dots, dash_rows, cracks, glint, rng, plaid
 
 SET_W, SET_H = 1500, 2400
 
@@ -98,6 +98,14 @@ PALETTES = {
     "igstage": dict(wall="#8a1a2a", wall_lit="#ffd86a", floor="#2a1a3a", floor_lit="#e8a060", sky="#1a1030", moon="#fff1cf", trim="#4a0a16", wood="#5a2a1a"),
     "mriroom": dict(wall="#3a8ab0", wall_lit="#e8fff4", floor="#4a3a7a", floor_lit="#b8b0e8", sky="#d8f4ff", moon="#fff7e0", trim="#1f4a66", wood="#6a6a7a"),
     "studyhall": dict(wall="#5a7a2a", wall_lit="#fff2a8", floor="#5a2a4a", floor_lit="#e0a090", sky="#e8f4d8", moon="#fff7e0", trim="#2e4414", wood="#7a4a2a"),
+    # h014 (Lister and carbolic acid, Glasgow 1865)
+    "glasgow1865": dict(wall="#9a5e48", wall_lit="#f6c890", floor="#4a4a5e", floor_lit="#c8b090", sky="#e0d0a8", moon="#fff7e0", trim="#5a3436", wood="#7a4a2a"),
+    "oldtheatre": dict(wall="#5e4a38", wall_lit="#e8cc8a", floor="#3a2a2a", floor_lit="#a88a6a", sky="#d8c8a0", moon="#fff7e0", trim="#2a1e18", wood="#5a3a24"),
+    "listerstudy": dict(wall="#2a3e70", wall_lit="#ffc878", floor="#4e2a3a", floor_lit="#d89a6a", sky="#141a3a", moon="#fff1cf", trim="#18203e", wood="#6a3a22"),
+    "carlisle": dict(wall="#6a8a4a", wall_lit="#f8e090", floor="#7a6a3a", floor_lit="#e0c870", sky="#a8d0e8", moon="#fff7e0", trim="#3a5a3a", wood="#6a4a2a"),
+    "listerward": dict(wall="#4a7aa0", wall_lit="#fff0c0", floor="#6a3a4a", floor_lit="#e8a888", sky="#e0f0ff", moon="#fff7e0", trim="#2a4a6a", wood="#8a5a3a"),
+    "sprayroom": dict(wall="#c8786a", wall_lit="#fff0d8", floor="#2a5a6a", floor_lit="#a8d8d0", sky="#e8f4f0", moon="#fff7e0", trim="#7a3a32", wood="#6a3a2a"),
+    "lancetclub": dict(wall="#3a3a6a", wall_lit="#e8d088", floor="#5a3a2a", floor_lit="#d0a070", sky="#d8d8e8", moon="#fff7e0", trim="#1e1e40", wood="#6a3a20"),
     "ward": dict(wall="#5e7f86", wall_lit="#e9dcae", floor="#3e5a63", floor_lit="#d6c38c", sky="#d7e6e0", moon="#fff7e0", trim="#36525a", wood="#8b5a3c"),
 }
 
@@ -2357,4 +2365,223 @@ def curtains(p, seed, color="#a8182a", dark="#6a0a16", gold="#e8b83a"):
     pel = [(0, 0), (SET_W, 0), (SET_W, 220)] + [(SET_W - k * 125, 220 + (70 if k % 2 else 10)) for k in range(1, 13)] + [(0, 220)]
     out += blob(pel, dark, 6, seed + 40)
     out += ink([(0, 200), (SET_W, 200)], 12, seed + 41, gold, taper=False)
+    return out
+
+
+# ---------------------------------------------------------------- props added for h014 (Lister, carbolic acid, 1865)
+
+def bow_saw(x, y, seed, angle=0.0, s=1.0, wood="#6a3a1e", metal="#c8ccd6"):
+    """A Victorian amputation saw: wooden pistol grip at (x, y), straight toothed blade along `angle`."""
+    c, sn = math.cos(angle) * s, math.sin(angle) * s
+
+    def T(px, py):
+        return (x + px * c - py * sn, y + px * sn + py * c)
+    out = blob([T(-20, -50), T(70, -40), T(90, 60), T(40, 110), T(-10, 100), T(10, 30)], wood, 5, seed)
+    out += blob(ellipse_pts(*T(40, 30), 18 * s, 22 * s, 10, seed + 1), "#2a1810", 0, seed + 2, line=False)
+    out += blob([T(80, -46), T(420, -34), T(420, 10), T(80, 14)], metal, 5, seed + 3)
+    teeth = [T(80 + k * 17, 14 + (12 if k % 2 else 0)) for k in range(21)]
+    out += ink(teeth, 3, seed + 4, INK, taper=False)
+    out += ink([T(90, -36), T(410, -26)], 3, seed + 5, "#ffffff", opacity=0.6)
+    out += glint(*T(300, -16), 14 * s)
+    return out
+
+
+def carbolic_bottle(x, y, seed, s=1.0, glass="#8a4a1e", liquid="#e8b040", tip=0.0, drops=False):
+    """A squat brown chemist's bottle with a ribbed shoulder and a skull-free plain label; tip tilts it (radians)."""
+    def R(px, py):
+        c, sn = math.cos(tip), math.sin(tip)
+        return (x + (px * c - py * sn) * s, y + (px * sn + py * c) * s)
+    out = blob([R(-70, 0), R(70, 0), R(74, -150), R(40, -190), R(-40, -190), R(-74, -150)], glass, 5, seed)
+    out += blob([R(-60, -10), R(60, -10), R(64, -90), R(-64, -90)], liquid, 0, seed + 1, line=False, opacity=0.55)
+    out += blob([R(-22, -190), R(22, -190), R(22, -240), R(-22, -240)], glass, 4, seed + 2)
+    out += blob([R(-28, -236), R(28, -236), R(26, -268), R(-26, -268)], "#d8c0a0", 4, seed + 3)
+    out += blob([R(-52, -40), R(52, -40), R(52, -120), R(-52, -120)], "#f4ead2", 4, seed + 4)
+    for k in range(3):
+        out += ink([R(-36, -66 - k * 20), R(36, -66 - k * 20)], 3, seed + 5 + k, INK_RED if k == 0 else INK, opacity=0.75)
+    out += glint(*R(-46, -160), 14 * s)
+    if drops:
+        mx, my = R(0, -270)
+        for k in range(3):
+            out += blob(ellipse_pts(mx - 20 - k * 26, my + 50 + k * 60, 10, 15, 8, seed + 20 + k), liquid, 2.5, seed + 30 + k)
+    return out
+
+
+def big_bed(x, y, w, seed, blanket="#c8463a", sheet="#f4ecd8", frame="#2a2a34", part="front"):
+    """A big side-view hospital cot to sit an actor in. part='back': iron head rail (behind the actor);
+    part='front': pillow-less blanket roll + mattress + foot rail that hides the actor's legs. (x, y) = mattress left top."""
+    if part == "back":
+        out = ink([(x + 20, y + 330), (x + 20, y - 420)], 16, seed, frame, taper=False)
+        out += ink([(x + 20, y - 420), (x + 120, y - 470), (x + 230, y - 420)], 14, seed + 1, frame, taper=False)
+        out += ink([(x + 230, y - 420), (x + 230, y + 20)], 14, seed + 2, frame, taper=False)
+        for k in range(3):
+            out += ink([(x + 70 + k * 55, y - 440), (x + 70 + k * 55, y + 10)], 7, seed + 3 + k, frame, taper=False)
+        out += blob(ellipse_pts(x + 210, y - 60, 140, 70, 12, seed + 6, 0.05, -0.15), "#fffaf0", 5, seed + 7)
+        return out
+    out = blob([(x - 30, y + 100), (x + w + 30, y + 110), (x + w + 20, y + 640), (x - 20, y + 640)], "#d8ccb0", 5, seed + 9)
+    out += dash_rows(x, y + 200, x + w, y + 620, 5, seed + 18, 40, 30, 2.2, INK, 0.3)
+    out += blob([(x, y), (x + w, y + 10), (x + w, y + 180), (x, y + 170)], "#d8ccb0", 5, seed + 10)
+    out += blob([(x - 20, y - 60), (x + w * 0.45, y - 120), (x + w + 20, y - 40), (x + w + 30, y + 120), (x - 30, y + 110)],
+                blanket, 6, seed + 11, wobble=1.0)
+    out += blob([(x - 20, y - 60), (x + w * 0.45, y - 120), (x + w * 0.5, y - 84), (x, y - 26)], sheet, 4, seed + 12)
+    out += dash_rows(x + 30, y - 40, x + w, y + 90, 4, seed + 13, 30, 24, 2.4, INK, 0.35)
+    out += plaid(x + 20, y - 20, x + w, y + 100, seed + 14, step=60, color="#f4ead2", opacity=0.3, w=4)
+    out += ink([(x + w + 40, y + 380), (x + w + 40, y - 220)], 16, seed + 15, frame, taper=False)
+    out += ink([(x + w + 40, y - 220), (x + w - 60, y - 250), (x + w - 160, y - 200)], 12, seed + 16, frame, taper=False)
+    out += ink([(x - 10, y + 160), (x - 10, y + 380)], 14, seed + 17, frame, taper=False)
+    out += glint(x + w + 34, y - 160, 12)
+    return out
+
+
+def leg_dressing(x, y, w, seed, skin="#f2c0a0", skin_dark="#c48a72", splint="#b8844a", lint="#e0b050", foil=True,
+                 healed=False):
+    """Insert: a child's lower leg lying on a pillow, splinted, with Lister's dressing: lint soaked in carbolic acid
+    (amber) and a sheet of tin foil over it. No wound is shown. healed=True: clean leg, no dressing. (x, y) = knee."""
+    out = blob(ellipse_pts(x + w * 0.45, y + w * 0.14, w * 0.62, w * 0.12, 14, seed, 0.05), "#fffaf0", 5, seed + 1)
+    if not healed:
+        out += blob(rect_pts(x - w * 0.05, y + w * 0.02, w * 0.95, w * 0.06, 1), splint, 4, seed + 2)
+    leg = [(x, y - w * 0.07), (x + w * 0.4, y - w * 0.06), (x + w * 0.72, y - w * 0.04), (x + w * 0.76, y + w * 0.03),
+           (x + w * 0.4, y + w * 0.05), (x, y + w * 0.06)]
+    out += blob(leg, skin, 5, seed + 3)
+    out += blob([(x + w * 0.7, y - w * 0.05), (x + w * 0.8, y - w * 0.16), (x + w * 0.88, y - w * 0.14),
+                 (x + w * 0.86, y + w * 0.04), (x + w * 0.72, y + w * 0.04)], skin, 5, seed + 4)
+    out += ink([(x + w * 0.1, y + w * 0.045), (x + w * 0.6, y + w * 0.05)], 4, seed + 5, skin_dark, opacity=0.7)
+    if healed:
+        out += glint(x + w * 0.3, y - w * 0.03, w * 0.03)
+        return out
+    cx = x + w * 0.38
+    out += blob(rect_pts(cx - w * 0.14, y - w * 0.085, w * 0.28, w * 0.16, 2), lint, 4, seed + 6)
+    out += dots(cx - w * 0.12, y - w * 0.07, cx + w * 0.12, y + w * 0.06, 20, seed + 7, 3, "#a86a1e", 0.7)
+    if foil:
+        out += blob(rect_pts(cx - w * 0.09, y - w * 0.07, w * 0.18, w * 0.11, 2), "#d8dce4", 4, seed + 8)
+        out += ink([(cx - w * 0.07, y - w * 0.05), (cx + w * 0.05, y + w * 0.02)], 3, seed + 9, "#ffffff", opacity=0.8)
+        out += glint(cx + w * 0.04, y - w * 0.04, w * 0.03)
+    for k in (-1, 1):
+        bx = cx + k * w * 0.2
+        out += blob(rect_pts(bx - w * 0.025, y - w * 0.09, w * 0.05, w * 0.18, 1), "#f8f4ea", 3.5, seed + 10 + k)
+    return out
+
+
+def sewer_outfall(x, y, seed, sludge="#7a6a2a", brick="#9a4a32"):
+    """A brick sewer arch pouring a brown stream into a ditch; (x, y) = bottom of the arch mouth."""
+    out = blob([(x - 220, y + 40), (x - 220, y - 260), (x - 120, y - 360), (x + 120, y - 360), (x + 220, y - 260),
+                (x + 220, y + 40)], brick, 6, seed)
+    out += dash_rows(x - 210, y - 340, x + 210, y + 30, 8, seed + 1, 40, 20, 2.4, INK, 0.45)
+    out += blob([(x - 130, y), (x - 130, y - 200), (x, y - 270), (x + 130, y - 200), (x + 130, y)], "#1d1418", 4, seed + 2)
+    out += blob([(x - 110, y - 10), (x + 110, y - 10), (x + 160, y + 160), (x + 60, y + 300), (x - 160, y + 300),
+                 (x - 180, y + 160)], sludge, 5, seed + 3, wobble=1.6)
+    out += blob(ellipse_pts(x - 10, y + 330, 380, 70, 14, seed + 4, 0.08), sludge, 5, seed + 5)
+    out += dots(x - 300, y + 280, x + 300, y + 380, 30, seed + 6, 5, "#4a3a12", 0.7)
+    return out
+
+
+def germ_cloud(x, y, r, seed, n=14, colors=("#3a8a3a", "#c8402a", "#6a3aa0", "#2a7ab0")):
+    """A loose swarm of cartoon germs (rods, cocci and corkscrews) around (x, y)."""
+    rr = rng(seed)
+    out = ""
+    for k in range(n):
+        a = rr.uniform(0, 2 * math.pi)
+        d = r * rr.uniform(0.1, 1.0) ** 0.6
+        gx, gy = x + math.cos(a) * d, y + math.sin(a) * d
+        col = colors[k % len(colors)]
+        kind = k % 3
+        if kind == 0:
+            out += spiral_bug(gx, gy, r * 0.28, seed + 10 + k, angle=rr.uniform(-1, 1), color=col)
+        elif kind == 1:
+            out += blob(ellipse_pts(gx, gy, r * 0.1, r * 0.05, 10, seed + 40 + k, 0.1, rr.uniform(0, 3)), col, 3, seed + 60 + k)
+            out += glint(gx - r * 0.03, gy - r * 0.015, r * 0.02)
+        else:
+            for j in range(3):
+                out += blob(ellipse_pts(gx + j * r * 0.07, gy + (j % 2) * r * 0.04, r * 0.04, r * 0.04, 8, seed + 80 + k * 3 + j),
+                            col, 2.5, seed + 120 + k * 3 + j)
+    return out
+
+
+def carbolic_spray(x, y, seed, s=1.0, mist=True, brass="#d8a030", dark="#9a6a18", nozzle_dx=-1):
+    """Lister's carbolic steam spray: brass boiler on a tripod over a spirit lamp, a long nozzle arm throwing a fan of
+    mist. (x, y) = floor point under the tripod; the nozzle points left (nozzle_dx=-1) or right (+1)."""
+    def X(px):
+        return x + px * s * (-nozzle_dx)
+    out = ""
+    for lx in (-120, 0, 120):
+        out += ink([(x, y - 420 * s), (x + lx * s, y)], 10 * s, seed + lx, "#2a2a34", taper=False)
+    out += blob(ellipse_pts(x, y - 380 * s, 60 * s, 30 * s, 10, seed + 1), "#3a4a5a", 4, seed + 2)
+    out += blob([(x - 18 * s, y - 400 * s), (x + 18 * s, y - 400 * s), (x + 8 * s, y - 440 * s), (x - 8 * s, y - 440 * s)],
+                "#ffd166", 3, seed + 3)
+    out += blob(ellipse_pts(x, y - 560 * s, 110 * s, 120 * s, 14, seed + 4), brass, 6, seed + 5)
+    out += poly([(x + 20 * s, y - 670 * s), (x + 100 * s, y - 600 * s), (x + 80 * s, y - 470 * s), (x + 10 * s, y - 450 * s)],
+                dark, seed + 6, opacity=0.5)
+    out += blob(rect_pts(x - 20 * s, y - 720 * s, 40 * s, 60 * s, 1), dark, 4, seed + 7)
+    out += glint(x - 50 * s, y - 610 * s, 18 * s)
+    out += ink([(x, y - 700 * s), (X(80), y - 760 * s), (X(300), y - 800 * s), (X(420), y - 810 * s)], 14 * s, seed + 8, dark,
+               taper=False)
+    out += blob(ellipse_pts(X(430), y - 810 * s, 18 * s, 14 * s, 8, seed + 9), brass, 3, seed + 10)
+    if mist:
+        for k in range(7):
+            px = X(470 + k * 70)
+            py = y - 810 * s + (k * 18 - 40) * s
+            rr = (40 + k * 22) * s
+            out += blob(ellipse_pts(px, py, rr, rr * 0.7, 12, seed + 20 + k, 0.15), "#f4f8f4", 0, seed + 30 + k, line=False,
+                        opacity=0.7 - k * 0.06)
+        out += dots(X(460), y - 900 * s, X(900), y - 680 * s, 26, seed + 40, 3 * s, "#ffffff", 0.8) if nozzle_dx < 0 else \
+            dots(X(900), y - 900 * s, X(460), y - 680 * s, 26, seed + 40, 3 * s, "#ffffff", 0.8)
+    return out
+
+
+def odds_card(x, y, w, seed, paper="#f4ead2", alive="#2b8a5a", dead="#5a5a66", mark="#d42a3a"):
+    """Two rows of little patient figures: top row 1 of 2 grey with a red X ('nearly one in two'), bottom row 1 of 7
+    ('about one in seven'), a big red arrow down between them. (x, y) = top-left; height = 1.1 w."""
+    h = w * 1.1
+    out = blob([(x, y), (x + w, y - 8), (x + w + 10, y + h), (x - 6, y + h + 6)], paper, 6, seed)
+
+    def fig(fx, fy, sz, col, k, x_out):
+        o = blob(ellipse_pts(fx, fy - sz * 0.95, sz * 0.3, sz * 0.3, 10, seed + 10 + k), col, 3, seed + 20 + k)
+        o += blob([(fx - sz * 0.38, fy), (fx - sz * 0.3, fy - sz * 0.6), (fx + sz * 0.3, fy - sz * 0.6), (fx + sz * 0.38, fy)],
+                  col, 3, seed + 40 + k)
+        if x_out:
+            o += ink([(fx - sz * 0.45, fy - sz * 1.25), (fx + sz * 0.45, fy + sz * 0.05)], sz * 0.12, seed + 60 + k, mark)
+            o += ink([(fx + sz * 0.45, fy - sz * 1.25), (fx - sz * 0.45, fy + sz * 0.05)], sz * 0.12, seed + 70 + k, mark)
+        return o
+    sz = w * 0.2
+    for i in range(2):
+        out += fig(x + w * (0.33 + i * 0.34), y + h * 0.32, sz, dead if i == 0 else alive, i, i == 0)
+    out += arrow(x + w * 0.5, y + h * 0.37, x + w * 0.5, y + h * 0.55, w * 0.04, seed + 90, color=mark)
+    sz2 = w * 0.12
+    for i in range(7):
+        out += fig(x + w * (0.1 + i * 0.133), y + h * 0.88, sz2, dead if i == 3 else alive, 100 + i, i == 3)
+    return out
+
+
+def mouthwash_bottle(x, y, seed, s=1.0, glass="#d89a30", liquid="#f0b848", label="#f4ead2", band="#2a5a9a"):
+    """A tall 1880s antiseptic bottle with a cork, a wide label and a blue band (no brand text). (x, y) = base centre."""
+    out = blob([(x - 70 * s, y), (x + 70 * s, y), (x + 70 * s, y - 300 * s), (x + 30 * s, y - 360 * s),
+                (x - 30 * s, y - 360 * s), (x - 70 * s, y - 300 * s)], glass, 5, seed)
+    out += blob([(x - 60 * s, y - 10 * s), (x + 60 * s, y - 10 * s), (x + 60 * s, y - 220 * s), (x - 60 * s, y - 220 * s)],
+                liquid, 0, seed + 1, line=False, opacity=0.6)
+    out += blob(rect_pts(x - 24 * s, y - 430 * s, 48 * s, 72 * s, 1), glass, 4, seed + 2)
+    out += blob(rect_pts(x - 28 * s, y - 470 * s, 56 * s, 44 * s, 1), "#a8743a", 4, seed + 3)
+    out += blob(rect_pts(x - 60 * s, y - 230 * s, 120 * s, 150 * s, 2), label, 4, seed + 4)
+    out += blob(rect_pts(x - 60 * s, y - 200 * s, 120 * s, 30 * s, 1), band, 3, seed + 5)
+    for k in range(3):
+        out += ink([(x - 40 * s, y - 150 * s + k * 20 * s), (x + 40 * s, y - 150 * s + k * 20 * s)], 3 * s, seed + 6 + k, INK, opacity=0.6)
+    out += glint(x - 44 * s, y - 280 * s, 16 * s)
+    return out
+
+
+def open_journal(x, y, w, seed, paper="#f4ead2", cover="#8a2a2a", angle=-0.04):
+    """An open medical journal: two text pages with a bold masthead bar on the left page. (x, y) = spine top."""
+    c, sn = math.cos(angle), math.sin(angle)
+
+    def T(px, py):
+        return (x + px * c - py * sn, y + px * sn + py * c)
+    h = w * 0.7
+    out = blob([T(-w * 0.53, -10), T(w * 0.53, -10), T(w * 0.55, h + 20), T(-w * 0.55, h + 20)], cover, 5, seed)
+    for side in (-1, 1):
+        out += blob([T(0, 0), T(side * w * 0.5, -14), T(side * w * 0.5, h), T(0, h + 10)], paper, 4, seed + 1 + side)
+        for k in range(12):
+            yy = h * 0.2 + k * h * 0.06
+            if side < 0 and k < 1:
+                continue
+            out += ink([T(side * w * 0.06, yy), T(side * w * 0.44, yy - 4)], 3, seed + 10 + k + side * 20, INK, opacity=0.55)
+    out += blob([T(-w * 0.45, h * 0.05), T(-w * 0.06, h * 0.05), T(-w * 0.06, h * 0.15), T(-w * 0.45, h * 0.15)], INK, 0, seed + 50)
+    out += ink([T(0, 0), T(0, h + 10)], 4, seed + 51, INK, opacity=0.7)
     return out
