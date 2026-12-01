@@ -43,7 +43,7 @@ Covered by ep01-ep20: stroke, heart attack, leg cramps, knuckle cracking, hiccup
 - done: ep41-recorded-voice - Why does your voice sound weird on recordings? (bone conduction)
 - done: ep42-butterflies - Why do you get butterflies when nervous? (fight-or-flight, gut-brain)
 - done: ep43-spicy-food - What really happens when you eat spicy food? (capsaicin, TRPV1 heat receptors; milk vs water)
-- todo: Why do onions make you cry? (syn-propanethial-S-oxide)
+- in progress: ep62-onion-tears - Why do onions make you cry? (syn-propanethial-S-oxide)
 - todo: Why do you get a headache from ice cream vs. hunger headache?
 - done: ep53-ear-ringing - Why do your ears ring after a concert? (tinnitus, noise damage)
 - done: ep57-cold-runny-nose - Why does your nose run in the cold?
