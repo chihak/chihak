@@ -1,0 +1,51 @@
+1
+00:00:00,250 --> 00:00:02,810
+El estetoscopio nació de un momento incómodo.
+
+2
+00:00:03,510 --> 00:00:04,365
+París, 1816.
+
+3
+00:00:04,365 --> 00:00:09,355
+El doctor René Laennec examinaba a una joven con problemas de corazón.
+
+4
+00:00:10,060 --> 00:00:13,704
+Entonces los médicos escuchaban apoyando la oreja en el pecho.
+
+5
+00:00:13,704 --> 00:00:15,585
+Con ella, le pareció indecoroso.
+
+6
+00:00:16,290 --> 00:00:18,654
+Así que enrolló papel en un tubo apretado...
+
+7
+00:00:18,654 --> 00:00:20,642
+y oyó su corazón más claro que nunca.
+
+8
+00:00:22,290 --> 00:00:27,325
+Lo cambió por un tubo de madera y lo bautizó en griego: stethos, pecho, y skopein, examinar.
+
+9
+00:00:28,290 --> 00:00:33,343
+Su libro de 1819 enseñó a oír enfermedades del pulmón como la tuberculosis.
+
+10
+00:00:33,343 --> 00:00:35,095
+Pero lo curioso es esto...
+
+11
+00:00:35,800 --> 00:00:43,715
+El propio Laennec murió de tuberculosis en 1826, con solo 45 años: la enfermedad que su tubo ayudaba a oír.
+
+12
+00:00:44,410 --> 00:00:48,210
+Los estetoscopios de dos auriculares llegaron hacia 1850.
+
+13
+00:00:48,210 --> 00:00:50,810
+Pero todo empezó con un rollo de papel.

@@ -1,0 +1,230 @@
+{
+  "id": "ep56-stethoscope",
+  "sources": [
+    "https://www.britannica.com/biography/Rene-Laennec",
+    "https://www.lindahall.org/rene-theophile-hyacinthe-laennec",
+    "https://collection.sciencemuseum.org.uk/objects/co90986/laennecs-stethoscope-stethoscope-monaural-stethoscope"
+  ],
+  "title": {
+    "en": "The *Awkward* Moment That Invented the Stethoscope",
+    "es": "El momento *incómodo* que inventó el estetoscopio",
+    "fr": "Le moment *gênant* qui a inventé le stéthoscope",
+    "ja": "聴診器は*気まずさ*から誕生"
+  },
+  "coverTime": 2.6,
+  "scenes": [
+    {
+      "dur": 3,
+      "caption": {
+        "en": "The *stethoscope* was born from an *awkward* moment.",
+        "es": "El *estetoscopio* nació de un momento *incómodo*.",
+        "fr": "Le *stéthoscope* est né d'un moment *gênant*.",
+        "ja": "聴診器は*気まずさ*から生まれた。"
+      },
+      "svg": "<circle class='p' data-s='0' data-d='0.25' cx='290' cy='600' r='72' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='8'/><path class='p' data-s='0.1' data-d='0.25' fill='#1d1d1d' d='M 235 535 L 245 420 L 335 420 L 345 535 Z M 200 528 L 380 528 L 380 548 L 200 548 Z'/><path class='p' data-s='0.15' data-d='0.2' fill='#e63946' d='M 245 440 L 335 440 L 337 462 L 243 462 Z'/><path class='d' data-s='0.2' data-d='0.35' fill='none' stroke='#1d1d1d' stroke-width='12' stroke-linecap='round' d='M 290 672 L 290 860 M 290 860 L 240 1010 M 290 860 L 340 1010 M 290 720 L 430 650'/><circle class='p' data-s='0.3' data-d='0.1' cx='270' cy='590' r='8' fill='#1d1d1d'/><circle class='p' data-s='0.3' data-d='0.1' cx='318' cy='590' r='8' fill='#1d1d1d'/><path class='d' data-s='0.35' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='6' d='M 272 640 Q 294 630 316 640'/><path class='p' data-s='0.05' data-d='0.25' fill='#5a3e2b' stroke='#1d1d1d' stroke-width='7' d='M 722 590 Q 720 500 800 498 Q 880 500 878 590 Q 840 540 800 545 Q 760 540 722 590 Z'/><circle class='p' data-s='0.05' data-d='0.25' cx='800' cy='600' r='68' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='8'/><circle class='p' data-s='0.1' data-d='0.2' cx='800' cy='505' r='34' fill='#5a3e2b' stroke='#1d1d1d' stroke-width='7'/><path class='p' data-s='0.15000000000000002' data-d='0.3' fill='#a8dadc' stroke='#1d1d1d' stroke-width='8' d='M 750 670 L 850 670 L 920 1010 L 680 1010 Z'/><circle class='p' data-s='0.3' data-d='0.1' cx='778' cy='595' r='7' fill='#1d1d1d'/><circle class='p' data-s='0.3' data-d='0.1' cx='822' cy='595' r='7' fill='#1d1d1d'/><path class='d' data-s='0.35' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='6' d='M 782 635 Q 800 645 818 635'/><path class='p' data-s='0.4' data-d='0.3' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8' d='M 362 590 L 742 742 L 730 774 L 350 622 Z'/><path class='d' data-s='0.6' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='5' d='M 450 628 L 440 652 M 540 664 L 530 688 M 630 700 L 620 724'/><ellipse class='p' data-s='0.7' data-d='0.2' cx='248' cy='625' rx='20' ry='11' fill='#e63946' opacity='0.75'/><ellipse class='p' data-s='0.7' data-d='0.2' cx='332' cy='625' rx='20' ry='11' fill='#e63946' opacity='0.75'/><path class='d' data-s='0.8' data-d='0.3' fill='none' stroke='#2a9d8f' stroke-width='7' stroke-linecap='round' d='M 385 500 Q 395 470 385 450 M 410 520 Q 430 490 420 460'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 104,
+          "color": "#e63946",
+          "s": 0.15,
+          "t": {
+            "en": "TOO AWKWARD?!",
+            "es": "¡QUÉ INCÓMODO!",
+            "fr": "TROP GÊNANT !",
+            "ja": "気まずい…！"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 5,
+      "caption": {
+        "en": "Paris, *1816*. Dr *René Laennec* was examining a young woman with *heart* trouble.",
+        "es": "París, *1816*. El doctor *René Laennec* examinaba a una joven con problemas de *corazón*.",
+        "fr": "Paris, *1816*. Le docteur *René Laennec* examine une jeune femme malade du *cœur*.",
+        "ja": "*1816年*パリ。医師*ラエネック*が、*心臓*の悪い若い女性を診ていました。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9' d='M 120 940 L 120 600 L 330 470 L 540 600 L 540 940 Z'/><path class='d' data-s='0.3' data-d='0.5' fill='none' stroke='#1d1d1d' stroke-width='7' d='M 180 660 L 240 660 L 240 740 L 180 740 Z M 300 660 L 360 660 L 360 740 L 300 740 Z M 420 660 L 480 660 L 480 740 L 420 740 Z M 290 940 L 290 820 Q 330 780 370 820 L 370 940'/><path class='p' data-s='0.5' data-d='0.3' fill='#e63946' stroke='#1d1d1d' stroke-width='6' d='M 330 470 L 330 390 L 400 410 L 330 430'/><path class='p' data-s='0.6' data-d='0.25' fill='#5a3e2b' stroke='#1d1d1d' stroke-width='7' d='M 722 590 Q 720 500 800 498 Q 880 500 878 590 Q 840 540 800 545 Q 760 540 722 590 Z'/><circle class='p' data-s='0.6' data-d='0.25' cx='800' cy='600' r='68' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='8'/><circle class='p' data-s='0.65' data-d='0.2' cx='800' cy='505' r='34' fill='#5a3e2b' stroke='#1d1d1d' stroke-width='7'/><path class='p' data-s='0.7' data-d='0.3' fill='#a8dadc' stroke='#1d1d1d' stroke-width='8' d='M 750 670 L 850 670 L 920 1010 L 680 1010 Z'/><circle class='p' data-s='0.85' data-d='0.1' cx='778' cy='595' r='7' fill='#1d1d1d'/><circle class='p' data-s='0.85' data-d='0.1' cx='822' cy='595' r='7' fill='#1d1d1d'/><path class='d' data-s='0.8999999999999999' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='6' d='M 782 635 Q 800 645 818 635'/><path class='p' data-s='1.0' data-d='0.3' fill='#e63946' stroke='#1d1d1d' stroke-width='7' d='M 800 830 C 728 782 760 726 800 766 C 840 726 872 782 800 830 Z'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#1d1d1d",
+          "s": 1.2,
+          "t": {
+            "en": "PARIS, 1816",
+            "es": "PARÍS, 1816",
+            "fr": "PARIS, 1816",
+            "ja": "1816年 パリ"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "Back then, doctors listened by pressing an *ear* to the chest. With her, he felt it was *improper*.",
+        "es": "Entonces los médicos escuchaban apoyando la *oreja* en el pecho. Con ella, le pareció *indecoroso*.",
+        "fr": "À l'époque, on écoutait en collant l'*oreille* sur la poitrine. Avec elle, il trouvait ça *inconvenant*.",
+        "ja": "当時は胸に*耳を当てて*聴くのが普通。でも彼は、それは*不適切*だと感じました。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#a8dadc' stroke='#1d1d1d' stroke-width='9' d='M 150 420 Q 470 400 500 640 Q 520 900 150 980 Z'/><path class='p' data-s='0.3' data-d='0.3' fill='#e63946' stroke='#1d1d1d' stroke-width='7' d='M 360 740 C 270 680 310 610 360 660 C 410 610 450 680 360 740 Z'/><circle class='p' data-s='0.5' data-d='0.3' cx='640' cy='660' r='115' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='9'/><path class='p' data-s='0.6' data-d='0.2' fill='#1d1d1d' d='M 560 560 L 580 470 L 700 470 L 720 560 Z M 525 555 L 755 555 L 755 578 L 525 578 Z'/><path class='d' data-s='0.7' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='7' d='M 540 640 Q 505 665 540 700 M 620 650 L 660 650 M 690 650 L 720 650'/><path class='d' data-s='1.0' data-d='0.5' fill='none' stroke='#e63946' stroke-width='24' stroke-linecap='round' d='M 160 440 L 900 1000 M 900 440 L 160 1000'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 1.4,
+          "t": {
+            "en": "EAR ON CHEST?",
+            "es": "¿OREJA AL PECHO?",
+            "fr": "OREILLE COLLÉE ?",
+            "ja": "胸に耳を？"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "So he *rolled paper* into a tight tube... and heard her heart *more clearly* than ever.",
+        "es": "Así que *enrolló papel* en un tubo apretado... y oyó su corazón *más claro* que nunca.",
+        "fr": "Alors il a *roulé du papier* en tube serré... et a entendu son cœur *plus clairement* que jamais.",
+        "ja": "そこで*紙を丸めて*筒にすると、心臓の音が*はっきり*聞こえたのです。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.3' fill='#e63946' stroke='#1d1d1d' stroke-width='7' d='M 190 705 C 91 639 135 562 190 617 C 245 562 289 639 190 705 Z'/><path class='p' data-s='0.3' data-d='0.4' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9' d='M 270 600 L 820 600 L 820 700 L 270 700 Z'/><ellipse class='p' data-s='0.5' data-d='0.2' cx='820' cy='650' rx='26' ry='50' fill='#e8e4d8' stroke='#1d1d1d' stroke-width='8'/><path class='d' data-s='0.6' data-d='0.4' fill='none' stroke='#1d1d1d' stroke-width='5' d='M 380 600 Q 400 650 380 700 M 500 600 Q 520 650 500 700 M 620 600 Q 640 650 620 700 M 740 600 Q 760 650 740 700'/><path class='p' data-s='0.8' data-d='0.3' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='8' d='M 870 590 Q 960 570 960 650 Q 960 730 880 720 Q 905 690 890 650 Q 905 610 870 590 Z'/><path class='d' data-s='1.1' data-d='0.6' fill='none' stroke='#e63946' stroke-width='9' stroke-linecap='round' d='M 330 540 Q 360 510 390 540 Q 420 570 450 540 Q 480 510 510 540 Q 540 570 570 540 Q 600 510 630 540 Q 660 570 690 540 Q 720 510 750 540 M 330 760 Q 360 790 390 760 Q 420 730 450 760 Q 480 790 510 760 Q 540 730 570 760 Q 600 790 630 760 Q 660 730 690 760 Q 720 790 750 760'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 1.4,
+          "t": {
+            "en": "ROLLED PAPER",
+            "es": "PAPEL ENROLLADO",
+            "fr": "PAPIER ROULÉ",
+            "ja": "丸めた紙"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "He switched to a *wooden* tube and named it from Greek: *stethos*, chest, plus *skopein*, to examine.",
+        "es": "Lo cambió por un tubo de *madera* y lo bautizó en griego: *stethos*, pecho, y *skopein*, examinar.",
+        "fr": "Il passe à un tube en *bois* et le baptise d'après le grec : *stethos*, poitrine, et *skopein*, examiner.",
+        "ja": "*木の筒*に改良し、ギリシャ語の*「胸」*と*「調べる」*から名づけました。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#c68b59' stroke='#1d1d1d' stroke-width='9' d='M 150 560 Q 230 600 260 620 L 830 620 L 830 680 L 260 680 Q 230 700 150 740 Z'/><path class='p' data-s='0.3' data-d='0.3' fill='#c68b59' stroke='#1d1d1d' stroke-width='8' d='M 830 610 L 900 610 L 900 690 L 830 690 Z'/><path class='d' data-s='0.5' data-d='0.4' fill='none' stroke='#1d1d1d' stroke-width='6' d='M 540 620 L 540 680 M 300 638 L 500 638 M 580 662 L 800 662'/><path class='d' data-s='0.7' data-d='0.4' fill='none' stroke='#e63946' stroke-width='9' stroke-linecap='round' d='M 120 520 Q 80 650 120 780 M 940 560 Q 980 650 940 740'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#1d1d1d",
+          "s": 1.2,
+          "t": {
+            "en": "STETHOSCOPE",
+            "es": "ESTETOSCOPIO",
+            "fr": "STÉTHOSCOPE",
+            "ja": "聴診器"
+          }
+        },
+        {
+          "x": 540,
+          "y": 900,
+          "size": 58,
+          "color": "#e63946",
+          "s": 1.6,
+          "t": {
+            "en": "chest + examine",
+            "es": "pecho + examinar",
+            "fr": "poitrine + examiner",
+            "ja": "胸 ＋ 調べる"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "His *1819* book taught doctors to *hear* lung diseases like *tuberculosis*. But here's the weird part...",
+        "es": "Su libro de *1819* enseñó a *oír* enfermedades del pulmón como la *tuberculosis*. Pero lo curioso es esto...",
+        "fr": "Son livre de *1819* apprend à *entendre* les maladies des poumons, comme la *tuberculose*. Mais voici le plus étrange...",
+        "ja": "*1819年*の本で、*結核*など肺の病気を*音で聴く*方法を広めました。でも不思議なのは…"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9' d='M 540 520 Q 380 460 180 510 L 180 960 Q 380 910 540 970 Z'/><path class='p' data-s='0.1' data-d='0.4' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9' d='M 540 520 Q 700 460 900 510 L 900 960 Q 700 910 540 970 Z'/><path class='p' data-s='0.5' data-d='0.3' fill='#e63946' stroke='#1d1d1d' stroke-width='7' d='M 360 770 C 270 710 310 640 360 690 C 410 640 450 710 360 770 Z'/><path class='p' data-s='0.7' data-d='0.3' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='7' d='M 700 600 Q 610 610 610 760 Q 610 860 690 840 L 700 620 Z M 740 600 Q 830 610 830 760 Q 830 860 750 840 L 740 620 Z'/><path class='d' data-s='0.9' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='7' d='M 720 560 L 720 640 M 720 640 L 700 660 M 720 640 L 740 660'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 110,
+          "color": "#1d1d1d",
+          "s": 1.0,
+          "t": {
+            "en": "1819",
+            "es": "1819",
+            "fr": "1819",
+            "ja": "1819年"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "Laennec himself *died of tuberculosis* in *1826*, at just *45*: the disease his tube helped doctors hear.",
+        "es": "El propio Laennec *murió de tuberculosis* en *1826*, con solo *45 años*: la enfermedad que su tubo ayudaba a oír.",
+        "fr": "Laennec lui-même est *mort de la tuberculose* en *1826*, à *45 ans* : la maladie que son tube aidait à entendre.",
+        "ja": "ラエネック自身、*1826年*に*結核*で亡くなりました。*45歳*でした。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='9' d='M 500 480 Q 300 480 280 760 Q 270 980 470 940 L 500 520 Z M 580 480 Q 780 480 800 760 Q 810 980 610 940 L 580 520 Z'/><path class='d' data-s='0.3' data-d='0.4' fill='none' stroke='#1d1d1d' stroke-width='12' stroke-linecap='round' d='M 540 360 L 540 520 M 540 520 L 490 570 M 540 520 L 590 570'/><circle class='p' data-s='0.7' data-d='0.15' cx='380' cy='640' r='18' fill='#7a5c4f'/><circle class='p' data-s='0.8' data-d='0.15' cx='420' cy='760' r='14' fill='#7a5c4f'/><circle class='p' data-s='0.9' data-d='0.15' cx='690' cy='620' r='16' fill='#7a5c4f'/><circle class='p' data-s='1.0' data-d='0.15' cx='720' cy='820' r='20' fill='#7a5c4f'/><circle class='p' data-s='1.1' data-d='0.15' cx='360' cy='860' r='12' fill='#7a5c4f'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 1.2,
+          "t": {
+            "en": "TUBERCULOSIS",
+            "es": "TUBERCULOSIS",
+            "fr": "TUBERCULOSE",
+            "ja": "結核"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "Two-earpiece stethoscopes came in the *1850s*. But it all began with a *roll of paper*.",
+        "es": "Los estetoscopios de dos auriculares llegaron hacia *1850*. Pero todo empezó con un *rollo de papel*.",
+        "fr": "Les stéthoscopes à deux embouts arrivent vers *1850*. Mais tout a commencé avec un *rouleau de papier*.",
+        "ja": "両耳の聴診器は*1850年代*に登場。始まりは*丸めた紙*でした。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.3' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8' d='M 130 820 L 330 820 L 330 880 L 130 880 Z'/><path class='d' data-s='0.3' data-d='0.4' fill='none' stroke='#1d1d1d' stroke-width='7' stroke-linecap='round' d='M 360 850 L 440 850 M 420 830 L 445 850 L 420 870'/><path class='d' data-s='0.5' data-d='0.7' fill='none' stroke='#1d1d1d' stroke-width='14' stroke-linecap='round' d='M 600 440 Q 560 560 680 620 M 840 440 Q 880 560 760 620 M 680 620 Q 720 640 760 620 M 720 632 L 720 760 Q 720 900 640 920'/><circle class='p' data-s='0.5' data-d='0.2' cx='600' cy='435' r='16' fill='#1d1d1d'/><circle class='p' data-s='0.5' data-d='0.2' cx='840' cy='435' r='16' fill='#1d1d1d'/><circle class='p' data-s='1.1' data-d='0.3' cx='600' cy='940' r='55' fill='#d9d9d9' stroke='#1d1d1d' stroke-width='9'/><circle class='p' data-s='1.2' data-d='0.2' cx='600' cy='940' r='25' fill='#e63946' stroke='#1d1d1d' stroke-width='6'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 1.4,
+          "t": {
+            "en": "STARTED AS PAPER",
+            "es": "EMPEZÓ EN PAPEL",
+            "fr": "NÉ D'UN PAPIER",
+            "ja": "始まりは紙"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+1
+00:00:00,250 --> 00:00:04,410
+Une moisissure a gâché son expérience et donné le premier antibiotique.
+
+2
+00:00:05,110 --> 00:00:06,223
+Londres, 1928.
+
+3
+00:00:06,223 --> 00:00:10,038
+Alexander Fleming rentre de vacances à son labo.
+
+4
+00:00:10,740 --> 00:00:12,757
+Une boîte de staphylocoques avait moisi.
+
+5
+00:00:12,757 --> 00:00:14,068
+Autour, plus de bactéries.
+
+6
+00:00:16,740 --> 00:00:18,473
+La moisissure tuait les bactéries.
+
+7
+00:00:18,473 --> 00:00:19,748
+Il l'appelle pénicilline.
+
+8
+00:00:22,740 --> 00:00:25,669
+Mais le plus étrange : il n'arrive pas à la purifier.
+
+9
+00:00:25,669 --> 00:00:27,327
+Dix ans d'oubli presque total.
+
+10
+00:00:28,740 --> 00:00:32,857
+En 1940, l'équipe de Florey et Chain, à Oxford, guérit des souris.
+
+11
+00:00:35,240 --> 00:00:37,773
+En 1941, leur premier patient va mieux...
+
+12
+00:00:37,773 --> 00:00:39,997
+puis le stock s'épuise, et il meurt.
+
+13
+00:00:41,740 --> 00:00:46,043
+Produite en masse pendant la guerre, elle sauve d'innombrables vies.
+
+14
+00:00:46,043 --> 00:00:47,372
+1945 : Nobel partagé.
+
+15
+00:00:48,240 --> 00:00:49,282
+La fenêtre ouverte ?
+
+16
+00:00:49,282 --> 00:00:49,908
+Pas prouvée.
+
+17
+00:00:49,908 --> 00:00:52,357
+La spore venait peut-être du labo d'en dessous.

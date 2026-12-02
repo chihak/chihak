@@ -1,0 +1,187 @@
+{
+  "id": "ep50-nail-spots",
+  "title": {
+    "en": "Why Do You Get *White Spots* on Your Nails?",
+    "es": "¿Por qué salen *manchas blancas* en las uñas?",
+    "fr": "Pourquoi des *taches blanches* sur les ongles ?",
+    "ja": "爪にできる*白い点*の正体は？"
+  },
+  "coverTime": 4.3,
+  "scenes": [
+    {
+      "dur": 5,
+      "caption": {
+        "en": "Ever noticed tiny *white spots* on your nails? Where do they come from?",
+        "es": "¿Alguna vez viste *manchitas blancas* en las uñas? ¿De dónde salen?",
+        "fr": "Tu as déjà vu de petites *taches blanches* sur tes ongles ? D'où viennent-elles ?",
+        "ja": "爪に小さな*白い点*、見たことありませんか？いったい何なのでしょう？"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#ffd166' stroke='#1d1d1d' stroke-width='9' d='M 400 1090 L 400 640 Q 400 470 540 470 Q 680 470 680 640 L 680 1090'/><path class='p' data-s='0.3' data-d='0.3' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='7' d='M 450 580 Q 450 515 540 515 Q 630 515 630 580 L 630 770 Q 540 800 450 770 Z'/><path class='d' data-s='0.5' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='6' d='M 455 790 Q 540 825 625 790'/><ellipse class='p' data-s='0.8' data-d='0.2' cx='505' cy='630' rx='22' ry='14' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='4'/><ellipse class='p' data-s='1.0' data-d='0.2' cx='570' cy='690' rx='22' ry='14' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='4'/><ellipse class='p' data-s='1.2000000000000002' data-d='0.2' cx='520' cy='730' rx='22' ry='14' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='4'/><path class='d' data-s='1.4' data-d='0.5' fill='none' stroke='#3a86c8' stroke-width='14' stroke-linecap='round' d='M 790 560 Q 790 480 860 480 Q 930 480 930 550 Q 930 610 860 640 L 860 700'/><circle class='p' data-s='1.9' data-d='0.2' cx='860' cy='770' r='14' fill='#3a86c8'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 1.6,
+          "t": {
+            "en": "WHITE SPOTS?",
+            "es": "¿MANCHAS BLANCAS?",
+            "fr": "TACHES BLANCHES ?",
+            "ja": "白い点？"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 5.5,
+      "caption": {
+        "en": "They have a name: *leukonychia*. It's Greek for *white nail*.",
+        "es": "Tienen nombre: *leuconiquia*. En griego significa *uña blanca*.",
+        "fr": "Elles ont un nom : la *leuconychie*. En grec, ça veut dire *ongle blanc*.",
+        "ja": "名前があります。「*爪甲白斑*」。英語名*ロイコニキア*は、ギリシャ語で「*白い爪*」という意味です。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#ffd166' stroke='#1d1d1d' stroke-width='9' d='M 300 1090 L 300 640 Q 300 470 440 470 Q 580 470 580 640 L 580 1090'/><path class='p' data-s='0.3' data-d='0.3' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='7' d='M 350 580 Q 350 515 440 515 Q 530 515 530 580 L 530 770 Q 440 800 350 770 Z'/><path class='d' data-s='0.5' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='6' d='M 355 790 Q 440 825 525 790'/><ellipse class='p' data-s='0.8' data-d='0.2' cx='405' cy='630' rx='22' ry='14' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='4'/><ellipse class='p' data-s='1.0' data-d='0.2' cx='470' cy='690' rx='22' ry='14' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='4'/><ellipse class='p' data-s='1.2000000000000002' data-d='0.2' cx='420' cy='730' rx='22' ry='14' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='4'/><circle class='d' data-s='1.2' data-d='0.5' cx='470' cy='670' r='150' fill='none' stroke='#1d1d1d' stroke-width='12'/><path class='d' data-s='1.6' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='26' stroke-linecap='round' d='M 580 780 L 700 900'/><path class='d' data-s='1.9' data-d='0.4' fill='none' stroke='#e63946' stroke-width='8' stroke-linecap='round' d='M 760 560 l 30 -30 M 790 620 l 50 0 M 760 680 l 30 30'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 1.8,
+          "t": {
+            "en": "LEUKONYCHIA",
+            "es": "LEUCONIQUIA",
+            "fr": "LEUCONYCHIE",
+            "ja": "爪甲白斑"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 5.5,
+      "caption": {
+        "en": "Many people blame a lack of *calcium*. But that's usually a *myth*.",
+        "es": "Mucha gente culpa a la falta de *calcio*. Pero casi siempre es un *mito*.",
+        "fr": "Beaucoup accusent un manque de *calcium*. Mais c'est le plus souvent un *mythe*.",
+        "ja": "*カルシウム不足*のせいとよく言われますが、たいていは*誤解*です。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9' d='M 400 640 L 470 560 L 610 560 L 680 640 L 680 1020 L 400 1020 Z'/><path class='d' data-s='0.3' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='8' d='M 400 640 L 680 640 M 470 560 L 470 500 L 610 500 L 610 560'/><path class='p' data-s='0.5' data-d='0.3' fill='#3a86c8' d='M 430 760 L 650 760 L 650 880 L 430 880 Z'/><path class='d' data-s='1.3' data-d='0.4' fill='none' stroke='#e63946' stroke-width='22' stroke-linecap='round' d='M 340 500 L 740 1060 M 740 500 L 340 1060'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 90,
+          "color": "#e63946",
+          "s": 1.6,
+          "t": {
+            "en": "MYTH: CALCIUM",
+            "es": "MITO: CALCIO",
+            "fr": "MYTHE : CALCIUM",
+            "ja": "カルシウム不足は誤解"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "The usual cause is a small *knock* to the base of the nail, often one you *don't even remember*.",
+        "es": "La causa habitual es un pequeño *golpe* en la base de la uña, muchas veces uno que *ni recuerdas*.",
+        "fr": "La cause habituelle : un petit *choc* à la base de l'ongle, souvent un choc dont tu *ne te souviens même pas*.",
+        "ja": "よくある原因は、爪の根もとへの小さな*ぶつけ*。*覚えていない*ほど軽いものがほとんどです。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#ffd166' stroke='#1d1d1d' stroke-width='9' d='M 300 1090 L 300 640 Q 300 470 440 470 Q 580 470 580 640 L 580 1090'/><path class='p' data-s='0.3' data-d='0.3' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='7' d='M 350 580 Q 350 515 440 515 Q 530 515 530 580 L 530 770 Q 440 800 350 770 Z'/><path class='d' data-s='0.5' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='6' d='M 355 790 Q 440 825 525 790'/><path class='p' data-s='0.8' data-d='0.3' fill='#8d99ae' stroke='#1d1d1d' stroke-width='8' d='M 640 820 L 960 700 L 990 780 L 670 900 Z'/><path class='d' data-s='1.2' data-d='0.4' fill='none' stroke='#e63946' stroke-width='10' stroke-linecap='round' d='M 330 820 l -60 -20 M 330 870 l -70 20 M 440 900 l 0 70 M 560 900 l 40 60'/><circle class='p' data-s='1.5' data-d='0.3' cx='440' cy='795' r='22' fill='#e63946' opacity='0.8'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 92,
+          "color": "#e63946",
+          "s": 1.7,
+          "t": {
+            "en": "SMALL KNOCK",
+            "es": "PEQUEÑO GOLPE",
+            "fr": "PETIT CHOC",
+            "ja": "軽くぶつける"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "The bump disturbs the *nail root*, so a few new nail cells form *unevenly*, and they look *white*.",
+        "es": "El golpe altera la *raíz de la uña*: algunas células nuevas se forman *irregulares* y se ven *blancas*.",
+        "fr": "Le choc perturbe la *racine de l'ongle* : quelques nouvelles cellules se forment *de travers*, et paraissent *blanches*.",
+        "ja": "衝撃で*爪の根もと*が乱れ、新しい爪の細胞の一部が*不ぞろい*にでき、*白く*見えるのです。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='9' d='M 360 500 L 720 500 L 720 1000 L 360 1000 Z'/><path class='f' data-s='0.5' data-d='0.4' data-o='0.7' fill='#e63946' opacity='0' d='M 360 900 L 720 900 L 720 1000 L 360 1000 Z'/><path class='d' data-s='0.4' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='7' stroke-dasharray='16 12' d='M 360 900 L 720 900'/><ellipse class='p' data-s='1.0' data-d='0.2' cx='460' cy='850' rx='22' ry='13' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='5'/><ellipse class='p' data-s='1.15' data-d='0.2' cx='560' cy='800' rx='22' ry='13' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='5'/><ellipse class='p' data-s='1.3' data-d='0.2' cx='640' cy='860' rx='22' ry='13' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='5'/><ellipse class='p' data-s='1.45' data-d='0.2' cx='500' cy='740' rx='22' ry='13' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='5'/><path class='d' data-s='1.8' data-d='0.5' fill='none' stroke='#3a86c8' stroke-width='12' stroke-linecap='round' d='M 840 960 L 840 560 M 800 610 L 840 560 L 880 610'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 92,
+          "color": "#e63946",
+          "s": 1.8,
+          "t": {
+            "en": "NAIL ROOT",
+            "es": "RAÍZ DE LA UÑA",
+            "fr": "RACINE DE L'ONGLE",
+            "ja": "爪の根もと"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "They're *harmless* and *grow out* with the nail. A fingernail takes around *6 months* to fully regrow.",
+        "es": "Son *inofensivas* y *se van* al crecer la uña. Una uña de la mano tarda unos *6 meses* en renovarse.",
+        "fr": "Elles sont *sans danger* et *partent* avec la pousse de l'ongle. Un ongle de main met environ *6 mois* à se renouveler.",
+        "ja": "*害はなく*、爪がのびると*消えていきます*。手の爪が生えかわるのは約*6か月*です。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.3' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='7' d='M 160 620 Q 160 560 240 560 Q 320 560 320 620 L 320 900 L 160 900 Z'/><ellipse class='p' data-s='0.2' data-d='0.2' cx='240' cy='850' rx='22' ry='13' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='5'/><path class='p' data-s='0.5' data-d='0.3' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='7' d='M 460 620 Q 460 560 540 560 Q 620 560 620 620 L 620 900 L 460 900 Z'/><ellipse class='p' data-s='0.7' data-d='0.2' cx='540' cy='720' rx='22' ry='13' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='5'/><path class='p' data-s='1.0' data-d='0.3' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='7' d='M 760 620 Q 760 560 840 560 Q 920 560 920 620 L 920 900 L 760 900 Z'/><path class='d' data-s='0.4' data-d='0.3' fill='none' stroke='#3a86c8' stroke-width='10' stroke-linecap='round' d='M 345 740 L 425 740 M 400 715 L 425 740 L 400 765 M 645 740 L 725 740 M 700 715 L 725 740 L 700 765'/><path class='d' data-s='1.4' data-d='0.4' fill='none' stroke='#2a9d8f' stroke-width='14' stroke-linecap='round' d='M 790 470 L 830 510 L 900 430'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#2a9d8f",
+          "s": 1.8,
+          "t": {
+            "en": "GROWS OUT",
+            "es": "DESAPARECEN",
+            "fr": "ÇA PART",
+            "ja": "のびて消える"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 7,
+      "caption": {
+        "en": "See a doctor if a *whole nail* turns white, white *bands* cross *several nails*, or nails get *thick* or *crumbly*.",
+        "es": "Consulta al médico si *toda la uña* se pone blanca, salen *franjas* blancas en *varias uñas*, o se vuelven *gruesas* o *quebradizas*.",
+        "fr": "Consulte un médecin si *tout l'ongle* blanchit, si des *bandes* blanches traversent *plusieurs ongles*, ou s'ils deviennent *épais* ou *friables*.",
+        "ja": "*爪全体*が白くなる、*何本もの爪*に白い*帯*が出る、爪が*厚く*もろくなるときは受診を。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#ffd166' stroke='#1d1d1d' stroke-width='9' d='M 200 1090 L 200 640 Q 200 470 340 470 Q 480 470 480 640 L 480 1090'/><path class='p' data-s='0.3' data-d='0.3' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='7' d='M 250 580 Q 250 515 340 515 Q 430 515 430 580 L 430 770 Q 340 800 250 770 Z'/><path class='d' data-s='0.5' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='6' d='M 255 790 Q 340 825 425 790'/><path class='d' data-s='0.8' data-d='0.7' fill='none' stroke='#1d1d1d' stroke-width='10' d='M 640 560 L 950 560 L 950 930 L 640 930 Z'/><path class='p' data-s='1.3' data-d='0.4' fill='#e63946' d='M 765 620 L 825 620 L 825 715 L 920 715 L 920 775 L 825 775 L 825 870 L 765 870 L 765 775 L 670 775 L 670 715 L 765 715 Z'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 2.0,
+          "t": {
+            "en": "SEE A DOCTOR",
+            "es": "VE AL MÉDICO",
+            "fr": "CONSULTE",
+            "ja": "受診を"
+          }
+        }
+      ]
+    }
+  ]
+}

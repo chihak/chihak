@@ -1,0 +1,212 @@
+{
+  "id": "ep52-bruise",
+  "title": {
+    "en": "What Really Happens When You Get a *Bruise*?",
+    "es": "¿Qué pasa realmente cuando te sale un *moratón*?",
+    "fr": "Que se passe-t-il vraiment quand tu as un *bleu* ?",
+    "ja": "*あざ*の色が変わるのはなぜ？"
+  },
+  "coverTime": 4.5,
+  "scenes": [
+    {
+      "dur": 5,
+      "caption": {
+        "en": "You *bump* your leg, and days later it turns *purple*, then *green*, then *yellow*. What really happens?",
+        "es": "Te das un *golpe* en la pierna y días después se pone *morada*, luego *verde* y luego *amarilla*. ¿Qué pasa realmente?",
+        "fr": "Tu te *cognes* la jambe, et quelques jours plus tard elle devient *violette*, puis *verte*, puis *jaune*. Que se passe-t-il vraiment ?",
+        "ja": "足を*ぶつけた*あと、あざが*紫*→*緑*→*黄色*に。なぜ？"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.5' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='9' d='M 330 380 Q 300 700 360 1060 L 560 1060 Q 600 700 560 380 Z'/><path class='p' data-s='0.4' data-d='0.4' fill='#a26b3b' stroke='#1d1d1d' stroke-width='9' d='M 700 620 L 940 620 L 940 700 L 700 700 Z M 720 700 L 760 700 L 760 1060 L 720 1060 Z'/><path class='d' data-s='0.9' data-d='0.4' fill='none' stroke='#e63946' stroke-width='10' stroke-linecap='round' d='M 600 640 L 670 600 M 600 680 L 680 690 M 590 720 L 650 770'/><ellipse class='f' data-s='1.4' data-d='0.5' data-o='1' opacity='0' cx='470' cy='670' rx='70' ry='55' fill='#6a4c93'/><ellipse class='f' data-s='1.4' data-d='0.5' data-o='0.6' opacity='0' cx='470' cy='670' rx='95' ry='78' fill='#8ab17d'/><ellipse class='f' data-s='1.4' data-d='0.5' data-o='0.9' opacity='0' cx='470' cy='670' rx='60' ry='45' fill='#6a4c93'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 120,
+          "color": "#e63946",
+          "s": 1.8,
+          "t": {
+            "en": "BUMP!",
+            "es": "¡PUM!",
+            "fr": "BOUM !",
+            "ja": "ゴツン！"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "The knock breaks tiny blood vessels called *capillaries* under your skin. Blood *leaks out*, but the skin stays *unbroken*.",
+        "es": "El golpe rompe vasitos sanguíneos llamados *capilares* bajo la piel. La sangre *se escapa*, pero la piel *no se rompe*.",
+        "fr": "Le choc casse de minuscules vaisseaux, les *capillaires*, sous la peau. Le sang *s'échappe*, mais la peau reste *intacte*.",
+        "ja": "衝撃で皮膚の下の*毛細血管*が切れ、血が*もれ出します*。皮膚は*破れません*。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='9' d='M 140 480 L 940 480 L 940 600 L 140 600 Z'/><path class='p' data-s='0.2' data-d='0.4' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='9' d='M 140 600 L 940 600 L 940 1060 L 140 1060 Z'/><path class='d' data-s='0.5' data-d='0.5' fill='none' stroke='#c1121f' stroke-width='26' stroke-linecap='round' d='M 170 800 L 470 800 M 610 800 L 910 800'/><path class='d' data-s='0.9' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='8' d='M 470 770 L 490 800 L 470 830 M 610 770 L 590 800 L 610 830'/><circle class='p' data-s='1.1' data-d='0.2' cx='540' cy='740' r='22' fill='#c1121f' stroke='#1d1d1d' stroke-width='5'/><circle class='p' data-s='1.2' data-d='0.2' cx='510' cy='880' r='26' fill='#c1121f' stroke='#1d1d1d' stroke-width='5'/><circle class='p' data-s='1.3' data-d='0.2' cx='585' cy='930' r='20' fill='#c1121f' stroke='#1d1d1d' stroke-width='5'/><circle class='p' data-s='1.4' data-d='0.2' cx='450' cy='700' r='16' fill='#c1121f' stroke='#1d1d1d' stroke-width='5'/><path class='d' data-s='1.6' data-d='0.4' fill='none' stroke='#2a9d8f' stroke-width='12' stroke-linecap='round' d='M 470 420 L 520 460 L 610 380'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 1.8,
+          "t": {
+            "en": "LEAK!",
+            "es": "¡FUGA!",
+            "fr": "FUITE !",
+            "ja": "もれる！"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 5.5,
+      "caption": {
+        "en": "That trapped blood shows through your skin as a *red* or *blue-purple* patch. That's a *fresh bruise*.",
+        "es": "Esa sangre atrapada se ve a través de la piel como una mancha *roja* o *morada*. Es un *moratón reciente*.",
+        "fr": "Ce sang piégé se voit à travers la peau : une tache *rouge* ou *bleu-violet*. C'est un *bleu tout frais*.",
+        "ja": "その血が*赤*や*青紫*に透けて見えるのが、*できたてのあざ*です。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.5' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='9' d='M 140 520 Q 540 440 940 520 L 940 980 Q 540 1060 140 980 Z'/><path class='f' data-s='0.5' data-d='0.5' data-o='0.9' opacity='0' fill='#c1121f' d='M 420 660 Q 560 590 680 680 Q 760 790 650 870 Q 520 930 410 850 Q 330 760 420 660 Z'/><path class='f' data-s='1.0' data-d='0.6' data-o='0.95' opacity='0' fill='#6a4c93' d='M 440 680 Q 560 620 660 700 Q 720 790 640 850 Q 530 900 440 840 Q 380 770 440 680 Z'/><path class='d' data-s='1.6' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='6' stroke-dasharray='12 10' d='M 410 850 Q 330 760 420 660'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#6a4c93",
+          "s": 1.8,
+          "t": {
+            "en": "PURPLE",
+            "es": "MORADO",
+            "fr": "VIOLET",
+            "ja": "青紫"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "Then clean-up cells move in. They break down *hemoglobin*, the red pigment in blood, into *green biliverdin*.",
+        "es": "Luego llegan células limpiadoras. Descomponen la *hemoglobina*, el pigmento rojo de la sangre, en *biliverdina verde*.",
+        "fr": "Puis des cellules nettoyeuses arrivent. Elles dégradent l'*hémoglobine*, le pigment rouge du sang, en *biliverdine verte*.",
+        "ja": "次に*おそうじ細胞*が、赤い色素*ヘモグロビン*を*緑色のビリベルジン*に分解します。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.5' fill='#6a4c93' stroke='#1d1d1d' stroke-width='9' d='M 300 640 Q 540 500 780 640 Q 880 800 760 930 Q 540 1040 320 930 Q 200 800 300 640 Z'/><path class='f' data-s='1.3' data-d='0.8' data-o='0.85' opacity='0' fill='#8ab17d' d='M 300 640 Q 540 500 780 640 Q 880 800 760 930 Q 540 1040 320 930 Q 200 800 300 640 Z'/><circle class='p' data-s='0.5' data-d='0.3' cx='420' cy='720' r='60' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='7'/><circle class='p' data-s='0.7' data-d='0.3' cx='640' cy='790' r='60' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='7'/><circle class='p' data-s='0.9' data-d='0.3' cx='500' cy='900' r='55' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='7'/><path class='d' data-s='1.1' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='7' d='M 400 705 L 400 720 M 440 705 L 440 720 M 620 775 L 620 790 M 660 775 L 660 790 M 480 885 L 480 900 M 520 885 L 520 900'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#2a9d8f",
+          "s": 1.8,
+          "t": {
+            "en": "GREEN",
+            "es": "VERDE",
+            "fr": "VERT",
+            "ja": "緑"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "Next it turns into *yellow-brown bilirubin*, which is slowly cleared away. Most bruises fade in about *two weeks*.",
+        "es": "Después pasa a *bilirrubina amarillo-marrón*, que se elimina poco a poco. La mayoría de los moratones desaparecen en unas *dos semanas*.",
+        "fr": "Ensuite, elle devient de la *bilirubine jaune-brun*, éliminée peu à peu. La plupart des bleus disparaissent en *deux semaines* environ.",
+        "ja": "さらに*黄褐色のビリルビン*になって片づけられ、多くは*約2週間*で消えます。"
+      },
+      "svg": "<circle class='p' data-s='0' data-d='0.3' cx='200' cy='760' r='85' fill='#6a4c93' stroke='#1d1d1d' stroke-width='8'/><circle class='p' data-s='0.4' data-d='0.3' cx='420' cy='760' r='85' fill='#8ab17d' stroke='#1d1d1d' stroke-width='8'/><circle class='p' data-s='0.8' data-d='0.3' cx='640' cy='760' r='85' fill='#e9c46a' stroke='#1d1d1d' stroke-width='8'/><circle class='p' data-s='1.2' data-d='0.3' cx='860' cy='760' r='85' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='8' stroke-dasharray='14 10'/><path class='d' data-s='0.2' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='8' d='M 290 760 L 330 760 M 510 760 L 550 760 M 730 760 L 770 760'/><path class='d' data-s='1.5' data-d='0.4' fill='none' stroke='#2a9d8f' stroke-width='12' stroke-linecap='round' d='M 825 760 L 850 790 L 900 725'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#2a9d8f",
+          "s": 1.8,
+          "t": {
+            "en": "~2 WEEKS",
+            "es": "~2 SEMANAS",
+            "fr": "~2 SEMAINES",
+            "ja": "約2週間"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "To help it heal, hold a *wrapped ice pack* on it for up to *20 minutes*, a few times a day, and *raise* it if you can.",
+        "es": "Para ayudar, pon una *bolsa de hielo envuelta* hasta *20 minutos*, varias veces al día, y *eleva* la zona si puedes.",
+        "fr": "Pour aider, pose une *poche de glace enveloppée* jusqu'à *20 minutes*, plusieurs fois par jour, et *surélève* la zone si possible.",
+        "ja": "*タオルで包んだ保冷剤*を*最大20分*、1日数回当て、*高く上げましょう*。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9' d='M 150 940 Q 140 860 240 860 L 560 860 Q 640 860 630 940 Z'/><path class='p' data-s='0.3' data-d='0.5' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='9' d='M 180 820 L 900 640 L 930 740 L 210 920 Z'/><ellipse class='p' data-s='0.6' data-d='0.3' cx='560' cy='760' rx='60' ry='35' fill='#8ab17d' stroke='#1d1d1d' stroke-width='6' transform='rotate(-14 560 760)'/><path class='p' data-s='0.9' data-d='0.4' fill='#3a86c8' stroke='#1d1d1d' stroke-width='8' d='M 470 650 L 640 610 L 665 700 L 495 740 Z'/><path class='d' data-s='1.1' data-d='0.3' fill='none' stroke='#fbfaf5' stroke-width='6' d='M 520 670 L 545 690 M 580 655 L 605 675'/><path class='d' data-s='1.4' data-d='0.4' fill='none' stroke='#2a9d8f' stroke-width='12' stroke-linecap='round' d='M 820 560 L 820 420 M 780 460 L 820 415 L 860 460'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 90,
+          "color": "#3a86c8",
+          "s": 1.8,
+          "t": {
+            "en": "COLD + RAISE",
+            "es": "FRÍO + ELEVAR",
+            "fr": "FROID + SURÉLEVER",
+            "ja": "冷やす＋上げる"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 7,
+      "caption": {
+        "en": "See a doctor if you bruise *easily for no clear reason*, a bruise is *very painful or swollen*, or it isn't better after *two weeks*.",
+        "es": "Ve al médico si te salen moratones *con facilidad sin motivo*, si uno está *muy dolorido o hinchado*, o si no mejora en *dos semanas*.",
+        "fr": "Consulte si tu as des bleus *facilement sans raison*, si un bleu est *très douloureux ou gonflé*, ou s'il ne va pas mieux après *deux semaines*.",
+        "ja": "*理由なくあざができやすい*、*強い痛みや腫れ*がある、*2週間たっても良くならない*なら受診を。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.5' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='9' d='M 160 520 L 520 520 L 520 1000 L 160 1000 Z'/><circle class='p' data-s='0.3' data-d='0.2' cx='260' cy='620' r='34' fill='#6a4c93' stroke='#1d1d1d' stroke-width='5'/><circle class='p' data-s='0.4' data-d='0.2' cx='420' cy='700' r='28' fill='#6a4c93' stroke='#1d1d1d' stroke-width='5'/><circle class='p' data-s='0.5' data-d='0.2' cx='300' cy='820' r='38' fill='#6a4c93' stroke='#1d1d1d' stroke-width='5'/><circle class='p' data-s='0.6' data-d='0.2' cx='430' cy='910' r='30' fill='#6a4c93' stroke='#1d1d1d' stroke-width='5'/><path class='d' data-s='0.8' data-d='0.7' fill='none' stroke='#1d1d1d' stroke-width='10' d='M 620 560 L 930 560 L 930 930 L 620 930 Z'/><path class='p' data-s='1.3' data-d='0.4' fill='#e63946' d='M 745 620 L 805 620 L 805 715 L 900 715 L 900 775 L 805 775 L 805 870 L 745 870 L 745 775 L 650 775 L 650 715 L 745 715 Z'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 2.0,
+          "t": {
+            "en": "SEE A DOCTOR",
+            "es": "VE AL MÉDICO",
+            "fr": "CONSULTE",
+            "ja": "受診を"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "Take *blood thinners* and hit your *head*? Or think a bone might be *broken*? Get *urgent help*.",
+        "es": "¿Tomas *anticoagulantes* y te diste un golpe en la *cabeza*? ¿O crees que hay un *hueso roto*? Busca *ayuda urgente*.",
+        "fr": "Tu prends des *anticoagulants* et tu t'es cogné la *tête* ? Ou tu penses avoir un *os cassé* ? Va aux *urgences*.",
+        "ja": "*血液をサラサラにする薬*を飲んでいて*頭を打った*、*骨折*が疑われるなら*すぐ救急へ*。"
+      },
+      "svg": "<circle class='p' data-s='0' data-d='0.4' cx='330' cy='740' r='160' fill='#ffd166' stroke='#1d1d1d' stroke-width='9'/><path class='d' data-s='0.3' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='9' d='M 270 720 L 270 745 M 390 720 L 390 745 M 280 820 Q 330 795 380 820'/><ellipse class='p' data-s='0.5' data-d='0.3' cx='270' cy='600' rx='55' ry='35' fill='#6a4c93' stroke='#1d1d1d' stroke-width='6'/><path class='d' data-s='0.6' data-d='0.3' fill='none' stroke='#e63946' stroke-width='9' stroke-linecap='round' d='M 220 540 L 190 500 M 280 530 L 285 485 M 330 545 L 360 505'/><path class='p' data-s='0.9' data-d='0.4' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8' d='M 660 640 L 820 640 L 820 940 L 660 940 Z'/><path class='p' data-s='1.0' data-d='0.3' fill='#e63946' stroke='#1d1d1d' stroke-width='7' d='M 645 580 L 835 580 L 835 640 L 645 640 Z'/><circle class='p' data-s='1.2' data-d='0.2' cx='740' cy='790' r='30' fill='#3a86c8' stroke='#1d1d1d' stroke-width='5'/><path class='d' data-s='1.4' data-d='0.4' fill='none' stroke='#e63946' stroke-width='14' stroke-linecap='round' d='M 900 600 L 900 820 M 900 880 L 900 885'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 1.8,
+          "t": {
+            "en": "URGENT HELP",
+            "es": "AYUDA URGENTE",
+            "fr": "URGENCES",
+            "ja": "すぐ救急へ"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+1
+00:00:00,250 --> 00:00:04,303
+A young doctor gulps down a glass of broth, swarming with stomach bacteria.
+
+2
+00:00:04,423 --> 00:00:07,645
+On purpose. Perth, Australia, 1984.
+
+3
+00:00:07,765 --> 00:00:12,906
+Barry Marshall is thirty-two. Every doctor knows ulcers come from stress and stomach acid.
+
+4
+00:00:13,026 --> 00:00:18,039
+But pathologist Robin Warren keeps finding spiral bacteria in inflamed stomachs.
+
+5
+00:00:18,159 --> 00:00:21,807
+Marshall is sure the bug is the cause. Almost nobody believes him.
+
+6
+00:00:21,927 --> 00:00:26,194
+The bacteria won't take hold in lab animals, and he can't test it on patients.
+
+7
+00:00:26,314 --> 00:00:30,858
+So he tests it on himself. He doesn't ask the hospital. He doesn't even tell his wife.
+
+8
+00:00:30,978 --> 00:00:34,434
+Within days, he's vomiting every morning, and his breath is foul.
+
+9
+00:00:34,554 --> 00:00:39,887
+On day ten, a scope down his throat finds his stomach inflamed, and full of the same bacteria.
+
+10
+00:00:40,007 --> 00:00:43,250
+He never gets an ulcer. Antibiotics clear the infection.
+
+11
+00:00:43,370 --> 00:00:47,594
+But he's shown the bug can inflame a healthy stomach, the first step towards an ulcer.
+
+12
+00:00:47,714 --> 00:00:49,911
+Many doctors stay sceptical for years.
+
+13
+00:00:50,031 --> 00:00:53,551
+In 2005, Marshall and Warren share the Nobel Prize.
+
+14
+00:00:53,671 --> 00:00:58,813
+Today, most stomach ulcers can be cured with antibiotics, not a lifetime of antacids.
+

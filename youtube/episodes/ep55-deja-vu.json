@@ -1,0 +1,187 @@
+{
+  "id": "ep55-deja-vu",
+  "title": {
+    "en": "What Really Happens During *Déjà Vu*?",
+    "es": "¿Qué pasa de verdad con el *déjà vu*?",
+    "fr": "Que se passe-t-il vraiment pendant un *déjà-vu* ?",
+    "ja": "*デジャヴ*の正体とは？"
+  },
+  "coverTime": 4.5,
+  "scenes": [
+    {
+      "dur": 5,
+      "caption": {
+        "en": "You walk into a room and think: *I've lived this before*... but you know you *haven't*. That's *déjà vu*.",
+        "es": "Entras en un cuarto y piensas: *esto ya lo viví*... pero sabes que *no*. Eso es el *déjà vu*.",
+        "fr": "Tu entres dans une pièce et tu penses : *j'ai déjà vécu ça*... mais tu sais que *non*. C'est le *déjà-vu*.",
+        "ja": "部屋に入った瞬間「*前にもこれ、あった*」…でも*そんなはずはない*。それが*デジャヴ*です。"
+      },
+      "svg": "<path class='d' data-s='0' data-d='0.5' fill='none' stroke='#1d1d1d' stroke-width='10' stroke-linecap='round' d='M 120 900 L 960 900'/><path class='p' data-s='0.2' data-d='0.4' fill='#a8dadc' stroke='#1d1d1d' stroke-width='8' d='M 640 420 L 860 420 L 860 900 L 640 900 Z'/><circle class='p' data-s='0.5' data-d='0.2' cx='690' cy='670' r='14' fill='#ffd166' stroke='#1d1d1d' stroke-width='5'/><circle class='p' data-s='0.6' data-d='0.3' cx='340' cy='520' r='80' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='8'/><path class='d' data-s='0.8' data-d='0.4' fill='none' stroke='#1d1d1d' stroke-width='12' stroke-linecap='round' d='M 340 600 L 340 760 M 340 650 L 270 720 M 340 650 L 410 720 M 340 760 L 290 890 M 340 760 L 390 890'/><circle class='p' data-s='1.0' data-d='0.1' cx='315' cy='510' r='8' fill='#1d1d1d'/><circle class='p' data-s='1.0' data-d='0.1' cx='365' cy='510' r='8' fill='#1d1d1d'/><path class='d' data-s='1.1' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='7' d='M 320 560 Q 340 545 360 560'/><path class='d' data-s='1.3' data-d='0.6' fill='none' stroke='#6a4c93' stroke-width='9' stroke-linecap='round' d='M 500 450 Q 550 420 570 460 Q 590 510 530 520 Q 460 520 460 460 Q 470 390 550 380 Q 630 380 630 460'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 1.8,
+          "t": {
+            "en": "DÉJÀ VU?!",
+            "es": "¿DÉJÀ VU?",
+            "fr": "DÉJÀ-VU ?!",
+            "ja": "デジャヴ！？"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "It's French for *\"already seen\"*. About *two in three* people get it, most often in their *teens and twenties*.",
+        "es": "En francés significa *\"ya visto\"*. Lo sienten *dos de cada tres* personas, sobre todo *adolescentes y jóvenes*.",
+        "fr": "Ça veut dire *« déjà vu »*, tout simplement. Environ *deux personnes sur trois* le vivent, surtout *ados et jeunes adultes*.",
+        "ja": "フランス語で*「すでに見た」*。*3人に2人*ほどが経験し、*10〜20代*に多いと言われます。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.5' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9' d='M 200 500 Q 540 330 880 500 Q 540 670 200 500 Z'/><circle class='p' data-s='0.4' data-d='0.3' cx='540' cy='500' r='95' fill='#2a9d8f' stroke='#1d1d1d' stroke-width='8'/><circle class='p' data-s='0.6' data-d='0.2' cx='540' cy='500' r='40' fill='#1d1d1d'/><circle class='p' data-s='0.90' data-d='0.2' cx='300' cy='820' r='60' fill='#ffd166' stroke='#1d1d1d' stroke-width='8'/><path class='p' data-s='0.95' data-d='0.2' fill='#ffd166' stroke='#1d1d1d' stroke-width='8' d='M 220 1000 Q 220 900 300 900 Q 380 900 380 1000 Z'/><circle class='p' data-s='1.05' data-d='0.2' cx='540' cy='820' r='60' fill='#ffd166' stroke='#1d1d1d' stroke-width='8'/><path class='p' data-s='1.10' data-d='0.2' fill='#ffd166' stroke='#1d1d1d' stroke-width='8' d='M 460 1000 Q 460 900 540 900 Q 620 900 620 1000 Z'/><circle class='p' data-s='1.20' data-d='0.2' cx='780' cy='820' r='60' fill='#d9d9d9' stroke='#1d1d1d' stroke-width='8'/><path class='p' data-s='1.25' data-d='0.2' fill='#d9d9d9' stroke='#1d1d1d' stroke-width='8' d='M 700 1000 Q 700 900 780 900 Q 860 900 860 1000 Z'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 90,
+          "color": "#6a4c93",
+          "s": 1.8,
+          "t": {
+            "en": "ALREADY SEEN",
+            "es": "YA VISTO",
+            "fr": "DÉJÀ VU",
+            "ja": "すでに見た"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "Scientists *aren't sure* why. One idea: your brain's *\"this is familiar\"* signal fires *without* a real memory behind it.",
+        "es": "Los científicos *no están seguros*. Una idea: la señal de *\"esto me suena\"* se activa *sin* un recuerdo real detrás.",
+        "fr": "Les scientifiques *ne sont pas sûrs*. Une idée : le signal *« ça m'est familier »* s'allume *sans* vrai souvenir derrière.",
+        "ja": "原因は*はっきりしていません*。一説では、脳の*「見覚えがある」信号*が、*本当の記憶なしに*働いてしまうのだとか。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.6' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='9' d='M 260 640 Q 220 440 400 400 Q 520 320 650 400 Q 830 420 810 600 Q 840 760 660 780 Q 520 840 400 780 Q 230 760 260 640 Z'/><path class='d' data-s='0.5' data-d='0.5' fill='none' stroke='#1d1d1d' stroke-width='7' d='M 400 480 Q 460 530 420 600 M 540 440 Q 590 520 530 580 Q 500 640 560 700 M 680 500 Q 640 570 700 640'/><path class='p' data-s='0.9' data-d='0.3' fill='#ffd166' stroke='#1d1d1d' stroke-width='7' d='M 890 330 L 830 460 L 890 460 L 850 570 L 980 420 L 915 420 L 960 330 Z'/><path class='p' data-s='1.2' data-d='0.3' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='7' stroke-dasharray='16 12' d='M 400 900 L 680 900 L 680 1060 L 400 1060 Z'/><path class='d' data-s='1.5' data-d='0.3' fill='none' stroke='#e63946' stroke-width='12' stroke-linecap='round' d='M 470 940 L 610 1020 M 610 940 L 470 1020'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 90,
+          "color": "#e63946",
+          "s": 1.8,
+          "t": {
+            "en": "FALSE ALARM",
+            "es": "FALSA ALARMA",
+            "fr": "FAUSSE ALERTE",
+            "ja": "誤作動"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "Another idea: the place *resembles* somewhere you've been but *forgot*, like a room with a *similar layout*.",
+        "es": "Otra idea: el lugar *se parece* a uno que *olvidaste*, como un cuarto con una *distribución similar*.",
+        "fr": "Autre idée : l'endroit *ressemble* à un lieu que tu as *oublié*, comme une pièce *agencée pareil*.",
+        "ja": "別の説：今いる場所が、*忘れてしまった*どこかと*配置が似ている*のかもしれません。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8' d='M 110 420 L 470 420 L 470 780 L 110 780 Z'/><path class='p' data-s='0.3' data-d='0.3' fill='#e76f51' stroke='#1d1d1d' stroke-width='7' d='M 150 680 L 290 680 L 290 780 L 150 780 Z'/><path class='p' data-s='0.4' data-d='0.3' fill='#a8dadc' stroke='#1d1d1d' stroke-width='7' d='M 330 480 L 430 480 L 430 580 L 330 580 Z'/><path class='p' data-s='0.8' data-d='0.4' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8' d='M 610 420 L 970 420 L 970 780 L 610 780 Z'/><path class='p' data-s='1.1' data-d='0.3' fill='#2a9d8f' stroke='#1d1d1d' stroke-width='7' d='M 650 680 L 790 680 L 790 780 L 650 780 Z'/><path class='p' data-s='1.2000000000000002' data-d='0.3' fill='#a8dadc' stroke='#1d1d1d' stroke-width='7' d='M 830 480 L 930 480 L 930 580 L 830 580 Z'/><path class='d' data-s='1.4' data-d='0.3' fill='none' stroke='#6a4c93' stroke-width='14' stroke-linecap='round' d='M 500 900 L 580 900 M 500 940 L 580 940'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 90,
+          "color": "#2a9d8f",
+          "s": 1.8,
+          "t": {
+            "en": "LOOKS SIMILAR",
+            "es": "SE PARECE",
+            "fr": "ÇA RESSEMBLE",
+            "ja": "似ている"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "Many scientists think your brain is *checking its memory* and *catching the error*. That's why you *know* it's not real.",
+        "es": "Muchos científicos creen que el cerebro *revisa su memoria* y *detecta el error*. Por eso *sabes* que no es real.",
+        "fr": "Beaucoup de scientifiques pensent que le cerveau *vérifie sa mémoire* et *repère l'erreur*. D'où le fait que tu *sais* que c'est faux.",
+        "ja": "脳が*記憶をチェック*して*間違いに気づいている*、と考える研究者も多いです。だから*本当じゃない*とわかるのです。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.6' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='9' d='M 260 640 Q 220 440 400 400 Q 520 320 650 400 Q 830 420 810 600 Q 840 760 660 780 Q 520 840 400 780 Q 230 760 260 640 Z'/><path class='d' data-s='0.5' data-d='0.5' fill='none' stroke='#1d1d1d' stroke-width='7' d='M 400 480 Q 460 530 420 600 M 540 440 Q 590 520 530 580 Q 500 640 560 700 M 680 500 Q 640 570 700 640'/><circle class='p' data-s='0.9' data-d='0.3' cx='880' cy='420' r='80' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9'/><path class='d' data-s='1.1' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='14' stroke-linecap='round' d='M 935 480 L 1000 550'/><path class='d' data-s='1.4' data-d='0.4' fill='none' stroke='#2a9d8f' stroke-width='16' stroke-linecap='round' d='M 410 960 L 490 1030 L 670 880'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#2a9d8f",
+          "s": 1.8,
+          "t": {
+            "en": "FACT-CHECK",
+            "es": "VERIFICADO",
+            "fr": "VÉRIFIÉ",
+            "ja": "チェック中"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "It's *harmless*, lasts just *a few seconds*, and may happen more when you're *tired* or *stressed*.",
+        "es": "Es *inofensivo*, dura *unos segundos* y puede aparecer más si estás *cansado* o *estresado*.",
+        "fr": "C'est *sans danger*, ça dure *quelques secondes*, et ça arrive peut-être plus quand tu es *fatigué* ou *stressé*.",
+        "ja": "*害はなく*、続くのは*数秒*だけ。*疲れ*や*ストレス*があると起こりやすいとも言われます。"
+      },
+      "svg": "<circle class='p' data-s='0' data-d='0.4' cx='540' cy='600' r='200' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='10'/><path class='d' data-s='0.4' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='10' stroke-linecap='round' d='M 540 600 L 540 470 M 540 600 L 630 650'/><path class='p' data-s='0.7' data-d='0.4' fill='#2a9d8f' fill-opacity='0.5' stroke='#1d1d1d' stroke-width='6' d='M 540 600 L 540 400 A 200 200 0 0 1 657 438 Z'/><path class='d' data-s='1.1' data-d='0.4' fill='none' stroke='#6a4c93' stroke-width='8' d='M 170 900 L 230 900 L 170 960 L 230 960 M 250 830 L 290 830 L 250 870 L 290 870'/><path class='d' data-s='1.3' data-d='0.5' fill='none' stroke='#e63946' stroke-width='10' stroke-linecap='round' d='M 760 860 L 800 920 L 840 860 L 880 920 L 920 860'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#2a9d8f",
+          "s": 1.8,
+          "t": {
+            "en": "HARMLESS",
+            "es": "INOFENSIVO",
+            "fr": "SANS DANGER",
+            "ja": "害はない"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 7,
+      "caption": {
+        "en": "See a doctor if it's *very frequent*, or comes with *blank spells*, odd *smells or tastes*, or *confusion*. It can be a type of *seizure*.",
+        "es": "Ve al médico si es *muy frecuente* o viene con *ausencias*, *olores o sabores* raros o *confusión*. Puede ser un tipo de *crisis epiléptica*.",
+        "fr": "Consulte si c'est *très fréquent*, ou avec des *absences*, des *odeurs ou goûts* bizarres, ou de la *confusion*. Ça peut être une *crise d'épilepsie*.",
+        "ja": "*とても頻繁*、または*意識がとぶ*、変な*におい・味*、*混乱*をともなうなら受診を。*てんかん発作*の一種のことも。"
+      },
+      "svg": "<path class='d' data-s='0' data-d='0.7' fill='none' stroke='#1d1d1d' stroke-width='10' d='M 620 560 L 930 560 L 930 930 L 620 930 Z'/><path class='p' data-s='0.6' data-d='0.4' fill='#e63946' d='M 745 620 L 805 620 L 805 715 L 900 715 L 900 775 L 805 775 L 805 870 L 745 870 L 745 775 L 650 775 L 650 715 L 745 715 Z'/><circle class='p' data-s='0.9' data-d='0.3' cx='320' cy='650' r='120' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='9'/><path class='d' data-s='1.2' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' d='M 260 640 L 300 640 M 340 640 L 380 640 M 290 710 Q 320 700 350 715'/><path class='d' data-s='1.4' data-d='0.4' fill='none' stroke='#6a4c93' stroke-width='8' stroke-linecap='round' d='M 250 470 Q 280 430 320 470 Q 360 510 390 470'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 2.0,
+          "t": {
+            "en": "SEE A DOCTOR",
+            "es": "VE AL MÉDICO",
+            "fr": "CONSULTE",
+            "ja": "受診を"
+          }
+        }
+      ]
+    }
+  ]
+}

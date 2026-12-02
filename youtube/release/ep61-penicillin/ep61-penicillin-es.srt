@@ -1,0 +1,63 @@
+1
+00:00:00,250 --> 00:00:03,471
+Un moho arruinó su experimento y nos dio el primer antibiótico.
+
+2
+00:00:04,170 --> 00:00:05,211
+Londres, 1928.
+
+3
+00:00:05,211 --> 00:00:09,375
+Alexander Fleming vuelve de vacaciones a su laboratorio.
+
+4
+00:00:10,080 --> 00:00:12,014
+Una placa de bacterias tenía moho.
+
+5
+00:00:12,014 --> 00:00:14,176
+A su alrededor, no quedaban bacterias.
+
+6
+00:00:16,080 --> 00:00:19,259
+El moho producía algo que mataba bacterias: la penicilina.
+
+7
+00:00:22,080 --> 00:00:24,171
+Pero lo raro: no pudo purificarla.
+
+8
+00:00:24,171 --> 00:00:26,261
+Durante diez años, casi no se usó.
+
+9
+00:00:28,080 --> 00:00:33,157
+En 1940, el equipo de Florey y Chain en Oxford curó a ratones infectados.
+
+10
+00:00:34,580 --> 00:00:37,343
+En 1941, su primer paciente mejoró...
+
+11
+00:00:37,343 --> 00:00:39,060
+pero se acabó, y murió.
+
+12
+00:00:41,080 --> 00:00:45,968
+La producción en la Segunda Guerra Mundial salvó muchísimas vidas.
+
+13
+00:00:45,968 --> 00:00:47,672
+1945: Nobel compartido.
+
+14
+00:00:48,370 --> 00:00:49,474
+¿La ventana abierta?
+
+15
+00:00:49,474 --> 00:00:50,136
+Sin pruebas.
+
+16
+00:00:50,136 --> 00:00:52,786
+La espora quizá vino de un laboratorio de abajo.

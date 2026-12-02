@@ -1,0 +1,72 @@
+1
+00:00:00,250 --> 00:00:05,349
+Vienna, 1865. A doctor is being dragged into an asylum.
+
+2
+00:00:05,469 --> 00:00:08,541
+Eighteen years earlier, he told doctors to wash their hands.
+
+3
+00:00:08,661 --> 00:00:09,941
+And they never forgave him.
+
+4
+00:00:10,061 --> 00:00:16,183
+It's 1847. Ignaz Semmelweis works in Vienna's giant maternity hospital.
+
+5
+00:00:16,303 --> 00:00:20,186
+In the ward run by doctors, almost one mother in ten dies of fever.
+
+6
+00:00:20,306 --> 00:00:22,759
+In the ward run by midwives, far fewer do.
+
+7
+00:00:22,879 --> 00:00:25,077
+Some women would rather give birth in the street.
+
+8
+00:00:25,197 --> 00:00:29,165
+Then his friend Kolletschka is cut by a student's scalpel during an autopsy,
+
+9
+00:00:29,285 --> 00:00:30,991
+and dies of the very same fever.
+
+10
+00:00:31,111 --> 00:00:34,866
+Semmelweis sees it. Doctors walk straight from the corpses to the mothers.
+
+11
+00:00:34,986 --> 00:00:36,415
+Their hands are carrying death.
+
+12
+00:00:36,535 --> 00:00:38,498
+So he makes everyone scrub in chlorine.
+
+13
+00:00:38,618 --> 00:00:41,178
+Deaths in his ward drop to about one in a hundred.
+
+14
+00:00:41,298 --> 00:00:44,413
+But senior doctors refuse to believe they are the problem.
+
+15
+00:00:44,533 --> 00:00:48,031
+He loses his post, and writes furious letters calling them murderers.
+
+16
+00:00:48,151 --> 00:00:53,634
+In the asylum, guards beat him. Two weeks later, he dies at forty-seven, of an infected wound.
+
+17
+00:00:53,754 --> 00:00:56,143
+Within decades, germ theory proved him right.
+
+18
+00:00:56,263 --> 00:00:59,421
+Every time you wash your hands, you are finishing his argument.
+

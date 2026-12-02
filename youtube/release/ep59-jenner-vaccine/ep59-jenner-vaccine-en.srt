@@ -1,0 +1,55 @@
+1
+00:00:00,250 --> 00:00:03,365
+The first vaccine was tested on an 8-year-old boy.
+
+2
+00:00:04,060 --> 00:00:05,220
+England, 1796.
+
+3
+00:00:05,220 --> 00:00:11,100
+Country doctor Edward Jenner kept hearing a strange claim from farmers.
+
+4
+00:00:11,800 --> 00:00:16,877
+Milkmaids who caught mild cowpox from cows seemed protected from deadly smallpox.
+
+5
+00:00:17,800 --> 00:00:21,519
+He took fluid from a cowpox sore on milkmaid Sarah Nelmes' hand...
+
+6
+00:00:21,519 --> 00:00:23,773
+and scratched it into James Phipps' arm.
+
+7
+00:00:24,470 --> 00:00:26,767
+James got a mild fever, then recovered.
+
+8
+00:00:26,767 --> 00:00:28,417
+But here's the scary part...
+
+9
+00:00:30,970 --> 00:00:34,968
+In July, Jenner deliberately exposed him to smallpox itself.
+
+10
+00:00:34,968 --> 00:00:36,367
+James never got sick.
+
+11
+00:00:37,470 --> 00:00:41,922
+Testing on a child like that would never be allowed today.
+
+12
+00:00:41,922 --> 00:00:45,299
+But his 1798 book spread the idea worldwide.
+
+13
+00:00:46,000 --> 00:00:48,903
+Vaccine comes from Latin vacca: cow.
+
+14
+00:00:48,903 --> 00:00:52,613
+And in 1980, smallpox was declared eradicated.

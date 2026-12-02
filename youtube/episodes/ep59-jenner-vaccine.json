@@ -1,0 +1,217 @@
+{
+  "id": "ep59-jenner-vaccine",
+  "sources": [
+    "https://www.nlm.nih.gov/exhibition/smallpox/sp_vaccination.html",
+    "https://historyofvaccines.org/history/edward-jenner-frs-frcpe/timeline/",
+    "https://www.who.int/health-topics/smallpox"
+  ],
+  "title": {
+    "en": "The First Vaccine Was Tested on a *Boy*",
+    "es": "La primera vacuna se probó en un *niño*",
+    "fr": "Le premier vaccin testé sur un *enfant*",
+    "ja": "最初のワクチンは*少年*で試された"
+  },
+  "coverTime": 2.6,
+  "scenes": [
+    {
+      "dur": 3,
+      "caption": {
+        "en": "The first vaccine was tested on an *8-year-old boy*.",
+        "es": "La primera vacuna se probó en un *niño de 8 años*.",
+        "fr": "Le premier vaccin a été testé sur un *garçon de 8 ans*.",
+        "ja": "世界初のワクチンは*8歳の少年*で試された。"
+      },
+      "svg": "<circle class='p' data-s='0.0' data-d='0.25' cx='360' cy='600' r='62' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='8'/><path class='p' data-s='0.05' data-d='0.2' fill='#8a5a3b' stroke='#1d1d1d' stroke-width='7' d='M 298 590 Q 300 520 360 522 Q 420 520 422 590 Q 380 555 298 590 Z'/><path class='p' data-s='0.1' data-d='0.3' fill='#a8dadc' stroke='#1d1d1d' stroke-width='8' d='M 305 670 L 415 670 L 430 900 L 290 900 Z'/><path class='d' data-s='0.2' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='12' stroke-linecap='round' d='M 325 900 L 320 1000 M 395 900 L 400 1000'/><path class='d' data-s='0.25' data-d='0.3' fill='none' stroke='#f6c9a0' stroke-width='34' stroke-linecap='round' d='M 410 710 L 590 730'/><path class='d' data-s='0.25' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='6' stroke-linecap='round' d='M 415 692 L 592 712 M 415 728 L 590 748'/><circle class='p' data-s='0.3' data-d='0.1' cx='338' cy='595' r='7' fill='#1d1d1d'/><circle class='p' data-s='0.3' data-d='0.1' cx='382' cy='595' r='7' fill='#1d1d1d'/><path class='d' data-s='0.35' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='6' d='M 342 640 Q 360 626 378 640'/><path class='d' data-s='0.4' data-d='0.3' fill='none' stroke='#8d99ae' stroke-width='16' stroke-linecap='round' d='M 640 700 L 820 600'/><path class='d' data-s='0.4' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='5' d='M 640 691 L 820 591'/><path class='p' data-s='0.6' data-d='0.15' fill='#e63946' d='M 600 740 Q 590 760 600 775 Q 612 760 600 740 Z'/><path class='d' data-s='0.55' data-d='0.25' fill='none' stroke='#e63946' stroke-width='9' stroke-linecap='round' d='M 250 470 L 225 430 M 300 455 L 295 410 M 470 470 L 495 430'/><path class='p' data-s='0.2' data-d='0.25' fill='#1d1d1d' d='M 820 900 L 980 900 L 980 1000 L 820 1000 Z'/><text class='p' data-s='0.25' data-d='0.2' x='900' y='968' font-size='56' font-weight='800' text-anchor='middle' fill='#fbfaf5'>1796</text>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 104,
+          "color": "#e63946",
+          "s": 0.15,
+          "t": {
+            "en": "TESTED ON A KID?!",
+            "es": "¿PROBADA EN UN NIÑO?",
+            "fr": "TESTÉ SUR UN ENFANT ?!",
+            "ja": "8歳で人体実験!?"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 5.5,
+      "caption": {
+        "en": "England, *1796*. Country doctor *Edward Jenner* kept hearing a strange claim from farmers.",
+        "es": "Inglaterra, *1796*. El médico rural *Edward Jenner* oía una idea curiosa de los granjeros.",
+        "fr": "Angleterre, *1796*. Le médecin de campagne *Edward Jenner* entend une drôle d'idée chez les fermiers.",
+        "ja": "*1796年*イギリス。医師*ジェンナー*は、農民の不思議な話を聞きます。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9' d='M 110 940 L 110 640 L 300 520 L 490 640 L 490 940 Z'/><path class='d' data-s='0.3' data-d='0.4' fill='none' stroke='#1d1d1d' stroke-width='7' d='M 160 700 L 220 700 L 220 770 L 160 770 Z M 380 700 L 440 700 L 440 770 L 380 770 Z M 265 940 L 265 830 L 335 830 L 335 940'/><path class='d' data-s='0.2' data-d='0.4' fill='none' stroke='#2a9d8f' stroke-width='10' stroke-linecap='round' d='M 60 960 Q 300 930 540 960 Q 780 990 1020 960'/><circle class='p' data-s='0.5' data-d='0.25' cx='790' cy='560' r='70' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='8'/><path class='p' data-s='0.6' data-d='0.25' fill='#1d1d1d' d='M 735 495 L 745 380 L 835 380 L 845 495 Z M 700 488 L 880 488 L 880 508 L 700 508 Z'/><path class='p' data-s='0.65' data-d='0.2' fill='#e63946' d='M 745 400 L 835 400 L 837 422 L 743 422 Z'/><path class='p' data-s='0.65' data-d='0.3' fill='#3d405b' stroke='#1d1d1d' stroke-width='8' d='M 730 632 L 850 632 L 900 970 L 680 970 Z'/><path class='p' data-s='0.7' data-d='0.2' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='6' d='M 765 632 L 790 690 L 815 632 Z'/><circle class='p' data-s='0.8' data-d='0.1' cx='766' cy='555' r='7' fill='#1d1d1d'/><circle class='p' data-s='0.8' data-d='0.1' cx='814' cy='555' r='7' fill='#1d1d1d'/><path class='d' data-s='0.85' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='6' d='M 772 595 Q 790 609 808 595'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#1d1d1d",
+          "s": 1.2,
+          "t": {
+            "en": "ENGLAND, 1796",
+            "es": "INGLATERRA, 1796",
+            "fr": "ANGLETERRE, 1796",
+            "ja": "1796年 イギリス"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "*Milkmaids* who caught mild *cowpox* from cows seemed *protected* from deadly *smallpox*.",
+        "es": "Las *lecheras* que pillaban la leve *viruela bovina* parecían *protegidas* de la mortal *viruela*.",
+        "fr": "Les *trayeuses* qui attrapaient la *vaccine*, bénigne, semblaient *protégées* de la terrible *variole*.",
+        "ja": "牛から軽い*牛痘*にかかった*乳しぼりの女性*は、恐ろしい*天然痘*にかからないらしい。"
+      },
+      "svg": "<g transform='translate(90 560) scale(0.95)'><path class='d' data-s='0.2' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='12' stroke-linecap='round' d='M 60 120 L 60 260 M 130 130 L 130 260 M 300 130 L 300 260 M 370 120 L 370 260'/><ellipse class='p' data-s='0.0' data-d='0.3' cx='215' cy='70' rx='200' ry='105' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9'/><path class='p' data-s='0.1' data-d='0.2' fill='#1d1d1d' d='M 90 20 Q 140 -10 170 40 Q 140 90 100 60 Z M 250 60 Q 300 30 330 80 Q 290 130 255 105 Z'/><path class='p' data-s='0.15' data-d='0.25' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9' d='M 390 0 Q 400 -70 470 -60 Q 540 -50 530 30 Q 520 90 460 90 Q 400 80 390 0 Z'/><ellipse class='p' data-s='0.2' data-d='0.2' cx='490' cy='60' rx='45' ry='30' fill='#f4a6a6' stroke='#1d1d1d' stroke-width='7'/><path class='d' data-s='0.25' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='9' stroke-linecap='round' d='M 410 -50 Q 395 -95 420 -110 M 505 -55 Q 530 -95 510 -115'/><circle class='p' data-s='0.3' data-d='0.1' cx='450' cy='-10' r='8' fill='#1d1d1d'/><path class='d' data-s='0.3' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' d='M 20 40 Q -30 80 -10 150'/></g><path class='p' data-s='0.35' data-d='0.25' fill='#f4a6a6' stroke='#1d1d1d' stroke-width='7' d='M 250 712 Q 300 700 350 712 Q 345 760 300 765 Q 255 760 250 712 Z'/><circle class='p' data-s='0.45' data-d='0.1' cx='278' cy='738' r='11' fill='#e63946' stroke='#1d1d1d' stroke-width='3'/><circle class='p' data-s='0.48' data-d='0.1' cx='318' cy='732' r='11' fill='#e63946' stroke='#1d1d1d' stroke-width='3'/><circle class='p' data-s='0.51' data-d='0.1' cx='300' cy='752' r='11' fill='#e63946' stroke='#1d1d1d' stroke-width='3'/><circle class='p' data-s='0.55' data-d='0.25' cx='300' cy='738' r='80' fill='none' stroke='#e63946' stroke-width='7' stroke-dasharray='14 10'/><path class='p' data-s='0.7' data-d='0.3' fill='#2a9d8f' stroke='#1d1d1d' stroke-width='9' d='M 820 720 L 920 760 Q 920 900 820 960 Q 720 900 720 760 Z'/><path class='d' data-s='0.8999999999999999' data-d='0.3' fill='none' stroke='#fbfaf5' stroke-width='16' stroke-linecap='round' d='M 775 840 L 810 880 L 870 800'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 104,
+          "color": "#e63946",
+          "s": 1.0,
+          "t": {
+            "en": "COWPOX = SHIELD?",
+            "es": "¿ESCUDO BOVINO?",
+            "fr": "VACCINE = BOUCLIER ?",
+            "ja": "牛痘が盾に？"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "He took fluid from a cowpox sore on milkmaid *Sarah Nelmes*' hand... and scratched it into *James Phipps*' arm.",
+        "es": "Tomó líquido de una llaga en la mano de la lechera *Sarah Nelmes*... y lo raspó en el brazo de *James Phipps*.",
+        "fr": "Il prélève le liquide d'une pustule sur la main de la trayeuse *Sarah Nelmes*... et l'insère dans le bras de *James Phipps*.",
+        "ja": "乳しぼりの*サラ*の手の牛痘の液を、*ジェームズ*少年の腕の傷に入れました。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.3' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='8' d='M 90 560 L 260 520 Q 300 515 305 545 L 300 600 Q 295 630 260 630 L 90 640 Z'/><circle class='p' data-s='0.2' data-d='0.1' cx='220' cy='575' r='11' fill='#e63946' stroke='#1d1d1d' stroke-width='3'/><circle class='p' data-s='0.23' data-d='0.1' cx='250' cy='590' r='11' fill='#e63946' stroke='#1d1d1d' stroke-width='3'/><path class='d' data-s='0.4' data-d='0.3' fill='none' stroke='#8d99ae' stroke-width='16' stroke-linecap='round' d='M 300 560 L 470 620'/><path class='d' data-s='0.4' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='5' d='M 300 551 L 470 611'/><path class='d' data-s='0.5' data-d='0.4' fill='none' stroke='#e63946' stroke-width='8' stroke-dasharray='18 12' d='M 350 700 Q 520 760 600 850'/><path class='p' data-s='0.85' data-d='0.1' fill='#e63946' d='M 590 820 L 640 870 L 575 875 Z'/><circle class='p' data-s='0.3' data-d='0.25' cx='780' cy='620' r='62' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='8'/><path class='p' data-s='0.35' data-d='0.2' fill='#8a5a3b' stroke='#1d1d1d' stroke-width='7' d='M 718 610 Q 720 540 780 542 Q 840 540 842 610 Q 800 575 718 610 Z'/><path class='p' data-s='0.4' data-d='0.3' fill='#a8dadc' stroke='#1d1d1d' stroke-width='8' d='M 725 690 L 835 690 L 850 920 L 710 920 Z'/><path class='d' data-s='0.5' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='12' stroke-linecap='round' d='M 745 920 L 740 1020 M 815 920 L 820 1020'/><circle class='p' data-s='0.6' data-d='0.1' cx='758' cy='615' r='7' fill='#1d1d1d'/><circle class='p' data-s='0.6' data-d='0.1' cx='802' cy='615' r='7' fill='#1d1d1d'/><path class='d' data-s='0.6' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='6' d='M 762 660 Q 780 646 798 660'/><path class='d' data-s='0.6' data-d='0.3' fill='none' stroke='#f6c9a0' stroke-width='34' stroke-linecap='round' d='M 730 740 L 640 900'/><path class='d' data-s='0.6' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='6' d='M 712 725 L 622 885 M 748 755 L 658 915'/><path class='d' data-s='0.9' data-d='0.2' fill='none' stroke='#e63946' stroke-width='8' stroke-linecap='round' d='M 665 845 L 690 860 M 670 830 L 695 845'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 92,
+          "color": "#1d1d1d",
+          "s": 1.2,
+          "t": {
+            "en": "14 MAY 1796",
+            "es": "14 DE MAYO DE 1796",
+            "fr": "14 MAI 1796",
+            "ja": "1796年5月14日"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "James got a *mild fever*, then *recovered*. But here's the scary part...",
+        "es": "James tuvo *algo de fiebre* y se *recuperó*. Pero aquí viene lo inquietante...",
+        "fr": "James a eu un *peu de fièvre*, puis s'est *rétabli*. Mais voici le plus effrayant...",
+        "ja": "ジェームズは*少し熱*が出ましたが、すぐ*回復*。でも、怖いのはここからです…"
+      },
+      "svg": "<circle class='p' data-s='0.0' data-d='0.25' cx='400' cy='600' r='62' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='8'/><path class='p' data-s='0.05' data-d='0.2' fill='#8a5a3b' stroke='#1d1d1d' stroke-width='7' d='M 338 590 Q 340 520 400 522 Q 460 520 462 590 Q 420 555 338 590 Z'/><path class='p' data-s='0.1' data-d='0.3' fill='#a8dadc' stroke='#1d1d1d' stroke-width='8' d='M 345 670 L 455 670 L 470 900 L 330 900 Z'/><path class='d' data-s='0.2' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='12' stroke-linecap='round' d='M 365 900 L 360 1000 M 435 900 L 440 1000'/><circle class='p' data-s='0.3' data-d='0.1' cx='378' cy='595' r='7' fill='#1d1d1d'/><circle class='p' data-s='0.3' data-d='0.1' cx='422' cy='595' r='7' fill='#1d1d1d'/><path class='d' data-s='0.35' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='6' d='M 382 640 Q 400 626 418 640'/><path class='p' data-s='0.3' data-d='0.2' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='6' d='M 470 650 L 600 610 L 610 630 L 480 672 Z'/><circle class='p' data-s='0.35' data-d='0.1' cx='605' cy='620' r='14' fill='#e63946' stroke='#1d1d1d' stroke-width='5'/><path class='d' data-s='0.4' data-d='0.3' fill='none' stroke='#2a9d8f' stroke-width='7' stroke-linecap='round' d='M 300 520 Q 290 490 305 470 M 500 520 Q 515 490 500 470'/><text class='p' data-s='0.8' data-d='0.3' x='820' y='880' font-size='300' font-weight='800' text-anchor='middle' fill='#e63946'>?</text>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 92,
+          "color": "#1d1d1d",
+          "s": 1.0,
+          "t": {
+            "en": "JUST A MILD FEVER",
+            "es": "SOLO FIEBRE LEVE",
+            "fr": "JUSTE UN PEU DE FIÈVRE",
+            "ja": "軽い熱だけ"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "In *July*, Jenner deliberately exposed him to *smallpox* itself. James *never got sick*.",
+        "es": "En *julio*, Jenner lo expuso a propósito a la *viruela* de verdad. James *no enfermó*.",
+        "fr": "En *juillet*, Jenner l'expose exprès à la vraie *variole*. James *n'est jamais tombé malade*.",
+        "ja": "*7月*、ジェンナーはわざと本物の*天然痘*をうつしました。でも少年は*発病しなかった*のです。"
+      },
+      "svg": "<circle class='p' data-s='0.0' data-d='0.25' cx='330' cy='600' r='62' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='8'/><path class='p' data-s='0.05' data-d='0.2' fill='#8a5a3b' stroke='#1d1d1d' stroke-width='7' d='M 268 590 Q 270 520 330 522 Q 390 520 392 590 Q 350 555 268 590 Z'/><path class='p' data-s='0.1' data-d='0.3' fill='#a8dadc' stroke='#1d1d1d' stroke-width='8' d='M 275 670 L 385 670 L 400 900 L 260 900 Z'/><path class='d' data-s='0.2' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='12' stroke-linecap='round' d='M 295 900 L 290 1000 M 365 900 L 370 1000'/><path class='d' data-s='0.25' data-d='0.3' fill='none' stroke='#f6c9a0' stroke-width='34' stroke-linecap='round' d='M 380 710 L 560 730'/><path class='d' data-s='0.25' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='6' stroke-linecap='round' d='M 385 692 L 562 712 M 385 728 L 560 748'/><circle class='p' data-s='0.3' data-d='0.1' cx='308' cy='595' r='7' fill='#1d1d1d'/><circle class='p' data-s='0.3' data-d='0.1' cx='352' cy='595' r='7' fill='#1d1d1d'/><path class='d' data-s='0.35' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='6' d='M 312 640 Q 330 654 348 640'/><g><circle class='p' data-s='0.3' data-d='0.3' cx='760' cy='700' r='110' fill='#bc6c25' stroke='#1d1d1d' stroke-width='9'/><path class='d' data-s='0.35' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='9' stroke-linecap='round' d='M 760.0 590.5 L 760 550'/><circle class='p' data-s='0.4' data-d='0.1' cx='760' cy='550' r='14' fill='#e63946' stroke='#1d1d1d' stroke-width='5'/><path class='d' data-s='0.37' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='9' stroke-linecap='round' d='M 837.38 622.62 L 866 594'/><circle class='p' data-s='0.42000000000000004' data-d='0.1' cx='866' cy='594' r='14' fill='#e63946' stroke='#1d1d1d' stroke-width='5'/><path class='d' data-s='0.38999999999999996' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='9' stroke-linecap='round' d='M 869.5 700.0 L 910 700'/><circle class='p' data-s='0.44' data-d='0.1' cx='910' cy='700' r='14' fill='#e63946' stroke='#1d1d1d' stroke-width='5'/><path class='d' data-s='0.41' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='9' stroke-linecap='round' d='M 837.38 777.38 L 866 806'/><circle class='p' data-s='0.46' data-d='0.1' cx='866' cy='806' r='14' fill='#e63946' stroke='#1d1d1d' stroke-width='5'/><path class='d' data-s='0.43' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='9' stroke-linecap='round' d='M 760.0 809.5 L 760 850'/><circle class='p' data-s='0.48000000000000004' data-d='0.1' cx='760' cy='850' r='14' fill='#e63946' stroke='#1d1d1d' stroke-width='5'/><path class='d' data-s='0.44999999999999996' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='9' stroke-linecap='round' d='M 682.62 777.38 L 654 806'/><circle class='p' data-s='0.5' data-d='0.1' cx='654' cy='806' r='14' fill='#e63946' stroke='#1d1d1d' stroke-width='5'/><path class='d' data-s='0.47' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='9' stroke-linecap='round' d='M 650.5 700.0 L 610 700'/><circle class='p' data-s='0.52' data-d='0.1' cx='610' cy='700' r='14' fill='#e63946' stroke='#1d1d1d' stroke-width='5'/><path class='d' data-s='0.49' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='9' stroke-linecap='round' d='M 682.62 622.62 L 654 594'/><circle class='p' data-s='0.54' data-d='0.1' cx='654' cy='594' r='14' fill='#e63946' stroke='#1d1d1d' stroke-width='5'/></g><path class='d' data-s='0.6' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='9' stroke-dasharray='16 12' d='M 640 700 L 580 740'/><path class='p' data-s='0.65' transform='translate(0 0) scale(1)' data-d='0.3' fill='#2a9d8f' stroke='#1d1d1d' stroke-width='9' d='M 560 640 L 660 680 Q 660 820 560 880 Q 460 820 460 680 Z'/><path class='d' data-s='0.8500000000000001' data-d='0.3' fill='none' stroke='#fbfaf5' stroke-width='16' stroke-linecap='round' d='M 515 760 L 550 800 L 610 720'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 104,
+          "color": "#e63946",
+          "s": 1.1,
+          "t": {
+            "en": "NO SMALLPOX!",
+            "es": "¡SIN VIRUELA!",
+            "fr": "PAS DE VARIOLE !",
+            "ja": "発病せず！"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "Testing on a child like that would *never be allowed* today. But his *1798* book spread the idea *worldwide*.",
+        "es": "Hoy, probar así en un niño *no estaría permitido*. Pero su libro de *1798* llevó la idea *a todo el mundo*.",
+        "fr": "Aujourd'hui, un tel test sur un enfant serait *interdit*. Mais son livre de *1798* a répandu l'idée *dans le monde entier*.",
+        "ja": "今なら*絶対に許されない*実験です。でも*1798年*の本で、方法は*世界中*へ。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9' d='M 140 470 L 520 470 L 520 960 L 140 960 Z'/><path class='d' data-s='0.2' data-d='0.4' fill='none' stroke='#1d1d1d' stroke-width='7' d='M 190 560 L 470 560 M 190 630 L 470 630 M 190 700 L 420 700 M 190 770 L 470 770 M 190 840 L 380 840'/><text class='p' data-s='0.3' data-d='0.2' x='330' y='530' font-size='46' font-weight='800' text-anchor='middle' fill='#1d1d1d'>1798</text><circle class='p' data-s='0.4' data-d='0.4' cx='770' cy='710' r='200' fill='#a8dadc' stroke='#1d1d1d' stroke-width='9'/><path class='d' data-s='0.6' data-d='0.4' fill='none' stroke='#1d1d1d' stroke-width='7' d='M 590 650 Q 650 610 700 650 Q 760 700 730 760 Q 690 800 640 780 M 790 540 Q 860 560 880 630 Q 920 700 900 780 Q 860 840 820 800'/><path class='d' data-s='0.8' data-d='0.3' fill='none' stroke='#e63946' stroke-width='9' stroke-linecap='round' d='M 560 600 L 600 620 M 560 820 L 600 800'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 88,
+          "color": "#1d1d1d",
+          "s": 1.1,
+          "t": {
+            "en": "NOT ALLOWED TODAY",
+            "es": "HOY, PROHIBIDO",
+            "fr": "INTERDIT AUJOURD'HUI",
+            "ja": "今なら禁止"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "*Vaccine* comes from Latin *vacca*: cow. And in *1980*, smallpox was declared *eradicated*.",
+        "es": "*Vacuna* viene del latín *vacca*: vaca. Y en *1980*, la viruela se declaró *erradicada*.",
+        "fr": "*Vaccin* vient du latin *vacca* : vache. Et en *1980*, la variole a été déclarée *éradiquée*.",
+        "ja": "「ワクチン」はラテン語の*vacca（牛）*から。そして*1980年*、天然痘は*根絶*されました。"
+      },
+      "svg": "<g transform='translate(60 520) scale(0.75)'><path class='d' data-s='0.2' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='12' stroke-linecap='round' d='M 60 120 L 60 260 M 130 130 L 130 260 M 300 130 L 300 260 M 370 120 L 370 260'/><ellipse class='p' data-s='0.0' data-d='0.3' cx='215' cy='70' rx='200' ry='105' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9'/><path class='p' data-s='0.1' data-d='0.2' fill='#1d1d1d' d='M 90 20 Q 140 -10 170 40 Q 140 90 100 60 Z M 250 60 Q 300 30 330 80 Q 290 130 255 105 Z'/><path class='p' data-s='0.15' data-d='0.25' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9' d='M 390 0 Q 400 -70 470 -60 Q 540 -50 530 30 Q 520 90 460 90 Q 400 80 390 0 Z'/><ellipse class='p' data-s='0.2' data-d='0.2' cx='490' cy='60' rx='45' ry='30' fill='#f4a6a6' stroke='#1d1d1d' stroke-width='7'/><path class='d' data-s='0.25' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='9' stroke-linecap='round' d='M 410 -50 Q 395 -95 420 -110 M 505 -55 Q 530 -95 510 -115'/><circle class='p' data-s='0.3' data-d='0.1' cx='450' cy='-10' r='8' fill='#1d1d1d'/><path class='d' data-s='0.3' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' d='M 20 40 Q -30 80 -10 150'/></g><path class='d' data-s='0.3' data-d='0.3' fill='none' stroke='#e63946' stroke-width='12' stroke-linecap='round' d='M 560 600 L 680 600 M 650 570 L 680 600 L 650 630'/><text class='p' data-s='0.35' data-d='0.2' x='860' y='625' font-size='80' font-weight='800' text-anchor='middle' fill='#1d1d1d'>vacca</text><path class='p' data-s='0.6' data-d='0.3' fill='#1d1d1d' d='M 220 860 L 700 860 L 700 980 L 220 980 Z'/><text class='p' data-s='0.65' data-d='0.2' x='460' y='945' font-size='80' font-weight='800' text-anchor='middle' fill='#fbfaf5'>1980</text><circle class='p' data-s='0.8' data-d='0.2' cx='880' cy='920' r='55' fill='#bc6c25' stroke='#1d1d1d' stroke-width='7'/><path class='d' data-s='1.0' data-d='0.3' fill='none' stroke='#e63946' stroke-width='16' stroke-linecap='round' d='M 805 845 L 955 995 M 955 845 L 805 995'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 104,
+          "color": "#e63946",
+          "s": 1.1,
+          "t": {
+            "en": "VACCA = COW",
+            "es": "VACCA = VACA",
+            "fr": "VACCA = VACHE",
+            "ja": "VACCA＝牛"
+          }
+        }
+      ]
+    }
+  ]
+}

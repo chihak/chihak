@@ -1,0 +1,55 @@
+1
+00:00:00,250 --> 00:00:03,130
+La primera vacuna se probó en un niño de 8 años.
+
+2
+00:00:03,830 --> 00:00:05,127
+Inglaterra, 1796.
+
+3
+00:00:05,127 --> 00:00:10,315
+El médico rural Edward Jenner oía una idea curiosa de los granjeros.
+
+4
+00:00:11,020 --> 00:00:15,841
+Las lecheras que pillaban la leve viruela bovina parecían protegidas de la mortal viruela.
+
+5
+00:00:17,020 --> 00:00:20,292
+Tomó líquido de una llaga en la mano de la lechera Sarah Nelmes...
+
+6
+00:00:20,292 --> 00:00:22,225
+y lo raspó en el brazo de James Phipps.
+
+7
+00:00:23,020 --> 00:00:25,171
+James tuvo algo de fiebre y se recuperó.
+
+8
+00:00:25,171 --> 00:00:26,945
+Pero aquí viene lo inquietante...
+
+9
+00:00:29,520 --> 00:00:32,902
+En julio, Jenner lo expuso a propósito a la viruela de verdad.
+
+10
+00:00:32,902 --> 00:00:33,829
+James no enfermó.
+
+11
+00:00:36,020 --> 00:00:39,256
+Hoy, probar así en un niño no estaría permitido.
+
+12
+00:00:39,256 --> 00:00:42,761
+Pero su libro de 1798 llevó la idea a todo el mundo.
+
+13
+00:00:43,460 --> 00:00:45,842
+Vacuna viene del latín vacca: vaca.
+
+14
+00:00:45,842 --> 00:00:48,836
+Y en 1980, la viruela se declaró erradicada.

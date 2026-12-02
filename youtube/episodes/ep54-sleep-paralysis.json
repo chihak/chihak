@@ -1,0 +1,212 @@
+{
+  "id": "ep54-sleep-paralysis",
+  "title": {
+    "en": "Why Can't You *Move* When You Wake Up?",
+    "es": "¿Por qué *no puedes moverte* al despertar?",
+    "fr": "Pourquoi tu *ne peux pas bouger* au réveil ?",
+    "ja": "起きたのに*体が動かない*のはなぜ？"
+  },
+  "coverTime": 4.5,
+  "scenes": [
+    {
+      "dur": 5,
+      "caption": {
+        "en": "You wake up, eyes open... but you *can't move* or speak. It has a name: *sleep paralysis*.",
+        "es": "Despiertas con los ojos abiertos... pero *no puedes moverte* ni hablar. Se llama *parálisis del sueño*.",
+        "fr": "Tu te réveilles, les yeux ouverts... mais tu *ne peux ni bouger* ni parler. Ça a un nom : la *paralysie du sommeil*.",
+        "ja": "目は覚めたのに*体が動かない*、声も出ない。これが*金縛り（睡眠麻痺）*です。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#a8dadc' stroke='#1d1d1d' stroke-width='8' d='M 120 820 L 960 820 L 960 900 L 120 900 Z'/><path class='d' data-s='0.1' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='10' stroke-linecap='round' d='M 120 700 L 120 960 M 960 780 L 960 960'/><path class='p' data-s='0.3' data-d='0.3' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='7' d='M 150 760 Q 150 720 200 720 L 300 720 Q 340 720 340 760 L 340 820 L 150 820 Z'/><circle class='p' data-s='0.5' data-d='0.3' cx='260' cy='740' r='60' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='8'/><path class='p' data-s='0.7' data-d='0.4' fill='#6a4c93' stroke='#1d1d1d' stroke-width='8' d='M 320 760 Q 600 720 940 770 L 940 830 L 320 830 Z'/><circle class='p' data-s='1.0' data-d='0.2' cx='240' cy='730' r='12' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='5'/><circle class='p' data-s='1.0' data-d='0.2' cx='280' cy='730' r='12' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='5'/><circle class='p' data-s='1.1' data-d='0.1' cx='240' cy='730' r='5' fill='#1d1d1d'/><circle class='p' data-s='1.1' data-d='0.1' cx='280' cy='730' r='5' fill='#1d1d1d'/><path class='d' data-s='1.3' data-d='0.4' fill='none' stroke='#e63946' stroke-width='12' stroke-linecap='round' d='M 600 520 L 640 620 M 700 500 L 700 620 M 800 520 L 760 620'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 1.8,
+          "t": {
+            "en": "FROZEN?!",
+            "es": "¿PARALIZADO?",
+            "fr": "FIGÉ ?!",
+            "ja": "動けない！？"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "In *dream sleep* (REM), your brain *switches off* most of your muscles, so you *don't act out* your dreams.",
+        "es": "En el *sueño REM*, el cerebro *desconecta* casi todos tus músculos para que *no actúes* tus sueños.",
+        "fr": "Pendant le *sommeil paradoxal* (REM), le cerveau *coupe* la plupart des muscles pour que tu *ne vives pas* tes rêves.",
+        "ja": "夢を見る*レム睡眠*中、脳は*筋肉のスイッチを切り*、夢の通りに*動かない*ようにします。"
+      },
+      "svg": "<g transform='translate(-40,60)'><path class='p' data-s='0' data-d='0.6' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='9' d='M 260 640 Q 220 440 400 400 Q 520 320 650 400 Q 830 420 810 600 Q 840 760 660 780 Q 520 840 400 780 Q 230 760 260 640 Z'/><path class='d' data-s='0.5' data-d='0.5' fill='none' stroke='#1d1d1d' stroke-width='7' d='M 400 480 Q 460 530 420 600 M 540 440 Q 590 520 530 580 Q 500 640 560 700 M 680 500 Q 640 570 700 640'/><path class='p' data-s='0.9' data-d='0.3' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='7' d='M 770 330 Q 820 280 890 305 Q 960 290 985 350 Q 1010 410 940 420 L 820 420 Q 760 410 770 330 Z'/><path class='p' data-s='1.1' data-d='0.2' fill='#ffd166' stroke='#1d1d1d' stroke-width='5' d='M 878 320 L 890 350 L 923 352 L 898 372 L 906 404 L 878 386 L 850 404 L 858 372 L 833 352 L 866 350 Z'/></g><path class='p' data-s='1.2' data-d='0.3' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='8' d='M 420 900 L 660 900 L 660 1060 L 420 1060 Z'/><path class='d' data-s='1.4' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='14' stroke-linecap='round' d='M 470 980 L 610 980'/><circle class='p' data-s='1.5' data-d='0.2' cx='490' cy='980' r='26' fill='#e63946' stroke='#1d1d1d' stroke-width='6'/><path class='d' data-s='1.0' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-dasharray='14 12' d='M 540 790 L 540 890'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#6a4c93",
+          "s": 1.8,
+          "t": {
+            "en": "MUSCLES: OFF",
+            "es": "MÚSCULOS: OFF",
+            "fr": "MUSCLES : OFF",
+            "ja": "筋肉オフ"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "Sometimes your mind *wakes up* before that switch *turns back on*. You're aware, but your body is *still asleep*.",
+        "es": "A veces la mente *despierta* antes de que ese interruptor *se reactive*. Estás consciente, pero el cuerpo *sigue dormido*.",
+        "fr": "Parfois, l'esprit *se réveille* avant que l'interrupteur *se rallume*. Tu es conscient, mais le corps *dort encore*.",
+        "ja": "ときどき、スイッチが*戻る前に*意識だけ*目覚めて*しまいます。体は*まだ眠ったまま*。"
+      },
+      "svg": "<circle class='p' data-s='0' data-d='0.4' cx='300' cy='560' r='150' fill='#ffd166' stroke='#1d1d1d' stroke-width='9'/><path class='d' data-s='0.3' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='8' d='M 240 530 L 240 560 M 360 530 L 360 560 M 250 630 Q 300 660 350 630'/><path class='p' data-s='0.6' data-d='0.4' fill='#6a4c93' stroke='#1d1d1d' stroke-width='9' d='M 620 440 L 920 440 L 920 700 L 620 700 Z'/><path class='d' data-s='0.9' data-d='0.4' fill='none' stroke='#fbfaf5' stroke-width='10' stroke-linecap='round' d='M 690 560 Q 720 590 750 560 M 790 560 Q 820 590 850 560'/><path class='d' data-s='1.1' data-d='0.3' fill='none' stroke='#fbfaf5' stroke-width='8' d='M 830 480 L 870 480 L 830 520 L 870 520'/><path class='d' data-s='1.3' data-d='0.4' fill='none' stroke='#e63946' stroke-width='12' stroke-linecap='round' d='M 470 860 L 610 860 M 470 860 L 510 820 M 470 860 L 510 900'/><path class='p' data-s='1.4' data-d='0.3' fill='#2a9d8f' stroke='#1d1d1d' stroke-width='6' d='M 240 800 L 380 800 L 380 860 L 240 860 Z'/><path class='p' data-s='1.5' data-d='0.3' fill='#9a9a9a' stroke='#1d1d1d' stroke-width='6' d='M 700 800 L 840 800 L 840 860 L 700 860 Z'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 84,
+          "color": "#e63946",
+          "s": 1.8,
+          "t": {
+            "en": "AWAKE + ASLEEP",
+            "es": "DESPIERTO + DORMIDO",
+            "fr": "ÉVEILLÉ + ENDORMI",
+            "ja": "意識だけ起きる"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "Dream images can *leak into* waking life: a *presence* in the room, *pressure* on your chest, strange *sounds*.",
+        "es": "Imágenes del sueño pueden *colarse* en la vigilia: una *presencia*, *presión* en el pecho, *ruidos* extraños.",
+        "fr": "Des images de rêve peuvent *déborder* sur l'éveil : une *présence* dans la pièce, une *pression* sur la poitrine, des *bruits* bizarres.",
+        "ja": "夢の映像が*現実に混ざる*ことも：部屋に*誰かいる*感じ、胸の*圧迫感*、変な*音*。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.4' fill='#a8dadc' stroke='#1d1d1d' stroke-width='8' d='M 120 820 L 960 820 L 960 900 L 120 900 Z'/><path class='d' data-s='0.1' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='10' stroke-linecap='round' d='M 120 700 L 120 960 M 960 780 L 960 960'/><path class='p' data-s='0.3' data-d='0.3' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='7' d='M 150 760 Q 150 720 200 720 L 300 720 Q 340 720 340 760 L 340 820 L 150 820 Z'/><circle class='p' data-s='0.5' data-d='0.3' cx='260' cy='740' r='60' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='8'/><path class='p' data-s='0.7' data-d='0.4' fill='#6a4c93' stroke='#1d1d1d' stroke-width='8' d='M 320 760 Q 600 720 940 770 L 940 830 L 320 830 Z'/><circle class='p' data-s='1.0' data-d='0.2' cx='240' cy='730' r='12' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='5'/><circle class='p' data-s='1.0' data-d='0.2' cx='280' cy='730' r='12' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='5'/><circle class='p' data-s='1.1' data-d='0.1' cx='240' cy='730' r='5' fill='#1d1d1d'/><circle class='p' data-s='1.1' data-d='0.1' cx='280' cy='730' r='5' fill='#1d1d1d'/><path class='p' data-s='1.0' data-d='0.6' fill='#9a9a9a' fill-opacity='0.6' stroke='#1d1d1d' stroke-width='6' stroke-dasharray='16 10' d='M 700 760 Q 680 520 760 460 Q 800 400 840 460 Q 920 520 900 760 Z'/><path class='d' data-s='1.4' data-d='0.4' fill='none' stroke='#e63946' stroke-width='10' stroke-linecap='round' d='M 420 640 L 420 720 M 390 690 L 420 720 L 450 690 M 500 640 L 500 720 M 470 690 L 500 720 L 530 690'/><path class='d' data-s='1.7' data-d='0.3' fill='none' stroke='#6a4c93' stroke-width='9' stroke-linecap='round' d='M 160 520 Q 200 480 160 440 M 220 540 Q 280 480 220 420'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#6a4c93",
+          "s": 1.8,
+          "t": {
+            "en": "NOT REAL",
+            "es": "NO ES REAL",
+            "fr": "PAS RÉEL",
+            "ja": "現実じゃない"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6,
+      "caption": {
+        "en": "It's scary but *harmless*. You can still *breathe*, and it usually passes in *seconds to a couple of minutes*.",
+        "es": "Da miedo pero es *inofensivo*. Sigues *respirando*, y suele pasar en *segundos o un par de minutos*.",
+        "fr": "C'est effrayant mais *sans danger*. Tu *respires* toujours, et ça passe en général en *quelques secondes à deux minutes*.",
+        "ja": "怖いけれど*害はありません*。*呼吸はできていて*、ふつう*数秒〜数分*でおさまります。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.5' fill='#f4a3a8' stroke='#1d1d1d' stroke-width='9' d='M 300 520 Q 300 420 400 430 Q 480 440 500 540 L 500 820 Q 400 860 320 800 Q 280 700 300 520 Z M 780 520 Q 780 420 680 430 Q 600 440 580 540 L 580 820 Q 680 860 760 800 Q 800 700 780 520 Z'/><path class='d' data-s='0.4' data-d='0.4' fill='none' stroke='#1d1d1d' stroke-width='10' stroke-linecap='round' d='M 540 340 L 540 560 M 540 560 Q 500 600 470 620 M 540 560 Q 580 600 610 620'/><path class='d' data-s='0.8' data-d='0.4' fill='none' stroke='#2a9d8f' stroke-width='10' stroke-linecap='round' d='M 160 600 Q 220 560 160 520 M 920 600 Q 860 560 920 520'/><circle class='p' data-s='1.1' data-d='0.3' cx='540' cy='980' r='80' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9'/><path class='d' data-s='1.3' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='9' stroke-linecap='round' d='M 540 980 L 540 925 M 540 980 L 580 1000'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#2a9d8f",
+          "s": 1.8,
+          "t": {
+            "en": "HARMLESS",
+            "es": "INOFENSIVO",
+            "fr": "SANS DANGER",
+            "ja": "害はない"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "It's *common*. Triggers include *too little sleep*, an *irregular schedule*, jet lag, *stress*, and sleeping on your *back*.",
+        "es": "Es *común*. Influyen *dormir poco*, *horarios irregulares*, el jet lag, el *estrés* y dormir *boca arriba*.",
+        "fr": "C'est *fréquent*. Facteurs : *manque de sommeil*, *horaires irréguliers*, décalage horaire, *stress*, dormir sur le *dos*.",
+        "ja": "*よくあること*です。*睡眠不足*、*不規則な生活*、時差ぼけ、*ストレス*、*あおむけ寝*がきっかけに。"
+      },
+      "svg": "<circle class='p' data-s='0' data-d='0.4' cx='300' cy='560' r='130' fill='#fbfaf5' stroke='#1d1d1d' stroke-width='9'/><path class='d' data-s='0.3' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='9' stroke-linecap='round' d='M 300 560 L 300 470 M 300 560 L 370 600'/><path class='p' data-s='0.6' data-d='0.4' fill='#ffd166' stroke='#1d1d1d' stroke-width='8' d='M 620 450 L 900 450 L 900 520 L 620 520 Z'/><path class='p' data-s='0.7' data-d='0.3' fill='#e63946' stroke='#1d1d1d' stroke-width='8' d='M 620 450 L 680 450 L 680 520 L 620 520 Z'/><path class='d' data-s='0.9' data-d='0.2' fill='none' stroke='#1d1d1d' stroke-width='10' d='M 900 470 L 920 470 L 920 500 L 900 500'/><path class='d' data-s='1.1' data-d='0.5' fill='none' stroke='#e63946' stroke-width='10' stroke-linecap='round' d='M 220 840 L 260 900 L 300 840 L 340 900 L 380 840'/><path class='d' data-s='1.3' data-d='0.5' fill='none' stroke='#6a4c93' stroke-width='10' stroke-linecap='round' d='M 640 900 Q 700 780 760 900 Q 820 780 880 900'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 90,
+          "color": "#e76f51",
+          "s": 1.8,
+          "t": {
+            "en": "TRIGGERS",
+            "es": "DESENCADENANTES",
+            "fr": "DÉCLENCHEURS",
+            "ja": "きっかけ"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "caption": {
+        "en": "To help: keep a *regular bedtime*, get *enough sleep*, and *wind down* before bed. During one, *stay calm*.",
+        "es": "Ayuda: *horario fijo* para dormir, *dormir lo suficiente* y *relajarte* antes. Si ocurre, *mantén la calma*.",
+        "fr": "Ce qui aide : un *coucher régulier*, *assez de sommeil*, et *se détendre* avant le lit. Pendant un épisode, *reste calme*.",
+        "ja": "*決まった時間に寝る*、*十分な睡眠*、寝る前に*リラックス*。起きたら*落ち着いて*。"
+      },
+      "svg": "<path class='p' data-s='0' data-d='0.5' fill='#ffd166' stroke='#1d1d1d' stroke-width='9' d='M 420 440 Q 300 520 330 660 Q 370 800 520 810 Q 640 815 700 720 Q 560 740 500 640 Q 440 540 420 440 Z'/><path class='p' data-s='0.5' data-d='0.2' fill='#ffd166' stroke='#1d1d1d' stroke-width='5' d='M 760 460 L 770 485 L 797 487 L 776 504 L 783 530 L 760 515 L 737 530 L 744 504 L 723 487 L 750 485 Z'/><path class='p' data-s='0.6' data-d='0.2' fill='#ffd166' stroke='#1d1d1d' stroke-width='5' d='M 860 600 L 868 620 L 890 622 L 873 636 L 879 658 L 860 645 L 841 658 L 847 636 L 830 622 L 852 620 Z'/><path class='d' data-s='0.9' data-d='0.4' fill='none' stroke='#2a9d8f' stroke-width='14' stroke-linecap='round' d='M 300 960 L 360 1020 L 480 900'/><path class='d' data-s='1.2' data-d='0.4' fill='none' stroke='#2a9d8f' stroke-width='14' stroke-linecap='round' d='M 600 960 L 660 1020 L 780 900'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 84,
+          "color": "#2a9d8f",
+          "s": 1.8,
+          "t": {
+            "en": "REGULAR SLEEP",
+            "es": "SUEÑO REGULAR",
+            "fr": "SOMMEIL RÉGULIER",
+            "ja": "規則正しい睡眠"
+          }
+        }
+      ]
+    },
+    {
+      "dur": 7,
+      "caption": {
+        "en": "See a doctor if it happens *often*, makes you *afraid to sleep*, or you're *very sleepy* in the day. It can signal *narcolepsy*.",
+        "es": "Ve al médico si pasa *a menudo*, te da *miedo dormir* o tienes *mucho sueño* de día. Puede indicar *narcolepsia*.",
+        "fr": "Consulte si ça arrive *souvent*, si tu as *peur de dormir*, ou si tu es *très somnolent* le jour. Ça peut signaler une *narcolepsie*.",
+        "ja": "*よく起こる*、*眠るのが怖い*、日中*ひどく眠い*なら受診を。*ナルコレプシー*のサインのことも。"
+      },
+      "svg": "<path class='d' data-s='0' data-d='0.7' fill='none' stroke='#1d1d1d' stroke-width='10' d='M 620 560 L 930 560 L 930 930 L 620 930 Z'/><path class='p' data-s='0.6' data-d='0.4' fill='#e63946' d='M 745 620 L 805 620 L 805 715 L 900 715 L 900 775 L 805 775 L 805 870 L 745 870 L 745 775 L 650 775 L 650 715 L 745 715 Z'/><circle class='p' data-s='0.9' data-d='0.3' cx='320' cy='650' r='120' fill='#f6c9a0' stroke='#1d1d1d' stroke-width='9'/><path class='d' data-s='1.2' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='8' stroke-linecap='round' d='M 260 640 Q 280 660 300 640 M 340 640 Q 360 660 380 640 M 290 710 L 350 710'/><path class='d' data-s='1.4' data-d='0.3' fill='none' stroke='#1d1d1d' stroke-width='7' d='M 420 520 L 460 520 L 420 560 L 460 560 M 470 450 L 500 450 L 470 480 L 500 480'/>",
+      "texts": [
+        {
+          "x": 540,
+          "y": 1200,
+          "size": 96,
+          "color": "#e63946",
+          "s": 2.0,
+          "t": {
+            "en": "SEE A DOCTOR",
+            "es": "VE AL MÉDICO",
+            "fr": "CONSULTE",
+            "ja": "受診を"
+          }
+        }
+      ]
+    }
+  ]
+}

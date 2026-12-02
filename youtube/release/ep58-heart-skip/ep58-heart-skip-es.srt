@@ -1,0 +1,55 @@
+1
+00:00:00,250 --> 00:00:02,170
+Tu corazón no se saltó un latido.
+
+2
+00:00:02,170 --> 00:00:03,450
+Latió antes de tiempo.
+
+3
+00:00:04,150 --> 00:00:09,505
+Normalmente, un pequeño marcapasos natural se activa y el corazón late a un ritmo constante.
+
+4
+00:00:10,200 --> 00:00:12,188
+A veces otro punto se activa antes.
+
+5
+00:00:12,188 --> 00:00:15,427
+Se llama latido ectópico, y casi todo el mundo los tiene.
+
+6
+00:00:16,700 --> 00:00:17,752
+Pero lo curioso...
+
+7
+00:00:17,752 --> 00:00:19,913
+casi nunca notas ese latido temprano.
+
+8
+00:00:19,913 --> 00:00:21,841
+Notas la pausa que viene después.
+
+9
+00:00:23,200 --> 00:00:28,704
+Durante la pausa, el corazón se llena de más sangre, y el siguiente latido llega como un golpe fuerte.
+
+10
+00:00:29,400 --> 00:00:33,268
+Desencadenantes comunes: cafeína, alcohol, dormir mal y estrés.
+
+11
+00:00:33,268 --> 00:00:34,925
+Casi siempre es inofensivo.
+
+12
+00:00:35,900 --> 00:00:40,764
+Ve al médico si se repiten, empeoran, duran mucho o tienes una enfermedad del corazón.
+
+13
+00:00:42,400 --> 00:00:44,982
+¿Con dolor en el pecho, falta de aire o desmayo?
+
+14
+00:00:44,982 --> 00:00:46,219
+Llama a emergencias ya.
