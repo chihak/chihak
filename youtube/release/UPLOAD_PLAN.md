@@ -4687,5 +4687,24 @@ Educational only — not medical advice. If you have symptoms, see a healthcare 
 - Custom thumbnail: `h016-greyhair/h016-greyhair-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
 - Playlist: **Why Does My Body Do That?** (create it if missing; also add to **All Sketch Clinic Shorts**)
 
+### h017-insulin — English
+- File: `h017-insulin/h017-insulin-en.mp4`
+- Video language: English
+- Subtitles file: `h017-insulin/h017-insulin-en.srt` (Subtitles → Add language: English → Upload file → With timing)
+- Title: `How a Dying Boy Got the First Insulin Shot #Shorts`
+- Description:
+```
+Toronto, January 1922: Leonard Thompson, a teenage boy weighing 65 pounds, is dying of diabetes, then a death sentence. Banting and Best's first extract barely works; twelve days later James Collip's purified insulin brings his blood sugar down, and he lives 13 more years. Banting, Best and Collip sold the patent to the University of Toronto for $1 each.
+
+Sources: University of Toronto, The Discovery and Early Development of Insulin (https://collections.library.utoronto.ca/explore/insulin/about/patients) · PBS NewsHour (https://www.pbs.org/newshour/health/how-a-dying-boy-became-the-first-to-beat-diabetes) · Science Museum Group, Leonard Thompson 1908-1935 (https://collection.sciencemuseumgroup.org.uk/people/cp167047/leonard-thompson) · The Canadian Encyclopedia, The Discovery of Insulin (https://www.thecanadianencyclopedia.ca/en/article/the-discovery-of-insulin) · Science History Institute (https://sciencehistory.org/education/scientific-biographies/frederick-banting-charles-best-james-collip-and-john-macleod/) · NobelPrize.org (https://www.nobelprize.org/the-miracle-discovery-that-reversed-the-diabetes-death-sentence/)
+
+Educational only — not medical advice. If you have symptoms, see a healthcare professional.
+
+#medicalhistory #insulin #diabetes #history #shorts
+```
+- Tags: `insulin, discovery of insulin, Leonard Thompson, Frederick Banting, Charles Best, James Collip, type 1 diabetes, history of medicine, medical history, sketch clinic`
+- Custom thumbnail: `h017-insulin/h017-insulin-en-cover.png` (Shorts accept custom thumbnails now: upload it in Studio → Details → Thumbnail)
+- Playlist: **Medical History in 60 Seconds** (create it if missing; also add to **All Sketch Clinic Shorts**)
+
 ## Step 3 — Report back
 Send the user: channel URL, and a table of episode → video URL (all Public).
