@@ -26,6 +26,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from kit import svg as _svg  # noqa: E402
 import people  # noqa: E402
+import keys  # noqa: E402
 import sets as setsmod  # noqa: E402
 
 W, H, FPS = 1080, 1920, 30
@@ -108,7 +109,7 @@ def tts_elevenlabs(ep, outdir):
                 body["next_text"] = nxt
             req = urllib.request.Request(
                 f"https://api.elevenlabs.io/v1/text-to-speech/{voice}/with-timestamps?output_format=mp3_44100_128",
-                data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "xi-api-key": "proxy-injected"})
+                data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "xi-api-key": keys.elevenlabs()})
             try:
                 with urllib.request.urlopen(req, timeout=120) as r:
                     d = json.loads(r.read())

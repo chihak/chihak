@@ -14,6 +14,8 @@ import os
 import time
 import urllib.request
 
+import keys
+
 MODEL_PRO = "gemini-3-pro-image"
 MODEL_FLASH = "gemini-3.1-flash-image"
 API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
@@ -35,7 +37,7 @@ def _post(model, parts, aspect, size=None, retries=3):
     last = None
     for k in range(retries):
         req = urllib.request.Request(API.format(model=model), data=body,
-                                     headers={"Content-Type": "application/json", "x-goog-api-key": "proxy-injected"})
+                                     headers={"Content-Type": "application/json", "x-goog-api-key": keys.gemini()})
         try:
             with urllib.request.urlopen(req, timeout=240) as r:
                 d = json.loads(r.read())
